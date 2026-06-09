@@ -1,0 +1,2600 @@
+antecedents,consequents,confidence,lift,cluster
+airpods,bluetooth headphones,0.270931326434619,3.8450537663116795,0
+bluetooth headphones,airpods,0.48080133555926546,3.8450537663116795,0
+bluetooth headphones,energy drink,0.320534223706177,3.6972339697777623,0
+energy drink,bluetooth headphones,0.2605156037991859,3.6972339697777623,0
+airpods,energy drink,0.3000940733772342,3.461465017340391,0
+energy drink,airpods,0.43283582089552236,3.4614650173403905,0
+airpods,laptop,0.16933207902163686,3.435541775090537,0
+laptop,airpods,0.4295942720763723,3.435541775090537,0
+airpods,iphone 10,0.180620884289746,3.330711794679242,0
+iphone 10,airpods,0.4164859002169197,3.330711794679242,0
+"shampoo, tooth brush","deodorant, protein bar",0.16222570532915362,1.7260084117686294,0
+"deodorant, protein bar","shampoo, tooth brush",0.2590738423028786,1.7260084117686294,0
+"deodorant, toilet paper","shampoo, toothpaste",0.2575376884422111,1.6866932892505675,0
+"shampoo, toothpaste","deodorant, toilet paper",0.15793528505392915,1.6866932892505675,0
+"shampoo, toilet paper","deodorant, toothpaste",0.2581863979848867,1.6818717005896717,0
+"deodorant, toothpaste","shampoo, toilet paper",0.15708812260536398,1.6818717005896715,0
+"deodorant, tooth brush","protein bar, shampoo",0.16235294117647062,1.6790296264491202,0
+"protein bar, shampoo","deodorant, tooth brush",0.2518248175182482,1.67902962644912,0
+"shampoo, tooth brush","protein bar, shower gel",0.15517241379310345,1.6761381062962801,0
+"protein bar, shower gel","shampoo, tooth brush",0.25158831003811943,1.6761381062962801,0
+"protein bar, tooth brush","deodorant, shampoo",0.2581047381546135,1.6559610407942411,0
+"deodorant, shampoo","protein bar, tooth brush",0.15622641509433963,1.655961040794241,0
+"shampoo, tooth brush","cotton buds, deodorant",0.14420062695924765,1.6454356104437105,0
+"cotton buds, deodorant","shampoo, tooth brush",0.24697986577181208,1.6454356104437105,0
+"protein bar, shower gel","deodorant, tooth brush",0.24650571791613723,1.6435647905922217,0
+"deodorant, tooth brush","protein bar, shower gel",0.15215686274509804,1.6435647905922215,0
+"deodorant, shampoo","protein bar, shower gel",0.15169811320754717,1.6386094795137973,0
+"protein bar, shower gel","deodorant, shampoo",0.2554002541296061,1.6386094795137973,0
+"deodorant, shampoo","toilet paper, toothpaste",0.1547169811320755,1.6277834858957596,0
+"toilet paper, toothpaste","deodorant, shampoo",0.2537128712871287,1.6277834858957594,0
+"almonds, shampoo",cotton buds,0.32105263157894737,1.6197438700609088,0
+cotton buds,"almonds, shampoo",0.1086053412462908,1.6197438700609088,0
+"body spray, deodorant","shower gel, toothpaste",0.24802110817941952,1.6156532112132147,0
+"shower gel, toothpaste","body spray, deodorant",0.14406130268199233,1.6156532112132147,0
+"deodorant, protein bar","shampoo, shower gel",0.25156445556946183,1.6139995749403737,0
+"shampoo, shower gel","deodorant, protein bar",0.15169811320754717,1.6139995749403735,0
+"deodorant, tooth brush","protein bar, toothpaste",0.14745098039215687,1.6132313826431475,0
+"protein bar, toothpaste","deodorant, tooth brush",0.24195624195624196,1.6132313826431475,0
+razor,"gluten free bar, toothpaste",0.10651558073654392,1.6083285112635166,0
+"gluten free bar, toothpaste",razor,0.3339253996447602,1.6083285112635164,0
+"deodorant, tooth brush","cotton buds, shower gel",0.1380392156862745,1.6074950308890679,0
+"cotton buds, shower gel","deodorant, tooth brush",0.24109589041095889,1.6074950308890679,0
+"deodorant, tooth brush","shower gel, toothpaste",0.2462745098039216,1.6042755615656226,0
+"shower gel, toothpaste","deodorant, tooth brush",0.24061302681992336,1.6042755615656223,0
+"body spray, tooth brush","shower gel, toothpaste",0.2461139896373057,1.6032299049093761,0
+"shower gel, toothpaste","body spray, tooth brush",0.14559386973180077,1.6032299049093761,0
+"shower gel, tooth brush","deodorant, protein bar",0.14969135802469136,1.5926486039648327,0
+"deodorant, protein bar","shower gel, tooth brush",0.2428035043804756,1.5926486039648327,0
+"toilet paper, tooth brush","shampoo, toothpaste",0.24302788844621517,1.5916641600009824,0
+"shampoo, toothpaste","toilet paper, tooth brush",0.14098613251155626,1.5916641600009824,0
+"deodorant, toothpaste","razor, shampoo",0.14559386973180077,1.588823474441641,0
+"razor, shampoo","deodorant, toothpaste",0.24390243902439024,1.5888234744416407,0
+"body spray, shampoo",almonds,0.2396486825595985,1.5866459894385878,0
+almonds,"body spray, shampoo",0.14875389408099687,1.5866459894385878,0
+"shower gel, toilet paper","deodorant, toothpaste",0.24320827943078913,1.5843015965066194,0
+"deodorant, toothpaste","shower gel, toilet paper",0.14406130268199233,1.5843015965066192,0
+"shampoo, shower gel","protein bar, tooth brush",0.14943396226415095,1.5839627346727523,0
+"protein bar, tooth brush","shampoo, shower gel",0.24688279301745636,1.583962734672752,0
+"deodorant, razor","shampoo, toothpaste",0.241423125794155,1.581154077331365,0
+"shampoo, toothpaste","deodorant, razor",0.14637904468412943,1.581154077331365,0
+"cotton buds, tooth brush","deodorant, shampoo",0.2463186077643909,1.5803430072491225,0
+"deodorant, shampoo","cotton buds, tooth brush",0.1388679245283019,1.5803430072491225,0
+"shower gel, tooth brush","protein bar, shampoo",0.15277777777777776,1.5800047310083805,0
+"protein bar, shampoo","shower gel, tooth brush",0.2408759124087591,1.5800047310083805,0
+"deodorant, tooth brush","cotton buds, toothpaste",0.13647058823529412,1.5784169667867147,0
+"cotton buds, toothpaste","deodorant, tooth brush",0.236734693877551,1.5784169667867145,0
+"shower gel, tooth brush","deodorant, toothpaste",0.24228395061728397,1.5782803557069203,0
+"deodorant, toothpaste","shower gel, tooth brush",0.24061302681992336,1.57828035570692,0
+"shampoo, tooth brush","protein bar, toothpaste",0.14420062695924765,1.5776699224975088,0
+"protein bar, toothpaste","shampoo, tooth brush",0.23680823680823682,1.5776699224975088,0
+"razor, tooth brush",gluten free bar,0.24285714285714285,1.5771799628942487,0
+gluten free bar,"razor, tooth brush",0.14285714285714285,1.5771799628942487,0
+"deodorant, tooth brush","cotton buds, shampoo",0.14431372549019608,1.5768778668279653,0
+"cotton buds, shampoo","deodorant, tooth brush",0.2365038560411311,1.5768778668279653,0
+"toilet paper, tooth brush","shower gel, toothpaste",0.24169986719787517,1.574475533370986,0
+"shower gel, toothpaste","toilet paper, tooth brush",0.13946360153256704,1.574475533370986,0
+"almonds, cotton buds",shampoo,0.5398230088495576,1.5705117721526656,0
+"deodorant, shower gel","protein bar, shampoo",0.15169811320754717,1.5688390028921637,0
+"protein bar, shampoo","deodorant, shower gel",0.24452554744525548,1.5688390028921637,0
+body spray,"almonds, shampoo",0.10511832691249312,1.56773841593527,0
+"almonds, shampoo",body spray,0.33508771929824555,1.5677384159352699,0
+"deodorant, shower gel","razor, shampoo",0.14339622641509436,1.5648412333179937,0
+"deodorant, shampoo","razor, shower gel",0.14339622641509436,1.5648412333179937,0
+"razor, shower gel","deodorant, shampoo",0.24390243902439024,1.5648412333179935,0
+"razor, shampoo","deodorant, shower gel",0.24390243902439024,1.5648412333179935,0
+"cotton buds, deodorant","shampoo, toothpaste",0.2389261744966443,1.5648007776548332,0
+"shampoo, toothpaste","cotton buds, deodorant",0.13713405238828968,1.5648007776548332,0
+"deodorant, protein bar, toothpaste",tooth brush,0.5266106442577031,1.56200875325706,0
+"shower gel, tooth brush","protein bar, toothpaste",0.14274691358024694,1.5617651381540274,0
+"protein bar, toothpaste","shower gel, tooth brush",0.2380952380952381,1.5617651381540272,0
+"gluten free bar, tooth brush",razor,0.3240901213171577,1.5609575758170866,0
+razor,"gluten free bar, tooth brush",0.10594900849858357,1.5609575758170866,0
+"deodorant, gluten free bar",razor,0.3239929947460596,1.5604897724284719,0
+razor,"deodorant, gluten free bar",0.10481586402266291,1.5604897724284716,0
+"toilet paper, tooth brush","deodorant, shampoo",0.24302788844621517,1.5592302488160568,0
+"deodorant, shampoo","toilet paper, tooth brush",0.13811320754716983,1.5592302488160568,0
+"cotton buds, toothpaste",toilet paper,0.3251700680272109,1.5573356328446872,0
+toilet paper,"cotton buds, toothpaste",0.13464788732394367,1.5573356328446872,0
+almonds,"cotton buds, shampoo",0.14252336448598132,1.5573150661893667,0
+"cotton buds, shampoo",almonds,0.23521850899742933,1.5573150661893664,0
+"shampoo, toilet paper, toothpaste",deodorant,0.5338541666666666,1.556876250714694,0
+"razor, tooth brush","shower gel, toothpaste",0.23896103896103899,1.5566343235308753,0
+"shower gel, toothpaste","razor, tooth brush",0.14099616858237546,1.556634323530875,0
+"razor, shower gel","shampoo, tooth brush",0.2336328626444159,1.5565148631192631,0
+"shampoo, tooth brush","razor, shower gel",0.1426332288401254,1.556514863119263,0
+"deodorant, shampoo, toothpaste",toilet paper,0.3248811410459588,1.5559518760741948,0
+toilet paper,"deodorant, shampoo, toothpaste",0.11549295774647889,1.5559518760741948,0
+"deodorant, shampoo","cotton buds, shower gel",0.13358490566037737,1.5556236753683124,0
+"cotton buds, shower gel","deodorant, shampoo",0.24246575342465754,1.5556236753683124,0
+"deodorant, toothpaste","razor, shower gel",0.1425287356321839,1.555374559190238,0
+"razor, shower gel","deodorant, toothpaste",0.23876765083440307,1.555374559190238,0
+"deodorant, protein bar, shampoo",tooth brush,0.5240506329113924,1.5544153630075879,0
+"cotton buds, toothpaste","deodorant, shampoo",0.2421768707482993,1.5537702477217301,0
+"deodorant, shampoo","cotton buds, toothpaste",0.13433962264150942,1.55377024772173,0
+"deodorant, tooth brush","shower gel, toilet paper",0.1411764705882353,1.5525759074651853,0
+"shower gel, toilet paper","deodorant, tooth brush",0.23285899094437254,1.552575907465185,0
+"deodorant, shower gel","protein bar, tooth brush",0.14641509433962266,1.5519634875076462,0
+"protein bar, tooth brush","deodorant, shower gel",0.24189526184538654,1.551963487507646,0
+"shampoo, toilet paper",cotton buds,0.30730478589420657,1.5503845607635904,0
+cotton buds,"shampoo, toilet paper",0.14480712166172105,1.5503845607635902,0
+"shower gel, tooth brush","body spray, toothpaste",0.14660493827160495,1.5501101744364598,0
+"body spray, toothpaste","shower gel, tooth brush",0.236318407960199,1.5501101744364598,0
+"cotton buds, protein bar",shampoo,0.5327313769751693,1.5498800258952476,0
+"shower gel, tooth brush","cotton buds, deodorant",0.13580246913580246,1.549606429695915,0
+"cotton buds, deodorant","shower gel, tooth brush",0.23624161073825503,1.549606429695915,0
+"shampoo, shower gel","deodorant, razor",0.14339622641509436,1.5489343338687638,0
+"deodorant, razor","shampoo, shower gel",0.241423125794155,1.5489343338687636,0
+"body spray, deodorant, toothpaste",shower gel,0.5280898876404495,1.5469648982878916,0
+"antioxydant juice, tooth brush","shower gel, toothpaste",0.23697916666666666,1.5437240581098337,0
+"shower gel, toothpaste","antioxydant juice, tooth brush",0.13946360153256704,1.5437240581098337,0
+"antioxydant juice, deodorant","shower gel, toothpaste",0.23680823680823682,1.542610590886453,0
+"shower gel, toothpaste","antioxydant juice, deodorant",0.14099616858237546,1.5426105908864527,0
+"cotton buds, toilet paper",shampoo,0.5292841648590021,1.5398510217201837,0
+"deodorant, razor","shower gel, toothpaste",0.2363405336721728,1.5395638902276942,0
+"shower gel, toothpaste","deodorant, razor",0.1425287356321839,1.5395638902276942,0
+"deodorant, toilet paper","shower gel, toothpaste",0.23618090452261306,1.538524037813589,0
+"shower gel, toothpaste","deodorant, toilet paper",0.14406130268199233,1.538524037813589,0
+"deodorant, toilet paper, toothpaste",shampoo,0.5283505154639175,1.5371347474191523,0
+"deodorant, tooth brush","shampoo, toilet paper",0.1435294117647059,1.5367046969921472,0
+"shampoo, toilet paper","deodorant, tooth brush",0.23047858942065494,1.5367046969921472,0
+"body spray, shampoo","shower gel, toothpaste",0.23588456712672523,1.5365936437887289,0
+"shower gel, toothpaste","body spray, shampoo",0.14406130268199233,1.5365936437887286,0
+"deodorant, protein bar, tooth brush",shampoo,0.5280612244897959,1.5362931106734274,0
+"nonfat milk, toothpaste",shower gel,0.5242718446601942,1.5357804794818437,0
+"nonfat milk, tooth brush",shower gel,0.523696682464455,1.534095622891224,0
+"toilet paper, tooth brush","deodorant, shower gel",0.23904382470119523,1.5336690971961213,0
+"deodorant, shower gel","toilet paper, tooth brush",0.13584905660377358,1.533669097196121,0
+"deodorant, shower gel","tooth brush, toothpaste",0.23698113207547172,1.5331633209844637,0
+"tooth brush, toothpaste","deodorant, shower gel",0.23896499238964994,1.5331633209844635,0
+"shower gel, tooth brush","antioxydant juice, shampoo",0.14120370370370372,1.5330430206707348,0
+"antioxydant juice, shampoo","shower gel, tooth brush",0.23371647509578547,1.5330430206707348,0
+"razor, shampoo","shower gel, tooth brush",0.2336328626444159,1.5324945720217436,0
+"shower gel, tooth brush","razor, shampoo",0.14043209876543208,1.5324945720217433,0
+"gluten free bar, razor",tooth brush,0.5165745856353591,1.532240248599507,0
+"deodorant, tooth brush","razor, shower gel",0.14039215686274512,1.53205869767676,0
+"razor, shower gel","deodorant, tooth brush",0.22978177150192555,1.53205869767676,0
+"shampoo, tooth brush","deodorant, toilet paper",0.14341692789968655,1.5316423418030594,0
+"deodorant, toilet paper","shampoo, tooth brush",0.2298994974874372,1.5316423418030594,0
+"cotton buds, gluten free bar",tooth brush,0.516320474777448,1.5314865164281526,0
+"toilet paper, tooth brush","deodorant, toothpaste",0.2350597609561753,1.5312207110256293,0
+"deodorant, toothpaste","toilet paper, tooth brush",0.13563218390804596,1.531220711025629,0
+"deodorant, tooth brush","shampoo, shower gel",0.23843137254901958,1.5297396966333703,0
+"shampoo, shower gel","deodorant, tooth brush",0.22943396226415094,1.5297396966333703,0
+"antioxydant juice, tooth brush","shampoo, shower gel",0.23828125,1.528776533018868,0
+"shampoo, shower gel","antioxydant juice, tooth brush",0.13811320754716983,1.528776533018868,0
+"deodorant, shower gel","shampoo, tooth brush",0.22943396226415094,1.5285408410717456,0
+"shampoo, tooth brush","deodorant, shower gel",0.23824451410658307,1.5285408410717454,0
+"tooth brush, toothpaste","razor, shower gel",0.1400304414003044,1.5281114022387519,0
+"razor, shower gel","tooth brush, toothpaste",0.23620025673940948,1.5281114022387519,0
+"deodorant, shampoo","shower gel, toilet paper",0.1388679245283019,1.5271878737582074,0
+"shower gel, toilet paper","deodorant, shampoo",0.23803363518758083,1.5271878737582074,0
+"protein bar, tooth brush","deodorant, toothpaste",0.2344139650872818,1.527013882917228,0
+"deodorant, toothpaste","protein bar, tooth brush",0.14406130268199233,1.527013882917228,0
+"deodorant, razor",gluten free bar,0.23506988564167727,1.52660740858663,0
+gluten free bar,"deodorant, razor",0.14132925897631782,1.52660740858663,0
+"cotton buds, deodorant","shampoo, shower gel",0.2375838926174497,1.524302393313917,0
+"shampoo, shower gel","cotton buds, deodorant",0.13358490566037737,1.5243023933139168,0
+"shampoo, toothpaste","body spray, shower gel",0.14483821263482283,1.523848571297808,0
+"body spray, shower gel","shampoo, toothpaste",0.23267326732673269,1.5238485712978078,0
+"oatmeal, shampoo",shower gel,0.5201900237529691,1.523823360414883,0
+"body spray, deodorant","shampoo, shower gel",0.23746701846965698,1.5235525464230597,0
+"shampoo, shower gel","body spray, deodorant",0.13584905660377358,1.5235525464230597,0
+almonds,"body spray, toothpaste",0.14408099688473522,1.5234235752700673,0
+"body spray, toothpaste",almonds,0.2300995024875622,1.523423575270067,0
+"tooth brush, toothpaste","shower gel, toilet paper",0.1385083713850837,1.5232337194626087,0
+"shower gel, toilet paper","tooth brush, toothpaste",0.2354463130659767,1.5232337194626087,0
+"deodorant, toothpaste","protein bar, shower gel",0.14099616858237546,1.5230094397951381,0
+"protein bar, shower gel","deodorant, toothpaste",0.23379923761118168,1.5230094397951381,0
+"deodorant, toothpaste","razor, tooth brush",0.13793103448275862,1.522794446932378,0
+"razor, tooth brush","deodorant, toothpaste",0.23376623376623376,1.5227944469323778,0
+"antioxydant juice, shampoo","shower gel, toothpaste",0.23371647509578547,1.5224703101833503,0
+"shower gel, toothpaste","antioxydant juice, shampoo",0.14022988505747128,1.5224703101833503,0
+"tooth brush, toothpaste","deodorant, protein bar",0.14307458143074583,1.5222490822813146,0
+"deodorant, protein bar","tooth brush, toothpaste",0.23529411764705882,1.5222490822813144,0
+"shampoo, tooth brush","antioxydant juice, shower gel",0.14341692789968655,1.5220815281838143,0
+"antioxydant juice, shower gel","shampoo, tooth brush",0.22846441947565543,1.5220815281838143,0
+"gluten free bar, tooth brush",cotton buds,0.30155979202772965,1.5214004700461303,0
+cotton buds,"gluten free bar, tooth brush",0.1032640949554896,1.5214004700461303,0
+"tooth brush, toothpaste","body spray, shower gel",0.14459665144596653,1.5213070964630713,0
+"body spray, shower gel","tooth brush, toothpaste",0.23514851485148516,1.521307096463071,0
+"tooth brush, toothpaste","protein bar, shower gel",0.14079147640791478,1.5207984001825712,0
+"protein bar, shower gel","tooth brush, toothpaste",0.23506988564167727,1.5207984001825712,0
+"gluten free bar, shampoo",cotton buds,0.3012048192771084,1.51960959565264,0
+cotton buds,"gluten free bar, shampoo",0.10385756676557864,1.51960959565264,0
+"shower gel, tooth brush",nonfat milk,0.1705246913580247,1.5195287224681007,0
+nonfat milk,"shower gel, tooth brush",0.23165618448637318,1.5195287224681007,0
+"deodorant, shower gel","protein bar, toothpaste",0.1388679245283019,1.5193259027221293,0
+"protein bar, toothpaste","deodorant, shower gel",0.23680823680823682,1.5193259027221293,0
+"shampoo, tooth brush","deodorant, energy bar",0.13793103448275862,1.5188493835983563,0
+"deodorant, energy bar","shampoo, tooth brush",0.22797927461139894,1.5188493835983563,0
+"body spray, cotton buds",shampoo,0.5218340611353711,1.5181763701956845,0
+"cotton buds, tooth brush","deodorant, toothpaste",0.2329317269076305,1.517358322177599,0
+"deodorant, toothpaste","cotton buds, tooth brush",0.1333333333333333,1.517358322177599,0
+"razor, tooth brush","shampoo, shower gel",0.2363636363636364,1.516473413379074,0
+"shampoo, shower gel","razor, tooth brush",0.13735849056603774,1.516473413379074,0
+"deodorant, toothpaste","body spray, shower gel",0.14406130268199233,1.5156746709153675,0
+"body spray, shower gel","deodorant, toothpaste",0.23267326732673269,1.5156746709153675,0
+"shampoo, tooth brush",nonfat milk,0.1700626959247649,1.515411926683885,0
+nonfat milk,"shampoo, tooth brush",0.22746331236897274,1.515411926683885,0
+"deodorant, tooth brush","shampoo, toothpaste",0.23137254901960785,1.515329768270945,0
+"shampoo, toothpaste","deodorant, tooth brush",0.2272727272727273,1.515329768270945,0
+"deodorant, shampoo, toilet paper",toothpaste,0.5216284987277354,1.5144685340452455,0
+"deodorant, tooth brush","energy bar, shampoo",0.1380392156862745,1.5141566097406705,0
+"energy bar, shampoo","deodorant, tooth brush",0.22709677419354837,1.5141566097406705,0
+"body spray, shampoo",cotton buds,0.2998745294855709,1.5128981454936725,0
+cotton buds,"body spray, shampoo",0.14183976261127595,1.5128981454936725,0
+"cotton buds, tooth brush",gluten free bar,0.2329317269076305,1.5127216275338176,0
+gluten free bar,"cotton buds, tooth brush",0.13292589763177998,1.5127216275338173,0
+"deodorant, shower gel","cotton buds, tooth brush",0.1328301886792453,1.5116324417165519,0
+"cotton buds, tooth brush","deodorant, shower gel",0.23560910307898258,1.5116324417165516,0
+"shampoo, shower gel","antioxydant juice, deodorant",0.13811320754716983,1.5110686967290743,0
+"antioxydant juice, deodorant","shampoo, shower gel",0.23552123552123552,1.511068696729074,0
+"tooth brush, toothpaste","cotton buds, deodorant",0.1324200913242009,1.5110110018080967,0
+"cotton buds, deodorant","tooth brush, toothpaste",0.23355704697986576,1.5110110018080967,0
+"cotton buds, gluten free bar",shampoo,0.5192878338278932,1.5107686089565093,0
+"deodorant, protein bar, toothpaste",shower gel,0.5154061624649859,1.5098097129961563,0
+"shampoo, tooth brush","toilet paper, toothpaste",0.14341692789968655,1.5088951783109348,0
+"toilet paper, toothpaste","shampoo, tooth brush",0.22648514851485152,1.5088951783109348,0
+"gluten free bar, razor",toothpaste,0.5193370165745856,1.5078155662228663,0
+"oatmeal, shampoo",tooth brush,0.5083135391923991,1.5077367050504482,0
+"antioxydant juice, toothpaste","shower gel, tooth brush",0.2297979797979798,1.5073399894001747,0
+"shower gel, tooth brush","antioxydant juice, toothpaste",0.14043209876543208,1.5073399894001744,0
+"deodorant, toothpaste","shampoo, tooth brush",0.2260536398467433,1.506020370170192,0
+"shampoo, tooth brush","deodorant, toothpaste",0.23119122257053293,1.5060203701701917,0
+"cotton buds, toilet paper",toothpaste,0.5184381778741866,1.5052059255834902,0
+"shower gel, tooth brush","deodorant, shampoo",0.2345679012345679,1.5049522478453297,0
+"deodorant, shampoo","shower gel, tooth brush",0.22943396226415094,1.5049522478453297,0
+"shower gel, toothpaste","protein bar, tooth brush",0.1417624521072797,1.5026466401047192,0
+"protein bar, tooth brush","shower gel, toothpaste",0.23067331670822944,1.502646640104719,0
+"protein bar, tooth brush","shampoo, toothpaste",0.22942643391521197,1.5025840637235879,0
+"shampoo, toothpaste","protein bar, tooth brush",0.14175654853620956,1.5025840637235879,0
+"cotton buds, shampoo",toilet paper,0.31362467866323906,1.5020413483471524,0
+toilet paper,"cotton buds, shampoo",0.13746478873239437,1.5020413483471524,0
+"nonfat milk, toothpaste",deodorant,0.5145631067961165,1.5006178287731686,0
+"antioxydant juice, deodorant","shampoo, toothpaste",0.22908622908622908,1.5003559579830767,0
+"shampoo, toothpaste","antioxydant juice, deodorant",0.13713405238828968,1.5003559579830767,0
+"deodorant, shower gel","body spray, toothpaste",0.1418867924528302,1.5002234112456585,0
+"body spray, toothpaste","deodorant, shower gel",0.23383084577114427,1.5002234112456585,0
+"body spray, toothpaste","shampoo, shower gel",0.23383084577114427,1.5002234112456585,0
+"shampoo, shower gel","body spray, toothpaste",0.1418867924528302,1.5002234112456585,0
+"deodorant, protein bar","shower gel, toothpaste",0.23028785982478098,1.500135706031006,0
+"shower gel, toothpaste","deodorant, protein bar",0.14099616858237546,1.5001357060310059,0
+"razor, toothpaste",gluten free bar,0.23095823095823098,1.4999052111351578,0
+gluten free bar,"razor, toothpaste",0.1436210847975554,1.4999052111351578,0
+"shower gel, toilet paper","shampoo, toothpaste",0.22897800776196636,1.4996471833470542,0
+"shampoo, toothpaste","shower gel, toilet paper",0.13636363636363638,1.4996471833470542,0
+"shower gel, toilet paper","shampoo, tooth brush",0.22509702457956013,1.499647183347054,0
+"shampoo, tooth brush","shower gel, toilet paper",0.13636363636363635,1.4996471833470537,0
+"deodorant, shower gel","antioxydant juice, shampoo",0.13811320754716983,1.4994896262560546,0
+"antioxydant juice, shampoo","deodorant, shower gel",0.23371647509578547,1.4994896262560546,0
+"deodorant, nonfat milk",shampoo,0.5152224824355972,1.498941246812119,0
+"deodorant, shampoo","razor, toothpaste",0.14339622641509436,1.4975569051040754,0
+"razor, toothpaste","deodorant, shampoo",0.23341523341523343,1.4975569051040751,0
+"deodorant, shampoo, tooth brush",cotton buds,0.2967741935483871,1.4972566286972335,0
+cotton buds,"deodorant, shampoo, tooth brush",0.10919881305637982,1.4972566286972335,0
+"deodorant, toothpaste","antioxydant juice, shower gel",0.14099616858237546,1.4963900488374204,0
+"antioxydant juice, shower gel","deodorant, toothpaste",0.22971285892634205,1.4963900488374204,0
+"antioxydant juice, shower gel","shampoo, toothpaste",0.22846441947565543,1.4962835361806988,0
+"shampoo, toothpaste","antioxydant juice, shower gel",0.14098613251155626,1.4962835361806988,0
+"body spray, tooth brush, toothpaste",shower gel,0.510752688172043,1.496178015903011,0
+"nonfat milk, tooth brush",shampoo,0.514218009478673,1.4960189249069813,0
+"shampoo, tooth brush","shower gel, toothpaste",0.22962382445141066,1.4958100625758175,0
+"shower gel, toothpaste","shampoo, tooth brush",0.22452107279693484,1.4958100625758175,0
+cotton buds,"energy bar, tooth brush",0.13353115727002968,1.4955841475000295,0
+"energy bar, tooth brush",cotton buds,0.2964426877470356,1.4955841475000293,0
+"almonds, toilet paper",toothpaste,0.5150602409638554,1.4953986026071497,0
+"protein bar, shampoo, shower gel",tooth brush,0.5038167938931297,1.4943986618581633,0
+"low fat yogurt, shampoo",deodorant,0.5124153498871332,1.4943543359830256,0
+"protein bar, shampoo, tooth brush",deodorant,0.5123762376237624,1.4942402730839124,0
+"antioxydant juice, deodorant","shower gel, tooth brush",0.22779922779922782,1.4942293483960152,0
+"shower gel, tooth brush","antioxydant juice, deodorant",0.13657407407407407,1.494229348396015,0
+"gluten free bar, shower gel",tooth brush,0.5035714285714286,1.4936708703020636,0
+"body spray, deodorant",almonds,0.22559366754617413,1.4935917194782136,0
+almonds,"body spray, deodorant",0.13317757009345793,1.4935917194782136,0
+"razor, shampoo, toothpaste",deodorant,0.5121293800539084,1.4935203635808836,0
+"razor, shampoo, tooth brush",shower gel,0.5098039215686274,1.4933987378548939,0
+"shampoo, shower gel",nonfat milk,0.16754716981132076,1.492996321348048,0
+nonfat milk,"shampoo, shower gel",0.23270440251572327,1.492996321348048,0
+"deodorant, toothpaste","antioxydant juice, tooth brush",0.13486590038314175,1.492832056194125,0
+"antioxydant juice, tooth brush","deodorant, toothpaste",0.22916666666666663,1.4928320561941248,0
+"deodorant, shower gel","toilet paper, toothpaste",0.1418867924528302,1.4927965626751356,0
+"toilet paper, toothpaste","deodorant, shower gel",0.23267326732673269,1.4927965626751356,0
+"deodorant, shower gel","shampoo, toothpaste",0.2279245283018868,1.492747623339245,0
+"shampoo, toothpaste","deodorant, shower gel",0.23266563944530047,1.492747623339245,0
+"shower gel, toilet paper, tooth brush",toothpaste,0.5141242937853107,1.4926812231792779,0
+"toilet paper, toothpaste",cotton buds,0.2957920792079208,1.4923017598495754,0
+cotton buds,"toilet paper, toothpaste",0.14183976261127595,1.4923017598495754,0
+"protein bar, toothpaste",antioxydant juice,0.314028314028314,1.4922049734794283,0
+antioxydant juice,"protein bar, toothpaste",0.1363890441587479,1.4922049734794283,0
+"shower gel, tooth brush","deodorant, razor",0.1381172839506173,1.4919123645034276,0
+"deodorant, razor","shower gel, tooth brush",0.22744599745870395,1.4919123645034276,0
+"cotton buds, shampoo, shower gel",deodorant,0.5115606936416185,1.491861906225523,0
+"protein bar, shampoo, shower gel",deodorant,0.5114503816793894,1.4915402039987957,0
+"razor, tooth brush","deodorant, shower gel",0.2324675324675325,1.4914765988728256,0
+"deodorant, shower gel","razor, tooth brush",0.13509433962264153,1.4914765988728256,0
+"cotton buds, deodorant, shampoo",tooth brush,0.5027322404371585,1.4911817082890035,0
+"protein bar, shower gel, toothpaste",tooth brush,0.5027173913043479,1.4911376634606635,0
+"tooth brush, toothpaste","shampoo, toilet paper",0.13926940639269408,1.4910947402321064,0
+"shampoo, toilet paper","tooth brush, toothpaste",0.23047858942065494,1.4910947402321064,0
+"deodorant, low fat yogurt",shampoo,0.5124153498871332,1.4907744316873783,0
+"deodorant, protein bar, shampoo",shower gel,0.5088607594936709,1.4906358774830106,0
+"deodorant, shower gel","antioxydant juice, toothpaste",0.1388679245283019,1.4905507909281497,0
+"antioxydant juice, toothpaste","deodorant, shower gel",0.23232323232323235,1.4905507909281497,0
+"cotton buds, shampoo","deodorant, toothpaste",0.22879177377892032,1.4903899378502694,0
+"deodorant, toothpaste","cotton buds, shampoo",0.13639846743295017,1.4903899378502692,0
+"gluten free bar, razor",deodorant,0.511049723756906,1.4903717672924386,0
+"shampoo, toothpaste","protein bar, shower gel",0.13790446841294302,1.489613578117444,0
+"protein bar, shower gel","shampoo, toothpaste",0.22744599745870395,1.489613578117444,0
+"protein bar, shower gel, tooth brush",shampoo,0.5116279069767441,1.488483517183197,0
+"deodorant, shampoo","energy bar, tooth brush",0.1328301886792453,1.4877331145747883,0
+"energy bar, tooth brush","deodorant, shampoo",0.2318840579710145,1.487733114574788,0
+"body spray, tooth brush","shampoo, shower gel",0.23186528497409328,1.4876126698602017,0
+"shampoo, shower gel","body spray, tooth brush",0.13509433962264153,1.4876126698602017,0
+"gluten free bar, shower gel",body spray,0.31785714285714284,1.4871235946222185,0
+"protein bar, shampoo, toothpaste",tooth brush,0.5013623978201636,1.4871185428713225,0
+"deodorant, shower gel","shampoo, toilet paper",0.1388679245283019,1.4867962549308495,0
+"shampoo, toilet paper","deodorant, shower gel",0.23173803526448364,1.4867962549308495,0
+"almonds, body spray",shampoo,0.5106951871657754,1.4857699473293144,0
+"shampoo, tooth brush, toothpaste",toilet paper,0.3101694915254237,1.4854934351873956,0
+toilet paper,"shampoo, tooth brush, toothpaste",0.10309859154929578,1.4854934351873956,0
+"nonfat milk, shampoo",shower gel,0.5068493150684932,1.4847436345269678,0
+"deodorant, shampoo","shower gel, toothpaste",0.2279245283018868,1.4847405479650113,0
+"shampoo, shower gel","deodorant, toothpaste",0.2279245283018868,1.4847405479650113,0
+"deodorant, toothpaste","shampoo, shower gel",0.23141762452107278,1.484740547965011,0
+"shower gel, toothpaste","deodorant, shampoo",0.23141762452107278,1.484740547965011,0
+razor,"toilet paper, toothpaste",0.14107648725212465,1.4842713095672175,0
+"toilet paper, toothpaste",razor,0.30816831683168316,1.4842713095672173,0
+"energy bar, shampoo, tooth brush",deodorant,0.5086705202312138,1.4834333078852655,0
+"shower gel, tooth brush","deodorant, toilet paper",0.1388888888888889,1.483284477945282,0
+"deodorant, toilet paper","shower gel, tooth brush",0.22613065326633164,1.4832844779452818,0
+"nonfat milk, shower gel",tooth brush,0.5,1.4830774598743894,0
+"razor, shower gel, toothpaste",tooth brush,0.5,1.4830774598743894,0
+"shampoo, shower gel","deodorant, toilet paper",0.1388679245283019,1.4830605859486112,0
+"deodorant, toilet paper","shampoo, shower gel",0.23115577889447236,1.483060585948611,0
+"shower gel, toilet paper, tooth brush",deodorant,0.5084745762711864,1.4828618774893159,0
+"razor, toothpaste","shower gel, tooth brush",0.22604422604422605,1.4827175660508995,0
+"shower gel, tooth brush","razor, toothpaste",0.1419753086419753,1.4827175660508993,0
+"toilet paper, tooth brush","shampoo, shower gel",0.23107569721115537,1.4825467939562504,0
+"shampoo, shower gel","toilet paper, tooth brush",0.13132075471698113,1.4825467939562504,0
+"shampoo, shower gel","antioxydant juice, toothpaste",0.13811320754716983,1.482449971412236,0
+"antioxydant juice, toothpaste","shampoo, shower gel",0.23106060606060608,1.4824499714122357,0
+"deodorant, shower gel, tooth brush",toothpaste,0.510569105691057,1.482359278510818,0
+toothpaste,"deodorant, shower gel, tooth brush",0.10724043715846994,1.4823592785108177,0
+"energy bar, shower gel",toilet paper,0.30937098844672656,1.481669167766548,0
+toilet paper,"energy bar, shower gel",0.13577464788732393,1.4816691677665477,0
+"deodorant, tooth brush","antioxydant juice, toothpaste",0.1380392156862745,1.4816557734204794,0
+"antioxydant juice, toothpaste","deodorant, tooth brush",0.2222222222222222,1.4816557734204792,0
+shower gel,"deodorant, tooth brush, toothpaste",0.10820124052377672,1.48118960659038,0
+"deodorant, tooth brush, toothpaste",shower gel,0.5056360708534622,1.4811896065903798,0
+"cotton buds, protein bar",deodorant,0.5079006772009029,1.4811882184853777,0
+"antioxydant juice, tooth brush, toothpaste",shower gel,0.5055555555555555,1.4809537483727697,0
+"deodorant, toothpaste","antioxydant juice, shampoo",0.13639846743295017,1.4808727607247885,0
+"antioxydant juice, shampoo","deodorant, toothpaste",0.22733077905491697,1.4808727607247885,0
+"antioxydant juice, shampoo, tooth brush",shower gel,0.505524861878453,1.4808638355715815,0
+"deodorant, shower gel, toothpaste",tooth brush,0.4992050874403816,1.4807196260749071,0
+tooth brush,"deodorant, shower gel, toothpaste",0.10956036287508723,1.4807196260749071,0
+"shower gel, tooth brush","shampoo, toothpaste",0.22608024691358022,1.4806688590233787,0
+"shampoo, toothpaste","shower gel, tooth brush",0.22573189522342063,1.4806688590233787,0
+"deodorant, protein bar, shower gel",shampoo,0.5088607594936709,1.480433030956775,0
+"shower gel, tooth brush","body spray, deodorant",0.13194444444444445,1.4797621665200822,0
+"body spray, deodorant","shower gel, tooth brush",0.22559366754617413,1.479762166520082,0
+"cotton buds, protein bar",tooth brush,0.4988713318284424,1.47972965522456,0
+"deodorant, razor","tooth brush, toothpaste",0.22871664548919948,1.4796957407181772,0
+"tooth brush, toothpaste","deodorant, razor",0.136986301369863,1.479695740718177,0
+"deodorant, shampoo",nonfat milk,0.1660377358490566,1.479545904038606,0
+nonfat milk,"deodorant, shampoo",0.23060796645702306,1.479545904038606,0
+"low fat yogurt, shower gel",deodorant,0.5070422535211268,1.4786848017780785,0
+"antioxydant juice, tooth brush","deodorant, shower gel",0.23046875,1.478652712264151,0
+"deodorant, shower gel","antioxydant juice, tooth brush",0.13358490566037737,1.478652712264151,0
+"protein bar, toothpaste","shampoo, shower gel",0.23037323037323038,1.478039872756854,0
+"shampoo, shower gel","protein bar, toothpaste",0.13509433962264153,1.478039872756854,0
+cotton buds,"energy bar, shampoo",0.13471810089020772,1.4777271944098787,0
+"energy bar, shampoo",cotton buds,0.2929032258064516,1.4777271944098784,0
+"almonds, antioxydant juice",toothpaste,0.5089285714285714,1.477596238290398,0
+"shower gel, tooth brush","toilet paper, toothpaste",0.14043209876543208,1.4774916727783889,0
+"toilet paper, toothpaste","shower gel, tooth brush",0.22524752475247525,1.4774916727783889,0
+"almonds, shower gel",body spray,0.3156934306569343,1.477000470013538,0
+"antioxydant juice, deodorant, shampoo",shower gel,0.5041322314049588,1.4767843208730373,0
+"body spray, shampoo, toothpaste",shower gel,0.5040214477211796,1.476459795684958,0
+"shampoo, tooth brush","body spray, shower gel",0.14028213166144202,1.4759138629380182,0
+"body spray, shower gel","shampoo, tooth brush",0.22153465346534656,1.4759138629380182,0
+"energy bar, toothpaste",toilet paper,0.30809399477806787,1.4755532673849887,0
+toilet paper,"energy bar, toothpaste",0.13295774647887323,1.4755532673849887,0
+toilet paper,"antioxydant juice, toothpaste",0.13746478873239437,1.475490112391521,0
+"antioxydant juice, toothpaste",toilet paper,0.30808080808080807,1.4754901123915207,0
+"shower gel, toothpaste",nonfat milk,0.16551724137931034,1.4749078291043158,0
+nonfat milk,"shower gel, toothpaste",0.22641509433962267,1.4749078291043158,0
+"deodorant, tooth brush","razor, toothpaste",0.1411764705882353,1.4743749096690273,0
+"razor, toothpaste","deodorant, tooth brush",0.22113022113022113,1.4743749096690273,0
+"shampoo, toilet paper, tooth brush",deodorant,0.505524861878453,1.4742596400784664,0
+"razor, shower gel, toothpaste",deodorant,0.5054347826086957,1.4739969423521517,0
+"deodorant, tooth brush","antioxydant juice, shower gel",0.1388235294117647,1.4733318645810383,0
+"antioxydant juice, shower gel","deodorant, tooth brush",0.22097378277153557,1.4733318645810383,0
+"shower gel, tooth brush","body spray, shampoo",0.1381172839506173,1.4731932633176883,0
+"body spray, shampoo","shower gel, tooth brush",0.2245922208281054,1.4731932633176883,0
+"body spray, deodorant, shampoo",shower gel,0.5027932960893854,1.472862098571973,0
+"deodorant, razor, shampoo",shower gel,0.5026455026455027,1.4724291585077252,0
+"body spray, tooth brush",gluten free bar,0.2266839378238342,1.4721467956000112,0
+gluten free bar,"body spray, tooth brush",0.13368983957219252,1.4721467956000112,0
+"cotton buds, deodorant, tooth brush",shampoo,0.5054945054945055,1.4706395589352468,0
+"tooth brush, toothpaste","antioxydant juice, shower gel",0.1385083713850837,1.4699870975587972,0
+"antioxydant juice, shower gel","tooth brush, toothpaste",0.22721598002496876,1.4699870975587972,0
+"nonfat milk, shampoo",tooth brush,0.4954337899543379,1.4695333734828424,0
+almonds,"energy bar, shampoo",0.1339563862928349,1.4693719224198576,0
+"energy bar, shampoo",almonds,0.22193548387096776,1.4693719224198574,0
+"antioxydant juice, shampoo",cotton buds,0.29118773946360155,1.4690723876439624,0
+cotton buds,"antioxydant juice, shampoo",0.13531157270029673,1.4690723876439624,0
+"low fat yogurt, toothpaste",deodorant,0.5036144578313253,1.4686883382586953,0
+"deodorant, energy bar","shower gel, toothpaste",0.22538860103626943,1.4682210708117442,0
+"shower gel, toothpaste","deodorant, energy bar",0.1333333333333333,1.468221070811744,0
+"deodorant, nonfat milk",shower gel,0.5011709601873536,1.4681096941945877,0
+"shampoo, toilet paper, tooth brush",toothpaste,0.505524861878453,1.46771408839779,0
+"cotton buds, deodorant, toothpaste",shampoo,0.5042492917847026,1.4670168478650776,0
+body spray,"almonds, toothpaste",0.10181618051733628,1.4670158484370774,0
+"almonds, toothpaste",body spray,0.3135593220338983,1.4670158484370772,0
+"antioxydant juice, toilet paper",toothpaste,0.505175983436853,1.4667011732229123,0
+"shampoo, tooth brush","antioxydant juice, deodorant",0.13401253918495298,1.466204112755837,0
+"antioxydant juice, deodorant","shampoo, tooth brush",0.22007722007722008,1.466204112755837,0
+"razor, toothpaste","deodorant, shower gel",0.22850122850122853,1.4660293913124105,0
+"deodorant, shower gel","razor, toothpaste",0.14037735849056604,1.4660293913124103,0
+"shower gel, toilet paper, toothpaste",deodorant,0.5026737967914439,1.465945093147192,0
+"deodorant, shampoo","antioxydant juice, shower gel",0.13811320754716983,1.4657932301604129,0
+"antioxydant juice, shower gel","deodorant, shampoo",0.22846441947565543,1.4657932301604129,0
+shampoo,"protein bar, tooth brush",0.13826146475017112,1.465537047183547,0
+"protein bar, tooth brush",shampoo,0.5037406483790523,1.4655370471835467,0
+"tooth brush, toothpaste","antioxydant juice, deodorant",0.1339421613394216,1.4654341229683694,0
+"antioxydant juice, deodorant","tooth brush, toothpaste",0.2265122265122265,1.4654341229683694,0
+"razor, toothpaste",toilet paper,0.3058968058968059,1.4650302799598576,0
+toilet paper,"razor, toothpaste",0.14028169014084507,1.4650302799598576,0
+"nonfat milk, shampoo",deodorant,0.502283105022831,1.4648057206857932,0
+"antioxydant juice, shampoo, toothpaste",shower gel,0.5,1.4646795313576844,0
+"oatmeal, tooth brush",shower gel,0.5,1.4646795313576844,0
+deodorant,"razor, shower gel",0.13413379073756435,1.463762971835731,0
+"razor, shower gel",deodorant,0.5019255455712451,1.4637629718357308,0
+"protein bar, shower gel",deodorant,0.5019059720457433,1.4637058896606736,0
+deodorant,"protein bar, shower gel",0.13550600343053174,1.4637058896606736,0
+"deodorant, tooth brush","razor, shampoo",0.13411764705882354,1.4635868005738881,0
+"razor, shampoo","deodorant, tooth brush",0.2195121951219512,1.463586800573888,0
+"razor, toilet paper",toothpaste,0.5040485829959515,1.4634279385411828,0
+"shampoo, toothpaste","razor, shower gel",0.13405238828967642,1.4628746506425407,0
+"razor, shower gel","shampoo, toothpaste",0.22336328626444157,1.4628746506425407,0
+"cotton buds, deodorant, toothpaste",tooth brush,0.49291784702549574,1.4620706969866502,0
+"protein bar, shower gel, tooth brush",deodorant,0.5012919896640827,1.4619153358951518,0
+"oatmeal, tooth brush",shampoo,0.5023474178403756,1.4614837094664728,0
+"nonfat milk, shower gel",shampoo,0.502262443438914,1.4612364927016455,0
+"deodorant, oatmeal",shower gel,0.4987834549878346,1.4611158342010966,0
+"cotton buds, shampoo",gluten free bar,0.2249357326478149,1.4607934784102938,0
+gluten free bar,"cotton buds, shampoo",0.13368983957219252,1.4607934784102938,0
+"deodorant, tooth brush",nonfat milk,0.16392156862745097,1.460688946438114,0
+nonfat milk,"deodorant, tooth brush",0.2190775681341719,1.460688946438114,0
+"body spray, shampoo, tooth brush",shower gel,0.49860724233983295,1.460599644083708,0
+"deodorant, tooth brush","toilet paper, toothpaste",0.1388235294117647,1.4605678509027373,0
+"toilet paper, toothpaste","deodorant, tooth brush",0.21905940594059406,1.4605678509027373,0
+"body spray, deodorant, tooth brush",shower gel,0.4985422740524781,1.4604093286423558,0
+"green tea, toothpaste",tooth brush,0.49224806201550386,1.4600840108840887,0
+"deodorant, shower gel","cotton buds, shampoo",0.13358490566037737,1.4596468933404474,0
+"cotton buds, shampoo","deodorant, shower gel",0.22750642673521854,1.4596468933404474,0
+"almonds, deodorant",toothpaste,0.5027223230490018,1.4595773457102335,0
+"body spray, deodorant, shower gel",toothpaste,0.5026737967914439,1.4594364571461966,0
+"deodorant, razor, shampoo",toothpaste,0.5026455026455027,1.4593543094226153,0
+toilet paper,"cotton buds, deodorant",0.12788732394366198,1.459288779657813,0
+"cotton buds, deodorant",toilet paper,0.3046979865771812,1.4592887796578127,0
+"shampoo, tooth brush",cotton buds,0.28918495297805646,1.4589681218198562,0
+cotton buds,"shampoo, tooth brush",0.21899109792284865,1.4589681218198562,0
+"deodorant, toilet paper, tooth brush",shampoo,0.5013698630136987,1.4586397007116538,0
+tooth brush,"protein bar, shower gel",0.1350314026517795,1.4585793569793868,0
+"protein bar, shower gel",tooth brush,0.4917407878017789,1.4585793569793866,0
+"body spray, shampoo",gluten free bar,0.2245922208281054,1.4585626197553279,0
+gluten free bar,"body spray, shampoo",0.13674560733384264,1.4585626197553279,0
+deodorant,"shampoo, tooth brush, toothpaste",0.1012006861063465,1.4581475128644943,0
+"shampoo, tooth brush, toothpaste",deodorant,0.5,1.458147512864494,0
+"protein bar, shower gel, toothpaste",deodorant,0.5,1.458147512864494,0
+"shampoo, shower gel, toilet paper",deodorant,0.5,1.458147512864494,0
+"protein bar, shampoo",tooth brush,0.49148418491484186,1.4578182330638767,0
+tooth brush,"protein bar, shampoo",0.1409630146545708,1.4578182330638765,0
+"deodorant, shower gel","energy bar, toothpaste",0.13132075471698113,1.4573860781319277,0
+"energy bar, toothpaste","deodorant, shower gel",0.227154046997389,1.4573860781319277,0
+"shower gel, toilet paper",antioxydant juice,0.30659767141009053,1.4568959221113358,0
+antioxydant juice,"shower gel, toilet paper",0.1324762437115707,1.4568959221113358,0
+"deodorant, protein bar, shower gel",tooth brush,0.4911392405063291,1.4567950745095268,0
+"deodorant, tooth brush","antioxydant juice, shampoo",0.13411764705882354,1.4561099842235745,0
+"antioxydant juice, shampoo","deodorant, tooth brush",0.21839080459770116,1.4561099842235745,0
+"shampoo, shower gel, tooth brush",deodorant,0.4991789819376026,1.455753181973091,0
+deodorant,"shampoo, shower gel, tooth brush",0.10428816466552315,1.455753181973091,0
+"deodorant, razor",shower gel,0.49682337992376113,1.4553740705485505,0
+shower gel,"deodorant, razor",0.13473466574776016,1.4553740705485503,0
+"antioxydant juice, shampoo",shower gel,0.49680715197956576,1.4553265330731526,0
+shower gel,"antioxydant juice, shampoo",0.13404548587181253,1.4553265330731524,0
+tooth brush,"deodorant, protein bar",0.13677599441730637,1.4552349543698642,0
+"deodorant, protein bar",tooth brush,0.49061326658322907,1.455234954369864,0
+"energy bar, shower gel","deodorant, toothpaste",0.22336328626444157,1.4550278134360288,0
+"razor, shampoo","shower gel, toothpaste",0.22336328626444157,1.4550278134360288,0
+"deodorant, toothpaste","energy bar, shower gel",0.1333333333333333,1.4550278134360286,0
+"shower gel, toothpaste","razor, shampoo",0.1333333333333333,1.4550278134360286,0
+"shampoo, tooth brush, toothpaste",shower gel,0.49661016949152537,1.4547495006366151,0
+shower gel,"shampoo, tooth brush, toothpaste",0.10096485182632667,1.4547495006366151,0
+"deodorant, energy bar, tooth brush",shampoo,0.5,1.4546543463381245,0
+"cotton buds, shampoo, tooth brush",deodorant,0.4986449864498645,1.4541958935884385,0
+"cotton buds, deodorant, shower gel",tooth brush,0.49025069637883006,1.4541595149743316,0
+toothpaste,"toilet paper, tooth brush",0.1287568306010929,1.4536013505177832,0
+"toilet paper, tooth brush",toothpaste,0.50066401062417,1.453601350517783,0
+"deodorant, shampoo","protein bar, toothpaste",0.1328301886792453,1.4532682547776887,0
+"protein bar, toothpaste","deodorant, shampoo",0.2265122265122265,1.4532682547776887,0
+"protein bar, shower gel",shampoo,0.49936467598475215,1.452805992657898,0
+shampoo,"protein bar, shower gel",0.13449691991786447,1.452805992657898,0
+"green tea, shower gel",tooth brush,0.4896421845574388,1.4523545746415867,0
+"deodorant, green tea",tooth brush,0.4896030245746692,1.4522384200660372,0
+"shampoo, toilet paper","shower gel, toothpaste",0.22292191435768263,1.4521526390457165,0
+"shower gel, toothpaste","shampoo, toilet paper",0.13563218390804596,1.4521526390457162,0
+"protein bar, toilet paper",deodorant,0.4979253112033195,1.452097108246799,0
+"almonds, deodorant",body spray,0.31034482758620685,1.4519765433738825,0
+"deodorant, nonfat milk",tooth brush,0.4894613583138173,1.451818215989449,0
+"protein bar, razor",shampoo,0.498989898989899,1.4517156506889566,0
+"body spray, shower gel, tooth brush",toothpaste,0.5,1.4516734972677594,0
+"cotton buds, razor",shampoo,0.49885057471264366,1.451310313358037,0
+"protein bar, toothpaste",tooth brush,0.4890604890604891,1.4506291756815135,0
+tooth brush,"protein bar, toothpaste",0.13258897418004187,1.4506291756815135,0
+"razor, shampoo, shower gel",deodorant,0.4973821989528796,1.4505132326924288,0
+"deodorant, shampoo, toothpaste",razor,0.3011093502377179,1.4502722868956601,0
+razor,"deodorant, shampoo, toothpaste",0.1076487252124646,1.4502722868956601,0
+"cotton buds, shower gel, tooth brush",deodorant,0.4971751412429378,1.4499093913228867,0
+"cotton buds, tooth brush, toothpaste",deodorant,0.4971428571428571,1.4498152413624112,0
+"deodorant, protein bar, tooth brush",shower gel,0.49489795918367346,1.4497338218540345,0
+"green tea, shampoo",tooth brush,0.4885931558935361,1.4492429931091941,0
+"cotton buds, deodorant",tooth brush,0.4885906040268457,1.4492354238772558,0
+tooth brush,"cotton buds, deodorant",0.1270062805303559,1.4492354238772558,0
+"body spray, shampoo","deodorant, shower gel",0.2258469259723965,1.4489997869368625,0
+"deodorant, shower gel","body spray, shampoo",0.13584905660377358,1.4489997869368623,0
+"antioxydant juice, deodorant",toilet paper,0.30244530244530243,1.4485000090633893,0
+toilet paper,"antioxydant juice, deodorant",0.1323943661971831,1.4485000090633893,0
+"deodorant, razor, tooth brush",shower gel,0.494475138121547,1.4484952271437874,0
+"protein bar, shampoo",cotton buds,0.28710462287104627,1.448472640371967,0
+cotton buds,"protein bar, shampoo",0.1400593471810089,1.4484726403719668,0
+shower gel,"deodorant, protein bar",0.13611302549965543,1.4481812637954579,0
+"deodorant, protein bar",shower gel,0.49436795994993743,1.4481812637954576,0
+"tooth brush, toothpaste","protein bar, shampoo",0.1400304414003044,1.4481737011484037,0
+"protein bar, shampoo","tooth brush, toothpaste",0.22384428223844283,1.4481737011484037,0
+"cotton buds, toothpaste",antioxydant juice,0.30476190476190473,1.448172695573478,0
+antioxydant juice,"cotton buds, toothpaste",0.1252096143096702,1.448172695573478,0
+"oatmeal, shower gel",shampoo,0.49772727272727274,1.4480422811274969,0
+"razor, tooth brush",toothpaste,0.49870129870129876,1.4479029167553759,0
+toothpaste,"razor, tooth brush",0.13114754098360656,1.4479029167553759,0
+"deodorant, toothpaste",nonfat milk,0.16245210727969348,1.4475947211579396,0
+nonfat milk,"deodorant, toothpaste",0.22222222222222224,1.4475947211579396,0
+"shampoo, tooth brush","deodorant, razor",0.13401253918495298,1.4475738190740601,0
+"deodorant, razor","shampoo, tooth brush",0.2172808132147395,1.44757381907406,0
+"antioxydant juice, shower gel, toothpaste",tooth brush,0.4879356568364611,1.447292749046321,0
+razor,"protein bar, shampoo",0.139943342776204,1.4472729403169224,0
+"protein bar, shampoo",razor,0.3004866180048662,1.4472729403169222,0
+"energy bar, toilet paper",shower gel,0.49385245901639346,1.4466711764639424,0
+"energy bar, shower gel","shampoo, toothpaste",0.220795892169448,1.4460599994857302,0
+"shampoo, toothpaste","energy bar, shower gel",0.1325115562403698,1.44605999948573,0
+"deodorant, energy bar","shampoo, shower gel",0.22538860103626943,1.4460592433277937,0
+"shampoo, shower gel","deodorant, energy bar",0.13132075471698113,1.4460592433277935,0
+"shower gel, toothpaste","energy bar, shampoo",0.1318007662835249,1.4457268570016069,0
+"energy bar, shampoo","shower gel, toothpaste",0.22193548387096776,1.4457268570016066,0
+"body spray, deodorant",shower gel,0.4934036939313984,1.445356582395182,0
+shower gel,"body spray, deodorant",0.12887663680220537,1.445356582395182,0
+"shower gel, toilet paper",deodorant,0.4954721862871927,1.4449430722564067,0
+deodorant,"shower gel, toilet paper",0.1313893653516295,1.4449430722564067,0
+"deodorant, toilet paper, tooth brush",shower gel,0.4931506849315068,1.444615428188401,0
+"nonfat milk, tooth brush",deodorant,0.495260663507109,1.4443262094250202,0
+"protein bar, toothpaste",razor,0.29987129987129985,1.444309303232816,0
+razor,"protein bar, toothpaste",0.1320113314447592,1.444309303232816,0
+"antioxydant juice, deodorant, tooth brush",shower gel,0.4930362116991644,1.4442800949878003,0
+"deodorant, energy bar",cotton buds,0.2862694300518135,1.4442590058578435,0
+cotton buds,"deodorant, energy bar",0.1311572700296736,1.4442590058578435,0
+cotton buds,"deodorant, shower gel, tooth brush",0.10445103857566765,1.4438020795638222,0
+"deodorant, shower gel, tooth brush",cotton buds,0.28617886178861784,1.443802079563822,0
+"deodorant, razor, tooth brush",toothpaste,0.49723756906077343,1.4436532017027441,0
+"antioxydant juice, shampoo",toilet paper,0.30140485312899107,1.443516989549044,0
+toilet paper,"antioxydant juice, shampoo",0.13295774647887323,1.4435169895490438,0
+"shampoo, toilet paper",deodorant,0.49496221662468515,1.4434558502663632,0
+deodorant,"shampoo, toilet paper",0.13481989708404804,1.4434558502663632,0
+"shower gel, toilet paper, toothpaste",tooth brush,0.48663101604278075,1.443422982337641,0
+"shower gel, toothpaste",tooth brush,0.4865900383141762,1.4433014360463405,0
+tooth brush,"shower gel, toothpaste",0.22156315422191206,1.4433014360463405,0
+"protein bar, tooth brush, toothpaste",deodorant,0.49473684210526314,1.4427985916764468,0
+"deodorant, protein bar","shampoo, toothpaste",0.22027534418022526,1.4426507710909824,0
+"shampoo, toothpaste","deodorant, protein bar",0.13559322033898305,1.4426507710909824,0
+"razor, shampoo",gluten free bar,0.2220795892169448,1.4422449105677981,0
+gluten free bar,"razor, shampoo",0.13216195569136746,1.4422449105677981,0
+"shower gel, tooth brush, toothpaste",deodorant,0.49448818897637803,1.4420734457935471,0
+deodorant,"shower gel, tooth brush, toothpaste",0.1077186963979417,1.4420734457935471,0
+"antioxydant juice, toothpaste","deodorant, shampoo",0.22474747474747475,1.4419458738326665,0
+"deodorant, shampoo","antioxydant juice, toothpaste",0.13433962264150942,1.4419458738326663,0
+"deodorant, gluten free bar",shampoo,0.4956217162872154,1.4419165674735175,0
+"body spray, tooth brush",shower gel,0.4922279792746114,1.4419124920101558,0
+shower gel,"body spray, tooth brush",0.13094417643004824,1.4419124920101556,0
+"deodorant, nonfat milk",toothpaste,0.4964871194379391,1.4414743860457377,0
+"gluten free bar, shampoo",body spray,0.3080895008605852,1.4414247918634202,0
+"cotton buds, razor",deodorant,0.49425287356321834,1.441387196624672,0
+"almonds, shower gel",toothpaste,0.4963503649635036,1.441077340353396,0
+"shampoo, shower gel","energy bar, toothpaste",0.129811320754717,1.4406345140154688,0
+"energy bar, toothpaste","shampoo, shower gel",0.2245430809399478,1.4406345140154688,0
+"deodorant, shower gel","energy bar, shampoo",0.13132075471698113,1.440461594643944,0
+"energy bar, shampoo","deodorant, shower gel",0.22451612903225807,1.440461594643944,0
+"tooth brush, toothpaste","deodorant, shampoo",0.2245053272450533,1.4403922920076966,0
+"deodorant, shampoo","tooth brush, toothpaste",0.22264150943396227,1.4403922920076966,0
+"deodorant, tooth brush",cotton buds,0.2854901960784314,1.4403276895327866,0
+cotton buds,"deodorant, tooth brush",0.21602373887240356,1.4403276895327863,0
+"body spray, protein bar",shampoo,0.4949494949494949,1.4399608680922849,0
+"deodorant, razor, toothpaste",shampoo,0.4947916666666667,1.4395016968971026,0
+"shampoo, shower gel, tooth brush",razor,0.29885057471264365,1.439393051349679,0
+razor,"shampoo, shower gel, tooth brush",0.10311614730878187,1.439393051349679,0
+"deodorant, shower gel",nonfat milk,0.16150943396226417,1.4391946521102807,0
+nonfat milk,"deodorant, shower gel",0.22431865828092246,1.4391946521102807,0
+"deodorant, shampoo",low fat yogurt,0.17132075471698116,1.439128197479305,0
+low fat yogurt,"deodorant, shampoo",0.22430830039525693,1.439128197479305,0
+"deodorant, toilet paper",cotton buds,0.2851758793969849,1.4387419292307233,0
+cotton buds,"deodorant, toilet paper",0.13471810089020772,1.4387419292307233,0
+"antioxydant juice, shower gel, toothpaste",deodorant,0.4932975871313673,1.4386012995553186,0
+"deodorant, protein bar",toilet paper,0.30037546933667086,1.4385869661019939,0
+toilet paper,"deodorant, protein bar",0.13521126760563382,1.4385869661019939,0
+"tooth brush, toothpaste","deodorant, toilet paper",0.13470319634703198,1.4385827539524108,0
+"deodorant, toilet paper","tooth brush, toothpaste",0.22236180904522612,1.4385827539524105,0
+"cotton buds, shower gel",tooth brush,0.4849315068493151,1.4383819747822846,0
+tooth brush,"cotton buds, shower gel",0.12351709699930216,1.4383819747822844,0
+"deodorant, protein bar",shampoo,0.49436795994993743,1.4382690032629768,0
+shampoo,"deodorant, protein bar",0.13518138261464752,1.4382690032629768,0
+"deodorant, shower gel, tooth brush",shampoo,0.49430894308943085,1.4380973049976906,0
+shampoo,"deodorant, shower gel, tooth brush",0.10403832991101984,1.4380973049976906,0
+"cotton buds, shampoo, toothpaste",deodorant,0.49307479224376727,1.4379515639328528,0
+"shower gel, tooth brush","shampoo, toilet paper",0.13425925925925924,1.437453353857636,0
+"shampoo, toilet paper","shower gel, tooth brush",0.21914357682619645,1.4374533538576357,0
+"antioxydant juice, toilet paper",shower gel,0.4906832298136646,1.4373873661771064,0
+"low fat yogurt, tooth brush",shampoo,0.49406175771971494,1.4373781664528735,0
+"antioxydant juice, deodorant, toothpaste",shower gel,0.4906666666666667,1.4373388467723411,0
+"cotton buds, shampoo",body spray,0.30719794344473006,1.4372535592865439,0
+body spray,"cotton buds, shampoo",0.13153549807374793,1.4372535592865439,0
+"cotton buds, tooth brush",shampoo,0.49397590361445787,1.4371283903581473,0
+shampoo,"cotton buds, tooth brush",0.12628336755646818,1.4371283903581473,0
+"protein bar, toilet paper",shampoo,0.49377593360995853,1.436546615885783,0
+shower gel,"razor, shampoo",0.13163335630599587,1.4364764595086918,0
+"razor, shampoo",shower gel,0.49037227214377405,1.4364764595086916,0
+"deodorant, toilet paper",shampoo,0.4937185929648241,1.4363797942484497,0
+shampoo,"deodorant, toilet paper",0.13449691991786447,1.4363797942484495,0
+"deodorant, shampoo, tooth brush",shower gel,0.4903225806451612,1.4363308952668903,0
+shower gel,"deodorant, shampoo, tooth brush",0.10475534114403859,1.4363308952668903,0
+"almonds, body spray",toothpaste,0.4946524064171124,1.4361475775108854,0
+"razor, shower gel, tooth brush",toothpaste,0.4946236559139785,1.4360641048240201,0
+"cotton buds, toilet paper",deodorant,0.4924078091106291,1.4360064443394367,0
+"green tea, shampoo",deodorant,0.4923954372623574,1.435970364379863,0
+"oatmeal, shower gel",tooth brush,0.4840909090909091,1.435888631605659,0
+"protein bar, shampoo, tooth brush",shower gel,0.4900990099009901,1.4356759762812945,0
+"toilet paper, toothpaste",antioxydant juice,0.30198019801980197,1.43495453514049,0
+antioxydant juice,"toilet paper, toothpaste",0.1363890441587479,1.43495453514049,0
+"deodorant, shampoo, tooth brush",protein bar,0.3338709677419355,1.4349024756189048,0
+protein bar,"deodorant, shampoo, tooth brush",0.10465116279069768,1.4349024756189048,0
+"cotton buds, deodorant, shower gel",shampoo,0.4930362116991644,1.4343945365005464,0
+"deodorant, protein bar, toothpaste",shampoo,0.4929971988795518,1.4342810361653215,0
+"cotton buds, shower gel",deodorant,0.49178082191780814,1.4341779647078172,0
+deodorant,"cotton buds, shower gel",0.12315608919382504,1.4341779647078172,0
+"gluten free bar, shampoo",razor,0.29776247848537,1.4341523113904424,0
+"body spray, shower gel, toothpaste",tooth brush,0.4834605597964377,1.4340189179447023,0
+"deodorant, shampoo","energy bar, shower gel",0.13132075471698113,1.4330651294596362,0
+"energy bar, shower gel","deodorant, shampoo",0.22336328626444157,1.4330651294596362,0
+"almonds, tooth brush",toothpaste,0.4935543278084714,1.4329594742827239,0
+oatmeal,"shampoo, tooth brush",0.21507537688442213,1.432880704462753,0
+"shampoo, tooth brush",oatmeal,0.16771159874608152,1.4328807044627527,0
+"protein bar, shower gel",body spray,0.3062261753494282,1.43270705373995,0
+body spray,"protein bar, shower gel",0.13263621353880023,1.43270705373995,0
+"nonfat milk, toothpaste",tooth brush,0.4830097087378641,1.4326816238592401,0
+shower gel,"body spray, toothpaste",0.1354238456237078,1.4318881985660945,0
+"body spray, toothpaste",shower gel,0.4888059701492537,1.4318881985660943,0
+"gluten free bar, tooth brush",shower gel,0.48873483535528595,1.4316798192127105,0
+"deodorant, shower gel, toothpaste",toilet paper,0.2988871224165342,1.4314588324861732,0
+toilet paper,"deodorant, shower gel, toothpaste",0.10591549295774648,1.431458832486173,0
+"body spray, shower gel",gluten free bar,0.2202970297029703,1.430668487016769,0
+gluten free bar,"body spray, shower gel",0.1359816653934301,1.430668487016769,0
+"tooth brush, toothpaste","shampoo, shower gel",0.22298325722983256,1.430626920536458,0
+"shampoo, shower gel","tooth brush, toothpaste",0.2211320754716981,1.430626920536458,0
+"deodorant, energy bar, shampoo",tooth brush,0.48219178082191777,1.4302555229473561,0
+"shower gel, toilet paper, tooth brush",shampoo,0.4915254237288135,1.429999187925614,0
+"almonds, energy bar",shampoo,0.49142857142857144,1.4297174146866138,0
+"antioxydant juice, toothpaste",almonds,0.2159090909090909,1.429472883035967,0
+almonds,"antioxydant juice, toothpaste",0.13317757009345793,1.429472883035967,0
+"body spray, shower gel","deodorant, shampoo",0.22277227722772278,1.4292733046889596,0
+"deodorant, shampoo","body spray, shower gel",0.13584905660377358,1.4292733046889594,0
+"cotton buds, deodorant",shampoo,0.49127516778523495,1.429271116133567,0
+shampoo,"cotton buds, deodorant",0.12525667351129363,1.4292711161335667,0
+"cotton buds, toothpaste",shampoo,0.491156462585034,1.4289257660627563,0
+shampoo,"cotton buds, toothpaste",0.12354551676933608,1.4289257660627563,0
+"body spray, shampoo, shower gel",toothpaste,0.49214659685863876,1.4288723428604124,0
+"protein bar, shampoo, toothpaste",shower gel,0.48773841961852865,1.4287609597440083,0
+"antioxydant juice, tooth brush","deodorant, shampoo",0.22265624999999997,1.4285288915094339,0
+"deodorant, shampoo","antioxydant juice, tooth brush",0.1290566037735849,1.4285288915094339,0
+"deodorant, low fat yogurt",shower gel,0.48758465011286684,1.4283105136490286,0
+"antioxydant juice, protein bar",toothpaste,0.49193548387096775,1.4282594086021505,0
+"antioxydant juice, shampoo",body spray,0.3052362707535121,1.4280756949232838,0
+body spray,"antioxydant juice, shampoo",0.13153549807374793,1.4280756949232838,0
+"shampoo, shower gel, tooth brush",antioxydant juice,0.30049261083743845,1.4278857935880738,0
+antioxydant juice,"shampoo, shower gel, tooth brush",0.10229178311906093,1.4278857935880738,0
+"antioxydant juice, shower gel, toothpaste",shampoo,0.4906166219839142,1.427355203109259,0
+"antioxydant juice, toothpaste",cotton buds,0.2828282828282828,1.4268980607259538,0
+cotton buds,"antioxydant juice, toothpaste",0.13293768545994064,1.4268980607259538,0
+"razor, shower gel",shampoo,0.49037227214377405,1.4266443139952851,0
+shampoo,"razor, shower gel",0.13073237508555782,1.426644313995285,0
+"almonds, deodorant",tooth brush,0.48094373865698725,1.4265536365397937,0
+"antioxydant juice, tooth brush",shower gel,0.48697916666666663,1.4265368352285779,0
+shower gel,"antioxydant juice, tooth brush",0.12887663680220537,1.4265368352285779,0
+"nonfat milk, toothpaste",shampoo,0.49029126213592233,1.4264086308752484,0
+"body spray, protein bar",shower gel,0.48686868686868684,1.426213200231119,0
+"protein bar, tooth brush, toothpaste",shower gel,0.4868421052631579,1.4261353331640612,0
+"deodorant, shampoo",shower gel,0.48679245283018874,1.425989883359557,0
+shower gel,"deodorant, shampoo",0.2222605099931082,1.425989883359557,0
+"antioxydant juice, tooth brush, toothpaste",deodorant,0.4888888888888889,1.4257442348008387,0
+"cotton buds, shower gel",antioxydant juice,0.3,1.4255449972051424,0
+antioxydant juice,"cotton buds, shower gel",0.12241475684740077,1.4255449972051424,0
+"protein bar, tooth brush",deodorant,0.4887780548628429,1.4254210100819993,0
+deodorant,"protein bar, tooth brush",0.1344768439108062,1.4254210100819993,0
+"deodorant, shower gel, toilet paper",toothpaste,0.4908616187989556,1.4251416056727875,0
+"body spray, shampoo",antioxydant juice,0.2998745294855709,1.424948784324672,0
+antioxydant juice,"body spray, shampoo",0.13359418669647846,1.4249487843246718,0
+"razor, tooth brush","deodorant, shampoo",0.2220779220779221,1.424818426856163,0
+"deodorant, shampoo","razor, tooth brush",0.1290566037735849,1.4248184268561628,0
+"antioxydant juice, deodorant, shower gel",toothpaste,0.4906666666666667,1.424575591985428,0
+"deodorant, green tea",shampoo,0.4896030245746692,1.4244063353556684,0
+"deodorant, shower gel, toothpaste",razor,0.2957074721780604,1.4242545161392022,0
+razor,"deodorant, shower gel, toothpaste",0.10538243626062324,1.4242545161392022,0
+toilet paper,"deodorant, toothpaste",0.21859154929577468,1.4239438778263451,0
+"deodorant, toothpaste",toilet paper,0.2973180076628352,1.423943877826345,0
+"antioxydant juice, deodorant, shampoo",toothpaste,0.4903581267217631,1.423679793463698,0
+"antioxydant juice, shower gel, tooth brush",shampoo,0.48930481283422467,1.423538745346935,0
+"razor, shower gel, tooth brush",shampoo,0.489247311827957,1.4233714571695628,0
+"antioxydant juice, deodorant, tooth brush",toothpaste,0.49025069637883006,1.4233678859004215,0
+"energy bar, shampoo, toothpaste",shower gel,0.4858757062146893,1.42330440335323,0
+"almonds, tooth brush",deodorant,0.4880294659300184,1.4232379039008873,0
+"deodorant, shampoo, toothpaste",cotton buds,0.2820919175911252,1.4231830216273917,0
+cotton buds,"deodorant, shampoo, toothpaste",0.10563798219584569,1.4231830216273917,0
+"shampoo, toothpaste",almonds,0.21494607087827428,1.4230970004176087,0
+almonds,"shampoo, toothpaste",0.2172897196261682,1.4230970004176087,0
+deodorant,"shampoo, shower gel, toothpaste",0.10360205831903946,1.4228127589178587,0
+"shampoo, shower gel, toothpaste",deodorant,0.4878836833602585,1.4228127589178585,0
+toothpaste,"shower gel, tooth brush",0.21687158469945353,1.4225504178472643,0
+"shower gel, tooth brush",toothpaste,0.4899691358024691,1.422550417847264,0
+"antioxydant juice, toilet paper",shampoo,0.4886128364389234,1.4215255724049582,0
+"energy bar, shampoo, shower gel",deodorant,0.48739495798319327,1.4213874915317757,0
+"deodorant, shower gel",razor,0.29509433962264153,1.4213014057405529,0
+razor,"deodorant, shower gel",0.22152974504249293,1.4213014057405529,0
+"body spray, tooth brush","deodorant, shower gel",0.22150259067357514,1.4211271874083489,0
+"deodorant, shower gel","body spray, tooth brush",0.1290566037735849,1.4211271874083489,0
+"almonds, shampoo",toothpaste,0.4894736842105262,1.421111949956859,0
+"cotton buds, tooth brush",deodorant,0.48728246318607765,1.421059423514527,0
+deodorant,"cotton buds, tooth brush",0.12487135506003431,1.421059423514527,0
+"shampoo, shower gel, toothpaste",body spray,0.3037156704361874,1.4209614278360094,0
+body spray,"shampoo, shower gel, toothpaste",0.10346725371491469,1.4209614278360094,0
+"deodorant, protein bar",cotton buds,0.28160200250312895,1.4207113491270618,0
+cotton buds,"deodorant, protein bar",0.13353115727002968,1.4207113491270618,0
+"deodorant, shampoo",toilet paper,0.29660377358490564,1.4205231995748073,0
+toilet paper,"deodorant, shampoo",0.22140845070422535,1.4205231995748073,0
+"gluten free bar, shampoo",deodorant,0.487091222030981,1.420501707885204,0
+"toilet paper, tooth brush",razor,0.2948207171314741,1.419983522002641,0
+razor,"toilet paper, tooth brush",0.12577903682719546,1.4199835220026409,0
+"antioxydant juice, deodorant, shower gel",shampoo,0.48800000000000004,1.4197426420260097,0
+"shampoo, shower gel",deodorant,0.48679245283018874,1.4196304087510925,0
+deodorant,"shampoo, shower gel",0.22126929674099488,1.4196304087510925,0
+"deodorant, toilet paper, toothpaste",shower gel,0.4845360824742268,1.4193801644084776,0
+"gluten free bar, tooth brush",body spray,0.30329289428076256,1.4189834310846243,0
+"deodorant, razor, toothpaste",shower gel,0.484375,1.4189082960027568,0
+"antioxydant juice, toilet paper",deodorant,0.48654244306418215,1.4189013065141038,0
+"nonfat milk, shower gel",toothpaste,0.4886877828054299,1.4188302054743713,0
+"deodorant, shampoo, shower gel",razor,0.29457364341085274,1.4187935085754444,0
+razor,"deodorant, shampoo, shower gel",0.1076487252124646,1.4187935085754444,0
+"shower gel, toothpaste","protein bar, shampoo",0.1371647509578544,1.418537162886521,0
+"protein bar, shampoo","shower gel, toothpaste",0.21776155717761558,1.418537162886521,0
+"antioxydant juice, shampoo, toothpaste",deodorant,0.4863387978142076,1.4183074168845897,0
+"body spray, tooth brush",cotton buds,0.2810880829015544,1.418118571362679,0
+cotton buds,"body spray, tooth brush",0.1287833827893175,1.418118571362679,0
+"body spray, toothpaste",toilet paper,0.2960199004975124,1.4177268586644243,0
+toilet paper,"body spray, toothpaste",0.13408450704225353,1.4177268586644243,0
+"shampoo, toothpaste",deodorant,0.48613251155624043,1.417705825296604,0
+deodorant,"shampoo, toothpaste",0.21646655231560893,1.4177058252966037,0
+"protein bar, toothpaste",toilet paper,0.296010296010296,1.417680859934381,0
+toilet paper,"protein bar, toothpaste",0.1295774647887324,1.417680859934381,0
+"body spray, shower gel",almonds,0.2141089108910891,1.4175544014681842,0
+almonds,"body spray, shower gel",0.13473520249221183,1.4175544014681842,0
+"almonds, shower gel",shampoo,0.48722627737226265,1.417491644059413,0
+"antioxydant juice, cotton buds",shampoo,0.48717948717948717,1.4173555169448393,0
+"deodorant, toothpaste",razor,0.2942528735632184,1.4172485428673767,0
+razor,"deodorant, toothpaste",0.21756373937677057,1.4172485428673767,0
+"antioxydant juice, shower gel",toilet paper,0.2958801498127341,1.4170575513003112,0
+toilet paper,"antioxydant juice, shower gel",0.13352112676056338,1.4170575513003112,0
+"shampoo, tooth brush",deodorant,0.4858934169278997,1.4170085548212954,0
+deodorant,"shampoo, tooth brush",0.21269296740994856,1.4170085548212954,0
+"body spray, gluten free bar",shower gel,0.483695652173913,1.4169182422916728,0
+"shampoo, toothpaste",toilet paper,0.29583975346687214,1.4168640812517634,0
+toilet paper,"shampoo, toothpaste",0.2163380281690141,1.4168640812517634,0
+"cotton buds, deodorant, shampoo",shower gel,0.48360655737704916,1.416657251641039,0
+"deodorant, razor",toothpaste,0.48792884371029227,1.416626741933468,0
+toothpaste,"deodorant, razor",0.13114754098360656,1.416626741933468,0
+"deodorant, protein bar",razor,0.29411764705882354,1.4165972337943677,0
+razor,"deodorant, protein bar",0.13314447592067988,1.4165972337943675,0
+"gluten free bar, shower gel",deodorant,0.4857142857142857,1.41648615535408,0
+tooth brush,"razor, shower gel",0.1297976273551989,1.4164436843986468,0
+"razor, shower gel",tooth brush,0.47753530166880614,1.4164436843986465,0
+"cotton buds, deodorant, tooth brush",shower gel,0.4835164835164835,1.4163933929612773,0
+"deodorant, shower gel",shampoo,0.48679245283018874,1.416229514548061,0
+shampoo,"deodorant, shower gel",0.22073921971252566,1.416229514548061,0
+"deodorant, energy bar, toothpaste",shower gel,0.48333333333333334,1.4158568803124283,0
+"tooth brush, toothpaste",shower gel,0.4832572298325723,1.4156339458327696,0
+shower gel,"tooth brush, toothpaste",0.2188146106133701,1.4156339458327696,0
+"razor, tooth brush",shower gel,0.48311688311688317,1.4152228199092434,0
+shower gel,"razor, tooth brush",0.12818745692625777,1.4152228199092434,0
+toothpaste,"deodorant, toilet paper",0.1325136612021858,1.4151992887936953,0
+"deodorant, toilet paper",toothpaste,0.48743718592964824,1.415199288793695,0
+"protein bar, shower gel, toothpaste",shampoo,0.48641304347826086,1.4151256956224147,0
+"body spray, gluten free bar",shampoo,0.48641304347826086,1.4151256956224147,0
+deodorant,"razor, shampoo",0.12967409948542025,1.4150956607516785,0
+"razor, shampoo",deodorant,0.48523748395378685,1.4150956607516783,0
+"deodorant, tooth brush",shampoo,0.4862745098039216,1.414722658399431,0
+shampoo,"deodorant, tooth brush",0.21218343600273787,1.414722658399431,0
+"deodorant, oatmeal",tooth brush,0.47688564476885653,1.4145167013887123,0
+"oatmeal, toothpaste",shower gel,0.48284313725490197,1.4144209199875677,0
+"toilet paper, tooth brush, toothpaste",shower gel,0.48275862068965514,1.4141733406212125,0
+"deodorant, tooth brush",toothpaste,0.48705882352941177,1.4141007714561233,0
+toothpaste,"deodorant, tooth brush",0.2120901639344262,1.4141007714561233,0
+"cotton buds, energy bar",tooth brush,0.4766949152542373,1.413950968100583,0
+shower gel,"antioxydant juice, deodorant",0.1292212267401792,1.4137833314263364,0
+"antioxydant juice, deodorant",shower gel,0.4826254826254826,1.4137833314263362,0
+"deodorant, razor, shower gel",shampoo,0.4859335038363171,1.4137305667736249,0
+"deodorant, shampoo, tooth brush",toilet paper,0.29516129032258065,1.413614720581554,0
+toilet paper,"deodorant, shampoo, tooth brush",0.10309859154929578,1.413614720581554,0
+"toilet paper, tooth brush",deodorant,0.4847277556440903,1.4136091426176371,0
+deodorant,"toilet paper, tooth brush",0.12521440823327618,1.4136091426176371,0
+cotton buds,"deodorant, tooth brush, toothpaste",0.1032640949554896,1.4136039794148425,0
+"deodorant, tooth brush, toothpaste",cotton buds,0.2801932367149758,1.4136039794148423,0
+"green tea, toothpaste",shower gel,0.48255813953488375,1.4135860593335792,0
+"shampoo, toilet paper, toothpaste",tooth brush,0.4765625,1.4135582039427774,0
+"protein bar, tooth brush",shower gel,0.48254364089775564,1.413543587619511,0
+shower gel,"protein bar, tooth brush",0.13335630599586493,1.4135435876195108,0
+"razor, shampoo, shower gel",tooth brush,0.47643979057591623,1.4131942287808317,0
+"shower gel, tooth brush",gluten free bar,0.2175925925925926,1.4131051410463176,0
+gluten free bar,"shower gel, tooth brush",0.21543162719633308,1.4131051410463176,0
+"body spray, toilet paper",toothpaste,0.48670756646216773,1.413080950305631,0
+"deodorant, tooth brush",shower gel,0.4823529411764706,1.4129849596627073,0
+shower gel,"deodorant, tooth brush",0.21192281185389386,1.4129849596627073,0
+"antioxydant juice, shower gel",shampoo,0.4856429463171036,1.4128852452572545,0
+shampoo,"antioxydant juice, shower gel",0.1331279945242984,1.4128852452572545,0
+"antioxydant juice, shower gel, tooth brush",toothpaste,0.48663101604278075,1.4128586978755735,0
+"cotton buds, toothpaste",tooth brush,0.47619047619047616,1.4124547236898946,0
+tooth brush,"cotton buds, toothpaste",0.12212142358688068,1.4124547236898946,0
+antioxydant juice,"shampoo, toilet paper",0.13191727221911684,1.4123787545777233,0
+"shampoo, toilet paper",antioxydant juice,0.29722921914357686,1.412378754577723,0
+"toilet paper, tooth brush, toothpaste",shampoo,0.4854111405835544,1.4122108508216276,0
+"body spray, shower gel",toothpaste,0.4863861386138614,1.4121477337282908,0
+toothpaste,"body spray, shower gel",0.13422131147540983,1.4121477337282908,0
+"shampoo, shower gel",oatmeal,0.16528301886792454,1.4121316014032428,0
+oatmeal,"shampoo, shower gel",0.22010050251256283,1.4121316014032428,0
+"deodorant, green tea",shower gel,0.4820415879017013,1.4120728941255558,0
+"cotton buds, deodorant, shampoo",toothpaste,0.4863387978142076,1.412010286959897,0
+"nonfat milk, shower gel",deodorant,0.4841628959276018,1.411961845036207,0
+"deodorant, toothpaste",shower gel,0.48199233716475093,1.4119286210329247,0
+shower gel,"deodorant, toothpaste",0.21674707098552723,1.4119286210329247,0
+"cotton buds, deodorant",shower gel,0.4818791946308725,1.4115971859259293,0
+shower gel,"cotton buds, deodorant",0.1237077877325982,1.4115971859259293,0
+tooth brush,"deodorant, toothpaste",0.21667829727843685,1.4114806169839016,0
+"deodorant, toothpaste",tooth brush,0.4758620689655172,1.4114806169839014,0
+"deodorant, tooth brush","body spray, shower gel",0.13411764705882354,1.411057076295865,0
+"body spray, shower gel","deodorant, tooth brush",0.21163366336633663,1.411057076295865,0
+"body spray, gluten free bar",tooth brush,0.47554347826086957,1.4105356275979246,0
+"deodorant, toilet paper",shower gel,0.48115577889447236,1.4094780414823949,0
+shower gel,"deodorant, toilet paper",0.1319779462439697,1.4094780414823949,0
+cotton buds,"antioxydant juice, deodorant",0.1287833827893175,1.408992969230358,0
+"antioxydant juice, deodorant",cotton buds,0.27927927927927926,1.4089929692303578,0
+body spray,"shower gel, toothpaste",0.2162905888827738,1.4089550161628046,0
+"shower gel, toothpaste",body spray,0.3011494252873563,1.4089550161628044,0
+"gluten free bar, toothpaste",deodorant,0.48312611012433393,1.4089382717553904,0
+"protein bar, tooth brush, toothpaste",shampoo,0.4842105263157895,1.408717893295868,0
+"shower gel, toilet paper",razor,0.29236739974126774,1.4081672890654489,0
+razor,"shower gel, toilet paper",0.12804532577903682,1.4081672890654489,0
+"shampoo, toilet paper, tooth brush",shower gel,0.4806629834254143,1.4080344666090445,0
+"deodorant, toilet paper, tooth brush",toothpaste,0.4849315068493151,1.4079244329665392,0
+"protein bar, shower gel",razor,0.29224904701397714,1.4075972513687365,0
+razor,"protein bar, shower gel",0.13031161473087818,1.4075972513687363,0
+"tooth brush, toothpaste",razor,0.29223744292237447,1.4075413610669152,0
+razor,"tooth brush, toothpaste",0.21756373937677057,1.4075413610669152,0
+"cotton buds, razor",shower gel,0.4804597701149425,1.4074391818563496,0
+"toilet paper, tooth brush",cotton buds,0.27888446215139445,1.4070010758154328,0
+cotton buds,"toilet paper, tooth brush",0.12462908011869436,1.4070010758154328,0
+tooth brush,"cotton buds, shampoo",0.12875087229588278,1.4068266907291769,0
+"cotton buds, shampoo",tooth brush,0.47429305912596403,1.4068266907291767,0
+"deodorant, toothpaste",shampoo,0.48352490421455935,1.4067232069568683,0
+shampoo,"deodorant, toothpaste",0.2159479808350445,1.4067232069568683,0
+"shower gel, toothpaste",deodorant,0.48199233716475093,1.4056318553130525,0
+deodorant,"shower gel, toothpaste",0.2157804459691252,1.4056318553130522,0
+"shampoo, shower gel","toilet paper, toothpaste",0.13358490566037737,1.4054520829441437,0
+"toilet paper, toothpaste","shampoo, shower gel",0.21905940594059406,1.4054520829441435,0
+cotton buds,"energy bar, shower gel",0.1287833827893175,1.4053755290012684,0
+cotton buds,"razor, shampoo",0.1287833827893175,1.4053755290012684,0
+"energy bar, shower gel",cotton buds,0.27856225930680356,1.4053755290012682,0
+"razor, shampoo",cotton buds,0.27856225930680356,1.4053755290012682,0
+"body spray, cotton buds",tooth brush,0.4737991266375546,1.4053616104486573,0
+"antioxydant juice, protein bar",tooth brush,0.47379032258064513,1.4053354962519415,0
+"deodorant, toothpaste",almonds,0.21226053639846743,1.405316837946551,0
+almonds,"deodorant, toothpaste",0.21573208722741433,1.405316837946551,0
+"shampoo, shower gel, toothpaste",antioxydant juice,0.2956381260096931,1.4048181717207382,0
+antioxydant juice,"shampoo, shower gel, toothpaste",0.10229178311906093,1.4048181717207382,0
+razor,"antioxydant juice, tooth brush",0.12691218130311616,1.4047922568460813,0
+"antioxydant juice, tooth brush",razor,0.29166666666666663,1.404792256846081,0
+"shower gel, toilet paper",toothpaste,0.4838292367399741,1.4047241603574179,0
+toothpaste,"shower gel, toilet paper",0.12773224043715845,1.4047241603574177,0
+"shower gel, tooth brush",oatmeal,0.16435185185185183,1.4041759724548668,0
+oatmeal,"shower gel, tooth brush",0.21407035175879396,1.4041759724548668,0
+"shampoo, toilet paper",toothpaste,0.48362720403022674,1.4041375892967751,0
+toothpaste,"shampoo, toilet paper",0.13114754098360656,1.4041375892967751,0
+"energy bar, toilet paper",toothpaste,0.4836065573770492,1.4040776448983248,0
+"body spray, shampoo",shower gel,0.479297365119197,1.4040340802475169,0
+shower gel,"body spray, shampoo",0.13163335630599587,1.4040340802475169,0
+"shampoo, shower gel, toothpaste",tooth brush,0.47334410339256866,1.404011941011942,0
+tooth brush,"shampoo, shower gel, toothpaste",0.10223307745987438,1.404011941011942,0
+"razor, tooth brush, toothpaste",shower gel,0.47916666666666663,1.4036512175511142,0
+"razor, shower gel, tooth brush",deodorant,0.48118279569892475,1.4032709935631422,0
+cotton buds,"shampoo, toothpaste",0.2142433234421365,1.403145217705395,0
+"shampoo, toothpaste",cotton buds,0.2781201848998459,1.4031452177053947,0
+antioxydant juice,"deodorant, toilet paper",0.13135830072666294,1.4028604453233187,0
+"deodorant, toilet paper",antioxydant juice,0.2952261306532663,1.4028604453233184,0
+"deodorant, gluten free bar",tooth brush,0.4728546409807356,1.4025601196710513,0
+"shampoo, shower gel, toilet paper",tooth brush,0.47282608695652173,1.4024754240116508,0
+"body spray, protein bar",tooth brush,0.4727272727272727,1.4021823256994226,0
+"deodorant, shampoo, toothpaste",shower gel,0.4786053882725832,1.4020070316006994,0
+shower gel,"deodorant, shampoo, toothpaste",0.10406616126809097,1.4020070316006994,0
+"antioxydant juice, body spray",shampoo,0.48185483870967744,1.4018644708661765,0
+"deodorant, shower gel, tooth brush",razor,0.2910569105691057,1.4018554089223614,0
+razor,"deodorant, shower gel, tooth brush",0.10141643059490085,1.4018554089223612,0
+"body spray, toothpaste",razor,0.291044776119403,1.401796964187561,0
+razor,"body spray, toothpaste",0.13257790368271954,1.4017969641875607,0
+"deodorant, shower gel, tooth brush",toilet paper,0.2926829268292683,1.4017451047749914,0
+toilet paper,"deodorant, shower gel, tooth brush",0.10140845070422536,1.4017451047749914,0
+"cotton buds, razor",toothpaste,0.4827586206896552,1.401615790465423,0
+"protein bar, shampoo",deodorant,0.4805352798053528,1.4013826461836378,0
+deodorant,"protein bar, shampoo",0.13550600343053174,1.4013826461836378,0
+"antioxydant juice, deodorant",toothpaste,0.4826254826254826,1.4012292444669492,0
+toothpaste,"antioxydant juice, deodorant",0.12807377049180327,1.4012292444669492,0
+"toilet paper, toothpaste",almonds,0.21163366336633663,1.4011664893124827,0
+almonds,"toilet paper, toothpaste",0.13317757009345793,1.4011664893124827,0
+"cotton buds, toothpaste",deodorant,0.4802721088435374,1.4006151620167793,0
+deodorant,"cotton buds, toothpaste",0.12109777015437394,1.4006151620167793,0
+"protein bar, shampoo",shower gel,0.4781021897810219,1.4005329825390997,0
+shower gel,"protein bar, shampoo",0.1354238456237078,1.4005329825390997,0
+"green tea, shower gel",deodorant,0.48022598870056493,1.4004806620732428,0
+"toilet paper, toothpaste",deodorant,0.48019801980198024,1.4003990965134252,0
+deodorant,"toilet paper, toothpaste",0.13310463121783878,1.4003990965134252,0
+"body spray, deodorant, shower gel",shampoo,0.4812834224598931,1.4002020446035426,0
+"deodorant, energy bar",shower gel,0.477979274611399,1.4001729198730197,0
+shower gel,"deodorant, energy bar",0.12715368711233632,1.4001729198730195,0
+"antioxydant juice, deodorant, shower gel",tooth brush,0.47200000000000003,1.4000251221214237,0
+"low fat yogurt, shower gel",shampoo,0.48122065727699537,1.4000194413113407,0
+"shower gel, tooth brush, toothpaste",body spray,0.2992125984251969,1.3998933952738573,0
+body spray,"shower gel, tooth brush, toothpaste",0.10456796917996698,1.3998933952738573,0
+"razor, toothpaste",tooth brush,0.4717444717444718,1.3992671857291539,0
+tooth brush,"razor, toothpaste",0.13398464759246337,1.3992671857291539,0
+"cotton buds, energy bar",shampoo,0.4809322033898305,1.3991802399099758,0
+toothpaste,"body spray, tooth brush",0.12704918032786885,1.3990221269005352,0
+"body spray, tooth brush",toothpaste,0.48186528497409326,1.399022126900535,0
+"energy bar, razor",toothpaste,0.48181818181818187,1.3988853700943866,0
+"energy bar, shampoo, shower gel",toothpaste,0.4817927170868348,1.3988114371431635,0
+shampoo,"toilet paper, tooth brush",0.1238877481177276,1.3986318017912382,0
+"toilet paper, tooth brush",shampoo,0.4807436918990704,1.398631801791238,0
+"protein bar, shampoo, toothpaste",deodorant,0.47956403269754766,1.3985502030743922,0
+"deodorant, shower gel, toothpaste",body spray,0.2988871224165342,1.3983706261216056,0
+body spray,"deodorant, shower gel, toothpaste",0.10346725371491469,1.3983706261216053,0
+"shampoo, tooth brush",shower gel,0.47727272727272735,1.3981031890232445,0
+shower gel,"shampoo, tooth brush",0.20985527222605102,1.3981031890232445,0
+"deodorant, shampoo, shower gel",tooth brush,0.4713178294573643,1.398001698610277,0
+tooth brush,"deodorant, shampoo, shower gel",0.10607117934403348,1.398001698610277,0
+"body spray, deodorant",antioxydant juice,0.2941952506596306,1.397961892597831,0
+antioxydant juice,"body spray, deodorant",0.12465064281721631,1.397961892597831,0
+"green tea, shampoo",shower gel,0.47718631178707227,1.3978500470371817,0
+"deodorant, shower gel, toilet paper",shampoo,0.4804177545691906,1.397683549484151,0
+shampoo,"deodorant, razor",0.1293634496919918,1.3973553822511082,0
+"deodorant, razor",shampoo,0.4803049555273189,1.397355382251108,0
+"shampoo, shower gel, tooth brush",protein bar,0.3251231527093596,1.3973063302235924,0
+protein bar,"shampoo, shower gel, tooth brush",0.10010111223458037,1.3973063302235924,0
+"antioxydant juice, deodorant, shampoo",tooth brush,0.4710743801652893,1.3972795902948794,0
+"shampoo, toothpaste",shower gel,0.4768875192604006,1.3969747764413045,0
+shower gel,"shampoo, toothpaste",0.2133011716057891,1.3969747764413045,0
+"razor, shampoo, tooth brush",deodorant,0.4789915966386555,1.3968808106432968,0
+"shampoo, shower gel, tooth brush",toothpaste,0.4811165845648604,1.3968483898175812,0
+toothpaste,"shampoo, shower gel, tooth brush",0.10006830601092895,1.3968483898175812,0
+"deodorant, shower gel, toothpaste",shampoo,0.48012718600953896,1.396838195847738,0
+shampoo,"deodorant, shower gel, toothpaste",0.10335386721423682,1.396838195847738,0
+"deodorant, energy bar, shampoo",shower gel,0.4767123287671232,1.3964615805821208,0
+"shampoo, shower gel, toilet paper",toothpaste,0.48097826086956524,1.396446788132573,0
+"energy bar, tooth brush",antioxydant juice,0.29380764163372863,1.3961200455720106,0
+antioxydant juice,"energy bar, tooth brush",0.12465064281721631,1.3961200455720104,0
+"deodorant, tooth brush, toothpaste",razor,0.2898550724637681,1.3960668391016957,0
+razor,"deodorant, tooth brush, toothpaste",0.10198300283286119,1.3960668391016957,0
+shower gel,"energy bar, toothpaste",0.12577532736044109,1.3958434176124148,0
+"energy bar, toothpaste",shower gel,0.4765013054830287,1.3958434176124146,0
+razor,"shower gel, tooth brush, toothpaste",0.10424929178470256,1.3956271330106402,0
+"shower gel, tooth brush, toothpaste",razor,0.28976377952755905,1.39562713301064,0
+"deodorant, gluten free bar",shower gel,0.4763572679509632,1.3954214799624873,0
+"antioxydant juice, shampoo, shower gel",tooth brush,0.47043701799485865,1.3953890753573948,0
+"body spray, shower gel, toothpaste",deodorant,0.47837150127226463,1.3950724296108137,0
+"shampoo, shower gel",antioxydant juice,0.29358490566037737,1.395061645063649,0
+antioxydant juice,"shampoo, shower gel",0.2174399105645612,1.3950616450636488,0
+"body spray, shower gel",tooth brush,0.4702970297029703,1.394973848396703,0
+tooth brush,"body spray, shower gel",0.13258897418004187,1.394973848396703,0
+"deodorant, toothpaste","protein bar, shampoo",0.13486590038314175,1.3947627970280878,0
+"protein bar, shampoo","deodorant, toothpaste",0.2141119221411192,1.3947627970280876,0
+"protein bar, shampoo",body spray,0.2980535279805353,1.3944705786254985,0
+body spray,"protein bar, shampoo",0.13483764446890478,1.3944705786254983,0
+"deodorant, shower gel, toilet paper",tooth brush,0.46997389033942555,1.39401536698376,0
+"antioxydant juice, razor",toothpaste,0.48008385744234805,1.3938500246302596,0
+"deodorant, shampoo",cotton buds,0.27622641509433965,1.3935909523542915,0
+cotton buds,"deodorant, shampoo",0.2172106824925816,1.3935909523542915,0
+"almonds, tooth brush",shampoo,0.47882136279926335,1.393039153030985,0
+"antioxydant juice, razor",tooth brush,0.469601677148847,1.3929113249973302,0
+"low fat yogurt, shampoo",tooth brush,0.4695259593679458,1.3926867343289975,0
+"antioxydant juice, toothpaste",razor,0.2891414141414142,1.3926295533236046,0
+razor,"antioxydant juice, toothpaste",0.12974504249291785,1.3926295533236044,0
+"cotton buds, shampoo",antioxydant juice,0.2930591259640103,1.3925632363443552,0
+antioxydant juice,"cotton buds, shampoo",0.12744550027948573,1.392563236344355,0
+"deodorant, protein bar, tooth brush",toothpaste,0.47959183673469385,1.3924215177874426,0
+"green tea, tooth brush",shower gel,0.47531992687385743,1.3923827354771408,0
+"protein bar, tooth brush",antioxydant juice,0.29301745635910226,1.392365230021648,0
+antioxydant juice,"protein bar, tooth brush",0.13135830072666294,1.3923652300216478,0
+"low fat yogurt, tooth brush",deodorant,0.47743467933491684,1.3923403804549326,0
+"gluten free bar, shower gel",shampoo,0.47857142857142854,1.3923120172093477,0
+"body spray, razor",toothpaste,0.4795081967213115,1.392178681805966,0
+"antioxydant juice, deodorant, toothpaste",tooth brush,0.4693333333333333,1.39211537566876,0
+"body spray, shower gel, toothpaste",shampoo,0.47837150127226463,1.391730366979987,0
+"gluten free bar, toothpaste",tooth brush,0.4689165186500888,1.3908790387454308,0
+"deodorant, razor, toothpaste",tooth brush,0.46874999999999994,1.3903851186322398,0
+"gluten free bar, razor",shampoo,0.4779005524861878,1.3903602315828483,0
+"protein bar, tooth brush",cotton buds,0.27556109725685785,1.3902343547659042,0
+cotton buds,"protein bar, tooth brush",0.1311572700296736,1.3902343547659042,0
+"energy bar, shower gel, toothpaste",deodorant,0.4767123287671232,1.3902337930872435,0
+"antioxydant juice, protein bar",shampoo,0.4778225806451613,1.390133387427966,0
+"deodorant, shower gel, toothpaste",antioxydant juice,0.29252782193958665,1.3900385770309815,0
+antioxydant juice,"deodorant, shower gel, toothpaste",0.10285075461151481,1.3900385770309815,0
+"cotton buds, deodorant",razor,0.28859060402684567,1.389976614635816,0
+razor,"cotton buds, deodorant",0.12181303116147309,1.389976614635816,0
+"body spray, shampoo, shower gel",tooth brush,0.468586387434555,1.3898998184163127,0
+"antioxydant juice, cotton buds",toothpaste,0.4786324786324786,1.3896361683246927,0
+"razor, shower gel",toilet paper,0.2901155327342747,1.3894490950839826,0
+toilet paper,"razor, shower gel",0.12732394366197183,1.3894490950839826,0
+"protein bar, shower gel",antioxydant juice,0.29224904701397714,1.3887138896958187,0
+antioxydant juice,"protein bar, shower gel",0.1285634432643935,1.3887138896958184,0
+"gluten free bar, shampoo",tooth brush,0.4681583476764199,1.3886301861818722,0
+"shampoo, shower gel",razor,0.28830188679245283,1.3885860281148112,0
+razor,"shampoo, shower gel",0.21643059490084987,1.3885860281148112,0
+razor,"antioxydant juice, deodorant",0.12691218130311616,1.3885205318633083,0
+"antioxydant juice, deodorant",razor,0.2882882882882883,1.388520531863308,0
+"cotton buds, tooth brush",shower gel,0.4738955823293173,1.3882103188771628,0
+shower gel,"cotton buds, tooth brush",0.12198483804272917,1.3882103188771628,0
+"almonds, toothpaste",toilet paper,0.28983050847457625,1.3880840296013368,0
+"low fat yogurt, toothpaste",shampoo,0.4771084337349398,1.3880557136142104,0
+"deodorant, shampoo",tooth brush,0.46792452830188686,1.3879366416937684,0
+tooth brush,"deodorant, shampoo",0.21632937892533147,1.3879366416937682,0
+"protein bar, shower gel, tooth brush",toothpaste,0.47803617571059437,1.3879048940286074,0
+"cotton buds, deodorant, tooth brush",toothpaste,0.478021978021978,1.3878636732120337,0
+"body spray, energy bar",shower gel,0.4736842105263158,1.387591134970438,0
+"protein bar, toothpaste",shower gel,0.47361647361647363,1.3873927092397114,0
+shower gel,"protein bar, toothpaste",0.1268090971743625,1.3873927092397114,0
+"deodorant, shampoo",gluten free bar,0.21358490566037736,1.3870781382879054,0
+gluten free bar,"deodorant, shampoo",0.21619556913674562,1.3870781382879054,0
+"shampoo, toothpaste",nonfat milk,0.15562403697996918,1.3867504595038973,0
+nonfat milk,"shampoo, toothpaste",0.21174004192872117,1.3867504595038973,0
+tooth brush,"deodorant, shampoo, toothpaste",0.10293091416608514,1.3867126803896828,0
+"deodorant, shampoo, toothpaste",tooth brush,0.4675118858954041,1.3867126803896825,0
+"antioxydant juice, energy bar",tooth brush,0.4675052410901468,1.386692970867878,0
+"protein bar, shampoo",toilet paper,0.28953771289537716,1.386681744971043,0
+toilet paper,"protein bar, shampoo",0.13408450704225353,1.386681744971043,0
+"antioxydant juice, deodorant, tooth brush",shampoo,0.4763231197771588,1.3857709928903583,0
+"low fat yogurt, shower gel",tooth brush,0.4671361502347418,1.385598190211284,0
+"protein bar, toilet paper",toothpaste,0.47717842323651455,1.3854145409609324,0
+"shower gel, toilet paper",shampoo,0.47606727037516167,1.385026648001112,0
+shampoo,"shower gel, toilet paper",0.12594113620807665,1.385026648001112,0
+"antioxydant juice, shower gel",tooth brush,0.46691635455680397,1.3849462421798293,0
+tooth brush,"antioxydant juice, shower gel",0.13049546406140963,1.3849462421798293,0
+"energy bar, razor",shower gel,0.4727272727272728,1.3847879205563562,0
+"low fat yogurt, tooth brush",shower gel,0.4726840855106888,1.3846614096920626,0
+"protein bar, razor",deodorant,0.4747474747474747,1.384503699083459,0
+"deodorant, shampoo, shower gel",cotton buds,0.2744186046511628,1.3844703609136706,0
+cotton buds,"deodorant, shampoo, shower gel",0.10504451038575667,1.3844703609136704,0
+"deodorant, shower gel",toilet paper,0.28905660377358494,1.384377571086899,0
+toilet paper,"deodorant, shower gel",0.21577464788732395,1.3843775710868989,0
+"shampoo, tooth brush",gluten free bar,0.21316614420062696,1.3843585881203437,0
+gluten free bar,"shampoo, tooth brush",0.2077922077922078,1.3843585881203437,0
+"cotton buds, deodorant",antioxydant juice,0.29127516778523493,1.3840861941544338,0
+antioxydant juice,"cotton buds, deodorant",0.12129681386249301,1.3840861941544338,0
+"toilet paper, toothpaste",tooth brush,0.4665841584158416,1.383960896961992,0
+tooth brush,"toilet paper, toothpaste",0.13154221912072575,1.383960896961992,0
+"shower gel, tooth brush",deodorant,0.47453703703703703,1.3838900006352837,0
+deodorant,"shower gel, tooth brush",0.2109777015437393,1.3838900006352837,0
+green tea,"deodorant, tooth brush",0.2075320512820513,1.3837097787833084,0
+"deodorant, tooth brush",green tea,0.20313725490196077,1.3837097787833081,0
+"low fat yogurt, toothpaste",shower gel,0.47228915662650606,1.3835045211860537,0
+"deodorant, gluten free bar",toothpaste,0.4763572679509632,1.38303044223058,0
+"razor, shampoo",toothpaste,0.47625160462130933,1.3827236649199968,0
+toothpaste,"razor, shampoo",0.12670765027322403,1.3827236649199968,0
+"deodorant, shampoo",toothpaste,0.47622641509433966,1.3826505309825756,0
+toothpaste,"deodorant, shampoo",0.21550546448087432,1.3826505309825756,0
+"toilet paper, toothpaste",shampoo,0.4752475247524753,1.3826417549352472,0
+shampoo,"toilet paper, toothpaste",0.13141683778234087,1.3826417549352472,0
+"shower gel, tooth brush",razor,0.28703703703703703,1.3824939670548737,0
+razor,"shower gel, tooth brush",0.21076487252124648,1.3824939670548737,0
+"razor, tooth brush",antioxydant juice,0.2909090909090909,1.3823466639565019,0
+antioxydant juice,"razor, tooth brush",0.1252096143096702,1.3823466639565019,0
+"deodorant, tooth brush, toothpaste",shampoo,0.4750402576489533,1.3820387509492649,0
+shampoo,"deodorant, tooth brush, toothpaste",0.10095824777549624,1.3820387509492649,0
+"antioxydant juice, body spray",shower gel,0.4717741935483871,1.3819960094262023,0
+"antioxydant juice, razor",shower gel,0.47169811320754723,1.3817731427902684,0
+"deodorant, shampoo, tooth brush",toothpaste,0.47580645161290325,1.3814312312709325,0
+toothpaste,"deodorant, shampoo, tooth brush",0.10075136612021858,1.3814312312709325,0
+"deodorant, razor",toilet paper,0.2884371029224905,1.3814105982783615,0
+toilet paper,"deodorant, razor",0.12788732394366198,1.3814105982783613,0
+deodorant,"energy bar, shower gel",0.1265866209262436,1.3814029069242577,0
+"energy bar, shower gel",deodorant,0.47368421052631576,1.3814029069242575,0
+"deodorant, shampoo, toilet paper",tooth brush,0.4656488549618321,1.381186642020424,0
+"deodorant, razor, shower gel",toothpaste,0.4757033248081841,1.381131818372395,0
+"antioxydant juice, deodorant, toothpaste",shampoo,0.4746666666666667,1.380951859456993,0
+"green tea, tooth brush",deodorant,0.473491773308958,1.380841703224512,0
+"antioxydant juice, toothpaste",deodorant,0.4734848484848485,1.3808215083944073,0
+deodorant,"antioxydant juice, toothpaste",0.12864493996569468,1.3808215083944073,0
+"razor, tooth brush",toilet paper,0.2883116883116883,1.3808099506127676,0
+toilet paper,"razor, tooth brush",0.12507042253521125,1.3808099506127673,0
+"antioxydant juice, shower gel, tooth brush",deodorant,0.47326203208556156,1.380171710037516,0
+shampoo,"shower gel, toothpaste",0.21184120465434633,1.379970943116167,0
+"shower gel, toothpaste",shampoo,0.4743295019157087,1.3799709431161669,0
+"shower gel, toothpaste",almonds,0.20842911877394635,1.3799501080197178,0
+almonds,"shower gel, toothpaste",0.2118380062305296,1.3799501080197178,0
+"antioxydant juice, toothpaste",shower gel,0.470959595959596,1.379609760597011,0
+shower gel,"antioxydant juice, toothpaste",0.12853204686423159,1.379609760597011,0
+"antioxydant juice, shower gel",cotton buds,0.27340823970037453,1.3793729648028985,0
+cotton buds,"antioxydant juice, shower gel",0.12997032640949555,1.3793729648028983,0
+"cotton buds, shower gel",razor,0.2863013698630137,1.3789506771702433,0
+razor,"cotton buds, shower gel",0.11841359773371105,1.3789506771702433,0
+"cotton buds, shower gel",shampoo,0.473972602739726,1.3789326132410715,0
+shampoo,"cotton buds, shower gel",0.11841204654346338,1.3789326132410715,0
+"gluten free bar, toothpaste",shower gel,0.4706927175843694,1.3788279780098982,0
+"protein bar, toilet paper",tooth brush,0.4647302904564315,1.3784620373936232,0
+"deodorant, razor",cotton buds,0.2731893265565438,1.3782685252564861,0
+cotton buds,"deodorant, razor",0.12759643916913946,1.378268525256486,0
+"deodorant, shower gel",toothpaste,0.4747169811320755,1.378268120424786,0
+toothpaste,"deodorant, shower gel",0.21482240437158467,1.378268120424786,0
+"tooth brush, toothpaste",deodorant,0.4726027397260274,1.3782490190089054,0
+deodorant,"tooth brush, toothpaste",0.2130360205831904,1.3782490190089054,0
+"toilet paper, toothpaste",body spray,0.2945544554455446,1.3780998490603051,0
+body spray,"toilet paper, toothpaste",0.1309851403412218,1.3780998490603051,0
+"shower gel, tooth brush",cotton buds,0.27314814814814814,1.3780607759094405,0
+cotton buds,"shower gel, tooth brush",0.21008902077151334,1.3780607759094405,0
+toilet paper,"cotton buds, shower gel",0.11830985915492959,1.377742620104187,0
+"cotton buds, shower gel",toilet paper,0.2876712328767123,1.3777426201041867,0
+"antioxydant juice, shampoo, tooth brush",deodorant,0.47237569060773477,1.3775868767946324,0
+"almonds, toothpaste",antioxydant juice,0.28983050847457625,1.3772214379778493,0
+shower gel,"toilet paper, tooth brush",0.12198483804272917,1.3771488820733608,0
+"toilet paper, tooth brush",shower gel,0.4701195219123506,1.3771488820733606,0
+"shower gel, toilet paper, toothpaste",shampoo,0.47326203208556156,1.3768653438601501,0
+tooth brush,"deodorant, shower gel",0.2145847871598046,1.3767436042607542,0
+"deodorant, shower gel",tooth brush,0.4641509433962264,1.376743604260754,0
+"shampoo, toothpaste",razor,0.28582434514637906,1.3766531207305204,0
+razor,"shampoo, toothpaste",0.21019830028328612,1.3766531207305204,0
+"body spray, shower gel",antioxydant juice,0.28960396039603964,1.3761449230445684,0
+antioxydant juice,"body spray, shower gel",0.13079932923420906,1.3761449230445684,0
+"cotton buds, toothpaste",razor,0.2857142857142857,1.3761230271145286,0
+razor,"cotton buds, toothpaste",0.11898016997167139,1.3761230271145286,0
+"deodorant, tooth brush",almonds,0.20784313725490197,1.3760704905014967,0
+almonds,"deodorant, tooth brush",0.20638629283489096,1.3760704905014967,0
+"almonds, toothpaste",shampoo,0.4728813559322034,1.3757578394180907,0
+"razor, toothpaste",deodorant,0.4717444717444718,1.3757460563635524,0
+deodorant,"razor, toothpaste",0.13173241852487136,1.3757460563635522,0
+"cotton buds, deodorant",toothpaste,0.4738255033557047,1.3756798511020647,0
+toothpaste,"cotton buds, deodorant",0.12056010928961748,1.3756798511020647,0
+"protein bar, tooth brush",toothpaste,0.47381546134663344,1.3756506956652086,0
+toothpaste,"protein bar, tooth brush",0.12978142076502733,1.3756506956652086,0
+"razor, shower gel, toothpaste",shampoo,0.47282608695652173,1.3755970449067048,0
+"deodorant, energy bar",shampoo,0.4727979274611399,1.375515120242009,0
+shampoo,"deodorant, energy bar",0.12491444216290212,1.375515120242009,0
+"body spray, shower gel",shampoo,0.47277227722772275,1.3754404957949593,0
+shampoo,"body spray, shower gel",0.13073237508555782,1.3754404957949593,0
+"deodorant, tooth brush",gluten free bar,0.21176470588235297,1.3752572686828746,0
+gluten free bar,"deodorant, tooth brush",0.20626432391138277,1.3752572686828746,0
+"green tea, shower gel",shampoo,0.4726930320150659,1.3752099470089238,0
+"shampoo, shower gel, tooth brush",body spray,0.2939244663382594,1.3751523876398146,0
+"deodorant, razor, tooth brush",shampoo,0.47237569060773477,1.374286702894029,0
+"body spray, shampoo, shower gel",deodorant,0.4712041884816754,1.3741704309717746,0
+"protein bar, toothpaste",shampoo,0.4723294723294723,1.3741522396553196,0
+shampoo,"protein bar, toothpaste",0.12559890485968514,1.3741522396553196,0
+"tooth brush, toothpaste",toilet paper,0.286910197869102,1.3740977983578795,0
+toilet paper,"tooth brush, toothpaste",0.2123943661971831,1.3740977983578795,0
+"body spray, deodorant",shampoo,0.47229551451187335,1.3740534458813947,0
+shampoo,"body spray, deodorant",0.12251882272416154,1.3740534458813947,0
+razor,"deodorant, shampoo",0.2141643059490085,1.3740458602811483,0
+"deodorant, shampoo",razor,0.2852830188679245,1.374045860281148,0
+"gluten free bar, shower gel",toothpaste,0.4732142857142857,1.3739052741998437,0
+"razor, shampoo, toothpaste",shower gel,0.4690026954177897,1.373877296260038,0
+razor,"deodorant, toilet paper",0.12861189801699718,1.3735298304553933,0
+"deodorant, toilet paper",razor,0.2851758793969849,1.3735298304553931,0
+"energy bar, shampoo",deodorant,0.4709677419354839,1.3734808830852656,0
+deodorant,"energy bar, shampoo",0.12521440823327618,1.3734808830852656,0
+"shower gel, tooth brush, toothpaste",toilet paper,0.2866141732283465,1.3726800487967175,0
+toilet paper,"shower gel, tooth brush, toothpaste",0.10253521126760563,1.3726800487967175,0
+"shower gel, toothpaste",toilet paper,0.28659003831417623,1.3725644595542603,0
+toilet paper,"shower gel, toothpaste",0.21070422535211267,1.3725644595542603,0
+antioxydant juice,"razor, shower gel",0.1257685858021241,1.3724759279895469,0
+"razor, shower gel",antioxydant juice,0.2888318356867779,1.3724759279895467,0
+"body spray, toothpaste",tooth brush,0.4626865671641791,1.3724000374957037,0
+tooth brush,"body spray, toothpaste",0.1297976273551989,1.3724000374957037,0
+"low fat yogurt, toothpaste",tooth brush,0.46265060240963857,1.3722933604620857,0
+"almonds, shampoo",shower gel,0.46842105263157885,1.3721734556929883,0
+"shampoo, tooth brush",green tea,0.20141065830721003,1.3719487229724299,0
+green tea,"shampoo, tooth brush",0.20592948717948717,1.3719487229724299,0
+"antioxydant juice, shampoo, shower gel",deodorant,0.47043701799485865,1.3719331354971849,0
+"cotton buds, shampoo",deodorant,0.47043701799485865,1.3719331354971849,0
+deodorant,"cotton buds, shampoo",0.12555746140651802,1.3719331354971849,0
+"energy bar, shampoo",toilet paper,0.2864516129032258,1.3719014993184915,0
+toilet paper,"energy bar, shampoo",0.12507042253521125,1.3719014993184915,0
+"deodorant, energy bar, shower gel",shampoo,0.47154471544715443,1.3718691396359548,0
+"shower gel, tooth brush",body spray,0.2932098765432099,1.3718091141958324,0
+body spray,"shower gel, tooth brush",0.20913593835993396,1.3718091141958322,0
+toothpaste,"razor, shower gel",0.12568306010928962,1.3715426110257651,0
+"razor, shower gel",toothpaste,0.47240051347881895,1.371542611025765,0
+"deodorant, shampoo, toilet paper",shower gel,0.4681933842239186,1.3715065331797147,0
+"gluten free bar, tooth brush",shampoo,0.4714038128249567,1.371459210412374,0
+"razor, toothpaste","shampoo, shower gel",0.21375921375921375,1.371446849937416,0
+"shampoo, shower gel","razor, toothpaste",0.13132075471698113,1.371446849937416,0
+tooth brush,"antioxydant juice, shampoo",0.12630844382414516,1.3713257738813003,0
+"antioxydant juice, shampoo",tooth brush,0.46232439335887615,1.3713257738813,0
+"antioxydant juice, tooth brush",shampoo,0.4713541666666667,1.371314774412503,0
+shampoo,"antioxydant juice, tooth brush",0.1238877481177276,1.371314774412503,0
+"shower gel, tooth brush",antioxydant juice,0.28858024691358025,1.3712804242662637,0
+antioxydant juice,"shower gel, tooth brush",0.2090553381777529,1.3712804242662635,0
+"deodorant, tooth brush",toilet paper,0.2862745098039216,1.371053300193317,0
+toilet paper,"deodorant, tooth brush",0.2056338028169014,1.3710533001933167,0
+deodorant,"razor, tooth brush",0.12418524871355062,1.3710374017063558,0
+"razor, tooth brush",deodorant,0.4701298701298702,1.3710374017063556,0
+"energy bar, shower gel, toothpaste",shampoo,0.4712328767123288,1.3709619044940133,0
+"antioxydant juice, cotton buds",shower gel,0.46794871794871795,1.370789817809115,0
+"energy bar, toothpaste",tooth brush,0.46214099216710186,1.370781777534031,0
+tooth brush,"energy bar, toothpaste",0.12351709699930216,1.370781777534031,0
+cotton buds,"shower gel, toilet paper",0.12462908011869436,1.3705974257296516,0
+"shower gel, toilet paper",cotton buds,0.2716688227684346,1.3705974257296514,0
+"energy bar, toothpaste",deodorant,0.46997389033942555,1.3705825186193676,0
+deodorant,"energy bar, toothpaste",0.1234991423670669,1.3705825186193676,0
+"antioxydant juice, deodorant",tooth brush,0.462033462033462,1.3704628264991139,0
+tooth brush,"antioxydant juice, deodorant",0.12526168876482902,1.3704628264991139,0
+"body spray, shower gel, tooth brush",shampoo,0.4710526315789474,1.3704375157606543,0
+antioxydant juice,"protein bar, shampoo",0.1324762437115707,1.3700493282141881,0
+"protein bar, shampoo",antioxydant juice,0.28832116788321166,1.370049328214188,0
+"deodorant, low fat yogurt",toothpaste,0.4717832957110609,1.3697506136747708,0
+"antioxydant juice, razor",deodorant,0.469601677148847,1.3694970351431728,0
+"shampoo, shower gel, toothpaste",toilet paper,0.28594507269789987,1.3694755284534348,0
+"deodorant, shower gel",low fat yogurt,0.16301886792452833,1.3693907077336118,0
+low fat yogurt,"deodorant, shower gel",0.2134387351778656,1.3693907077336118,0
+"shampoo, tooth brush",low fat yogurt,0.16300940438871475,1.369311212162514,0
+low fat yogurt,"shampoo, tooth brush",0.20553359683794464,1.3693112121625137,0
+"toilet paper, tooth brush, toothpaste",deodorant,0.46949602122015915,1.3691889112839015,0
+"almonds, toothpaste",deodorant,0.46949152542372885,1.3691758002151353,0
+"nonfat milk, tooth brush",toothpaste,0.47156398104265407,1.369113867091394,0
+"deodorant, energy bar, shower gel",toothpaste,0.47154471544715443,1.3690579323826022,0
+"shampoo, shower gel, tooth brush",toilet paper,0.2857142857142857,1.3683702213279678,0
+"deodorant, shower gel, tooth brush",antioxydant juice,0.2878048780487805,1.3675960135789174,0
+razor,"deodorant, tooth brush",0.2050991501416431,1.3674885296894965,0
+"deodorant, tooth brush",razor,0.283921568627451,1.3674885296894963,0
+"shower gel, tooth brush",shampoo,0.46990740740740744,1.3671057051233302,0
+shampoo,"shower gel, tooth brush",0.20841889117043122,1.3671057051233302,0
+"razor, tooth brush, toothpaste",deodorant,0.46874999999999994,1.367013293310463,0
+"deodorant, shower gel",cotton buds,0.2709433962264151,1.3669375734841276,0
+cotton buds,"deodorant, shower gel",0.21305637982195844,1.3669375734841274,0
+"green tea, tooth brush",shampoo,0.46983546617915906,1.3668964058826254,0
+"antioxydant juice, shower gel",body spray,0.29213483146067415,1.3667794178575625,0
+body spray,"antioxydant juice, shower gel",0.12878370941111722,1.3667794178575623,0
+"protein bar, razor",toothpaste,0.47070707070707063,1.3666259590439915,0
+"shower gel, tooth brush",green tea,0.2006172839506173,1.3665444958847737,0
+green tea,"shower gel, tooth brush",0.20833333333333334,1.3665444958847737,0
+toilet paper,"deodorant, shampoo, shower gel",0.10366197183098592,1.3662487171088549,0
+"deodorant, shampoo, shower gel",toilet paper,0.28527131782945736,1.3662487171088546,0
+"antioxydant juice, shampoo, shower gel",toothpaste,0.47043701799485865,1.3658419023136248,0
+"antioxydant juice, shampoo",razor,0.2835249042145594,1.365578023075337,0
+razor,"antioxydant juice, shampoo",0.12577903682719546,1.3655780230753367,0
+"cotton buds, energy bar",deodorant,0.4682203389830508,1.3654686455214118,0
+"deodorant, toothpaste",antioxydant juice,0.28735632183908044,1.3654645567099066,0
+antioxydant juice,"deodorant, toothpaste",0.2096143096702068,1.3654645567099064,0
+"antioxydant juice, shower gel",deodorant,0.4681647940074906,1.3653066599854813,0
+deodorant,"antioxydant juice, shower gel",0.12864493996569468,1.365306659985481,0
+"protein bar, tooth brush",body spray,0.2917705735660848,1.3650752041195855,0
+body spray,"protein bar, tooth brush",0.12878370941111722,1.3650752041195855,0
+"deodorant, tooth brush, toothpaste",toilet paper,0.28502415458937197,1.3650649792474654,0
+cotton buds,"deodorant, toothpaste",0.20949554896142433,1.3646909285218913,0
+"deodorant, toothpaste",cotton buds,0.2704980842911877,1.3646909285218911,0
+"gluten free bar, tooth brush",deodorant,0.46793760831889086,1.364644119491901,0
+"deodorant, razor",tooth brush,0.4599745870393901,1.3643558843062997,0
+tooth brush,"deodorant, razor",0.12630844382414516,1.3643558843062997,0
+"body spray, deodorant",toothpaste,0.4696569920844327,1.3635772164309297,0
+toothpaste,"body spray, deodorant",0.1215846994535519,1.3635772164309297,0
+"shampoo, shower gel",tooth brush,0.459622641509434,1.363311959341137,0
+tooth brush,"shampoo, shower gel",0.21249127704117238,1.363311959341137,0
+"antioxydant juice, tooth brush",deodorant,0.46744791666666663,1.3632160341623785,0
+deodorant,"antioxydant juice, tooth brush",0.12315608919382504,1.3632160341623785,0
+body spray,almonds,0.20583379196477708,1.3627671849630607,0
+almonds,body spray,0.29127725856697817,1.3627671849630607,0
+"razor, shampoo",protein bar,0.3170731707317073,1.3627093146563418,0
+protein bar,"razor, shampoo",0.12487360970677452,1.3627093146563416,0
+"almonds, shower gel",deodorant,0.46715328467153283,1.3623568003405493,0
+"oatmeal, toothpaste",shampoo,0.4681372549019608,1.3619557850518715,0
+"shower gel, tooth brush, toothpaste",antioxydant juice,0.2866141732283465,1.3619380025791914,0
+antioxydant juice,"shower gel, tooth brush, toothpaste",0.10173281162660704,1.3619380025791912,0
+"green tea, shower gel",toothpaste,0.4689265536723164,1.3614565002624186,0
+"protein bar, razor",shower gel,0.46464646464646464,1.3611163321707773,0
+"almonds, deodorant",shower gel,0.4646098003629764,1.3610089293196632,0
+"antioxydant juice, tooth brush",toothpaste,0.46874999999999994,1.3609439036885242,0
+toothpaste,"antioxydant juice, tooth brush",0.12295081967213113,1.3609439036885242,0
+"shampoo, tooth brush",protein bar,0.3166144200626959,1.3607377072563085,0
+protein bar,"shampoo, tooth brush",0.20424671385237614,1.3607377072563085,0
+"energy bar, shower gel",toothpaste,0.4685494223363286,1.3603615571315333,0
+toothpaste,"energy bar, shower gel",0.12465846994535519,1.3603615571315333,0
+"cotton buds, tooth brush",toothpaste,0.4685408299866131,1.3603366105588108,0
+toothpaste,"cotton buds, tooth brush",0.11953551912568305,1.3603366105588108,0
+tooth brush,"deodorant, toilet paper",0.12735519888346128,1.3601087257642015,0
+"deodorant, toilet paper",tooth brush,0.4585427135678392,1.3601087257642013,0
+cotton buds,"antioxydant juice, tooth brush",0.12284866468842731,1.3598131491097925,0
+"antioxydant juice, tooth brush",cotton buds,0.26953125,1.3598131491097922,0
+"deodorant, shampoo, shower gel",toothpaste,0.4682170542635659,1.359396577286398,0
+toothpaste,"deodorant, shampoo, shower gel",0.10314207650273223,1.3593965772863978,0
+"razor, shampoo",tooth brush,0.4582798459563543,1.3593290197051529,0
+tooth brush,"razor, shampoo",0.12456385205861828,1.3593290197051526,0
+"antioxydant juice, deodorant",shampoo,0.46718146718146714,1.3591751035282862,0
+shampoo,"antioxydant juice, deodorant",0.12422997946611909,1.3591751035282862,0
+"cotton buds, tooth brush",body spray,0.29049531459170014,1.3591087888519773,0
+body spray,"cotton buds, tooth brush",0.11942762795817281,1.3591087888519773,0
+"deodorant, oatmeal",shampoo,0.4671532846715329,1.359093111907153,0
+"body spray, shampoo",toothpaste,0.4680050188205772,1.3587809648202618,0
+toothpaste,"body spray, shampoo",0.12739071038251365,1.3587809648202618,0
+"oatmeal, shower gel",deodorant,0.46590909090909094,1.358728364260097,0
+"shampoo, tooth brush",toilet paper,0.28369905956112856,1.3587187072276923,0
+toilet paper,"shampoo, tooth brush",0.203943661971831,1.3587187072276923,0
+"cotton buds, shower gel",body spray,0.29041095890410956,1.3587141230841142,0
+body spray,"cotton buds, shower gel",0.11667583929554211,1.3587141230841142,0
+"razor, shampoo",toilet paper,0.28369704749679076,1.358709070856461,0
+toilet paper,"razor, shampoo",0.12450704225352113,1.358709070856461,0
+"antioxydant juice, protein bar",shower gel,0.46370967741935487,1.3583721460172073,0
+"shower gel, toilet paper",tooth brush,0.4579560155239327,1.3583684884748612,0
+tooth brush,"shower gel, toilet paper",0.12351709699930216,1.358368488474861,0
+razor,"shower gel, toothpaste",0.20849858356940512,1.3581965202479025,0
+"shower gel, toothpaste",razor,0.2819923371647509,1.3581965202479023,0
+"shower gel, toothpaste",antioxydant juice,0.285823754789272,1.3581820790741204,0
+antioxydant juice,"shower gel, toothpaste",0.20849636668529906,1.3581820790741204,0
+"deodorant, razor, shower gel",tooth brush,0.4578005115089514,1.3579072394757836,0
+"shampoo, toilet paper",shower gel,0.4634760705289673,1.3576878275557378,0
+shower gel,"shampoo, toilet paper",0.1268090971743625,1.3576878275557376,0
+toothpaste,"protein bar, shower gel",0.12568306010928962,1.3576006276862402,0
+"protein bar, shower gel",toothpaste,0.46759847522236336,1.35760062768624,0
+nonfat milk,shower gel,0.46331236897274636,1.3572082869184414,0
+shower gel,nonfat milk,0.15230875258442453,1.3572082869184412,0
+"antioxydant juice, shampoo",toothpaste,0.46743295019157094,1.3571200510855683,0
+toothpaste,"antioxydant juice, shampoo",0.125,1.3571200510855683,0
+"shampoo, shower gel",toothpaste,0.4671698113207547,1.3563560676358386,0
+toothpaste,"shampoo, shower gel",0.21140710382513658,1.3563560676358386,0
+"body spray, deodorant, shower gel",tooth brush,0.4572192513368984,1.3561831317567945,0
+"body spray, cotton buds",shower gel,0.46288209606986896,1.3559478630909567,0
+"toilet paper, toothpaste",shower gel,0.46287128712871284,1.3559161998212226,0
+shower gel,"toilet paper, toothpaste",0.12887663680220537,1.3559161998212226,0
+"deodorant, shower gel, tooth brush",protein bar,0.31544715447154476,1.3557210617606683,0
+"low fat yogurt, shampoo",shower gel,0.46275395033860045,1.355572478231717,0
+"almonds, body spray",shower gel,0.4625668449197861,1.35502437927743,0
+"energy bar, razor",tooth brush,0.45681818181818185,1.3549934974306923,0
+antioxydant juice,"razor, shampoo",0.12409167132476243,1.354176248949686,0
+"razor, shampoo",antioxydant juice,0.2849807445442875,1.3541762489496858,0
+"energy bar, tooth brush",toothpaste,0.466403162055336,1.3541302187952224,0
+toothpaste,"energy bar, tooth brush",0.12090163934426229,1.3541302187952224,0
+"antioxydant juice, razor",shampoo,0.46540880503144655,1.3540178821260531,0
+"deodorant, energy bar",toothpaste,0.46632124352331605,1.3538923808714856,0
+toothpaste,"deodorant, energy bar",0.12295081967213113,1.3538923808714856,0
+"shampoo, shower gel, toothpaste",razor,0.28109854604200324,1.3538916373388497,0
+razor,"body spray, shampoo",0.12691218130311616,1.3536768547776543,0
+"body spray, shampoo",razor,0.2810539523212045,1.353676854777654,0
+"deodorant, toothpaste",gluten free bar,0.20842911877394635,1.3535950639398915,0
+gluten free bar,"deodorant, toothpaste",0.2077922077922078,1.3535950639398915,0
+"razor, shower gel",cotton buds,0.26829268292682923,1.3535644495910832,0
+cotton buds,"razor, shower gel",0.12403560830860533,1.3535644495910832,0
+razor,"body spray, deodorant",0.1206798866855524,1.3534297054272837,0
+"body spray, deodorant",razor,0.2810026385224274,1.3534297054272835,0
+"almonds, shower gel",tooth brush,0.45620437956204374,1.3531728648488952,0
+"deodorant, toilet paper, toothpaste",tooth brush,0.45618556701030927,1.353117063906015,0
+"almonds, shampoo",tooth brush,0.45614035087719296,1.35298294585032,0
+"antioxydant juice, shower gel",razor,0.2808988764044944,1.3529299423878793,0
+razor,"antioxydant juice, shower gel",0.1274787535410765,1.3529299423878791,0
+"body spray, tooth brush",shampoo,0.4650259067357513,1.3529039127859759,0
+shampoo,"body spray, tooth brush",0.12286105407255303,1.3529039127859759,0
+"deodorant, razor",antioxydant juice,0.2846251588310038,1.3524865708341887,0
+antioxydant juice,"deodorant, razor",0.1252096143096702,1.3524865708341884,0
+"energy bar, tooth brush",deodorant,0.463768115942029,1.3524846496134437,0
+deodorant,"energy bar, tooth brush",0.12075471698113208,1.3524846496134437,0
+"deodorant, protein bar, shower gel",toothpaste,0.46582278481012657,1.3524451822646468,0
+"deodorant, energy bar",tooth brush,0.4559585492227979,1.3524436939787177,0
+tooth brush,"deodorant, energy bar",0.12281926029309141,1.3524436939787177,0
+"shampoo, toilet paper",tooth brush,0.455919395465995,1.3523275578703502,0
+tooth brush,"shampoo, toilet paper",0.12630844382414516,1.3523275578703502,0
+"antioxydant juice, cotton buds",deodorant,0.46367521367521364,1.3522137191948513,0
+"body spray, deodorant",toilet paper,0.2823218997361478,1.3521230814968972,0
+toilet paper,"body spray, deodorant",0.12056338028169016,1.3521230814968972,0
+deodorant,"antioxydant juice, shampoo",0.12452830188679245,1.351998843345623,0
+"antioxydant juice, shampoo",deodorant,0.4636015325670498,1.3519988433456227,0
+"antioxydant juice, shower gel",toothpaste,0.4656679151061174,1.3519955417749672,0
+toothpaste,"antioxydant juice, shower gel",0.12739071038251365,1.351995541774967,0
+"energy bar, shower gel",body spray,0.2888318356867779,1.3513260512786456,0
+body spray,"energy bar, shower gel",0.12383048981838195,1.3513260512786456,0
+"gluten free bar, shampoo",shower gel,0.4612736660929431,1.3512361941613058,0
+"cotton buds, toilet paper",tooth brush,0.455531453362256,1.3511768614907669,0
+"antioxydant juice, energy bar",shower gel,0.4612159329140461,1.3510670729504846,0
+"almonds, toothpaste",shower gel,0.4610169491525424,1.3504841780653905,0
+almonds,"tooth brush, toothpaste",0.2087227414330218,1.3503440067900445,0
+"tooth brush, toothpaste",almonds,0.2039573820395738,1.3503440067900443,0
+"shampoo, toilet paper, toothpaste",shower gel,0.4609375,1.3502514429703654,0
+cotton buds,"energy bar, toothpaste",0.12166172106824927,1.3501909801582077,0
+"energy bar, toothpaste",cotton buds,0.26762402088772846,1.3501909801582075,0
+"body spray, shower gel",deodorant,0.46287128712871284,1.3498692322062396,0
+deodorant,"body spray, shower gel",0.12830188679245283,1.3498692322062396,0
+"body spray, toothpaste",shampoo,0.4639303482587065,1.3497165949853744,0
+shampoo,"body spray, toothpaste",0.12765229295003422,1.3497165949853742,0
+"tooth brush, toothpaste",nonfat milk,0.15144596651445968,1.3495200852614484,0
+nonfat milk,"tooth brush, toothpaste",0.2085953878406709,1.3495200852614484,0
+"energy bar, shampoo",shower gel,0.46064516129032257,1.3493950779217891,0
+shower gel,"energy bar, shampoo",0.12301860785665059,1.3493950779217891,0
+almonds,"shampoo, tooth brush",0.20249221183800623,1.3490488188361216,0
+"shampoo, tooth brush",almonds,0.20376175548589343,1.3490488188361214,0
+"razor, tooth brush",shampoo,0.4636363636363637,1.3488613029680794,0
+shampoo,"razor, tooth brush",0.12217659137577003,1.3488613029680794,0
+"shampoo, shower gel",body spray,0.28830188679245283,1.3488466371065722,0
+body spray,"shampoo, shower gel",0.21023665382498624,1.3488466371065722,0
+"almonds, tooth brush",shower gel,0.4604051565377532,1.3486920178247555,0
+tooth brush,"shampoo, toothpaste",0.2058618283321703,1.3482522362494451,0
+"antioxydant juice, toothpaste",tooth brush,0.4545454545454546,1.348252236249445,0
+tooth brush,"antioxydant juice, toothpaste",0.1256106071179344,1.348252236249445,0
+"shampoo, toothpaste",tooth brush,0.4545454545454546,1.348252236249445,0
+"deodorant, shampoo, shower gel",antioxydant juice,0.2837209302325582,1.3481898423180418,0
+antioxydant juice,"deodorant, shampoo, shower gel",0.10229178311906093,1.3481898423180416,0
+"green tea, tooth brush",toothpaste,0.46435100548446073,1.3481720961828554,0
+"shampoo, tooth brush",antioxydant juice,0.28369905956112856,1.3480859168972352,0
+antioxydant juice,"shampoo, tooth brush",0.20234768026830632,1.3480859168972352,0
+"body spray, tooth brush",razor,0.27979274611398963,1.3476023426147457,0
+razor,"body spray, tooth brush",0.12237960339943343,1.3476023426147457,0
+"shampoo, tooth brush",razor,0.27978056426332293,1.347543669576492,0
+razor,"shampoo, tooth brush",0.20226628895184137,1.347543669576492,0
+"almonds, toothpaste",tooth brush,0.45423728813559316,1.3473381669367333,0
+"cotton buds, shampoo",toothpaste,0.46401028277634965,1.347182859932291,0
+toothpaste,"cotton buds, shampoo",0.12329234972677595,1.347182859932291,0
+"cotton buds, energy bar",shower gel,0.4597457627118644,1.3467604165449896,0
+"deodorant, tooth brush, toothpaste",antioxydant juice,0.2834138486312399,1.346730646849732,0
+"cotton buds, tooth brush",toilet paper,0.28112449799196787,1.3463883703829402,0
+toilet paper,"cotton buds, tooth brush",0.11830985915492959,1.3463883703829402,0
+"deodorant, low fat yogurt",tooth brush,0.4537246049661399,1.3458174692313871,0
+"razor, shampoo",body spray,0.2875481386392811,1.345320157717407,0
+body spray,"razor, shampoo",0.1232801320858558,1.345320157717407,0
+"deodorant, toothpaste",low fat yogurt,0.16015325670498082,1.345319007163085,0
+low fat yogurt,"deodorant, toothpaste",0.20652173913043476,1.345319007163085,0
+"razor, toothpaste",body spray,0.2874692874692875,1.344951245336496,0
+body spray,"razor, toothpaste",0.12878370941111722,1.3449512453364958,0
+"oatmeal, toothpaste",tooth brush,0.45343137254901966,1.344947696454716,0
+"protein bar, shower gel",toilet paper,0.28081321473951715,1.3448975428172594,0
+toilet paper,"protein bar, shower gel",0.12450704225352113,1.3448975428172594,0
+antioxydant juice,"deodorant, shower gel",0.2096143096702068,1.3448537709482478,0
+"deodorant, shower gel",antioxydant juice,0.2830188679245283,1.3448537709482475,0
+"energy bar, toothpaste",shampoo,0.46214099216710186,1.3445108057537758,0
+shampoo,"energy bar, toothpaste",0.12114989733059549,1.3445108057537758,0
+"shampoo, toothpaste",body spray,0.2873651771956857,1.3444641559386485,0
+body spray,"shampoo, toothpaste",0.20528343423225098,1.3444641559386485,0
+"antioxydant juice, toothpaste",shampoo,0.46212121212121215,1.3444532594943273,0
+shampoo,"antioxydant juice, toothpaste",0.12525667351129363,1.3444532594943273,0
+"toilet paper, tooth brush",antioxydant juice,0.28286852589641437,1.344139373194756,0
+antioxydant juice,"toilet paper, tooth brush",0.11906092789267747,1.344139373194756,0
+"tooth brush, toothpaste",cotton buds,0.26636225266362257,1.3438252284234156,0
+cotton buds,"tooth brush, toothpaste",0.20771513353115728,1.3438252284234156,0
+"gluten free bar, toothpaste",shampoo,0.4618117229129663,1.3435528598504882,0
+"cotton buds, shampoo",razor,0.2789203084832905,1.3434003073181036,0
+razor,"cotton buds, shampoo",0.12294617563739377,1.3434003073181033,0
+cotton buds,shampoo,0.4617210682492581,1.3432891174493304,0
+shampoo,cotton buds,0.2662559890485968,1.3432891174493302,0
+"protein bar, toilet paper",shower gel,0.45850622406639,1.3431293627802832,0
+"antioxydant juice, deodorant",body spray,0.287001287001287,1.3427616625195051,0
+body spray,"antioxydant juice, deodorant",0.12272977435332967,1.3427616625195051,0
+toothpaste,"shampoo, tooth brush",0.20150273224043716,1.3424566824262982,0
+"shampoo, tooth brush",toothpaste,0.46238244514106586,1.342456682426298,0
+shampoo,"shower gel, tooth brush, toothpaste",0.1002737850787132,1.342405428274238,0
+"shower gel, tooth brush, toothpaste",shampoo,0.46141732283464565,1.3424054282742377,0
+"body spray, deodorant",tooth brush,0.4525065963060686,1.34220466685202,0
+tooth brush,"body spray, deodorant",0.11967899511514306,1.34220466685202,0
+"energy bar, shower gel",antioxydant juice,0.28241335044929394,1.3419764629231121,0
+antioxydant juice,"energy bar, shower gel",0.12297372833985465,1.3419764629231121,0
+"green tea, toothpaste",shampoo,0.46124031007751937,1.3418904435212156,0
+"deodorant, razor, shampoo",tooth brush,0.4523809523809524,1.3418319875054,0
+"oatmeal, tooth brush",deodorant,0.46009389671361506,1.3417695423541824,0
+"shampoo, toilet paper",razor,0.2783375314861461,1.3405934023590527,0
+razor,"shampoo, toilet paper",0.12521246458923513,1.3405934023590527,0
+toilet paper,razor,0.2783098591549296,1.3404601204963495,0
+razor,toilet paper,0.279886685552408,1.3404601204963495,0
+"deodorant, shampoo, toothpaste",antioxydant juice,0.2820919175911252,1.3404490729134462,0
+"shampoo, tooth brush, toothpaste",protein bar,0.311864406779661,1.3403232163973196,0
+"razor, toilet paper",shower gel,0.4574898785425101,1.3401521218090553,0
+"razor, toilet paper",deodorant,0.45951417004048584,1.3400788883410533,0
+"protein bar, toothpaste",deodorant,0.45945945945945943,1.3399193361457513,0
+deodorant,"protein bar, toothpaste",0.12246998284734134,1.3399193361457513,0
+"shampoo, toothpaste",antioxydant juice,0.2819722650231125,1.3398805058476688,0
+antioxydant juice,"shampoo, toothpaste",0.20458356623812185,1.3398805058476686,0
+body spray,"razor, shower gel",0.12272977435332967,1.3393142641561688,0
+"razor, shower gel",body spray,0.2862644415917843,1.3393142641561686,0
+"deodorant, shampoo, shower gel",protein bar,0.3116279069767442,1.3393067933312954,0
+protein bar,"deodorant, shampoo, shower gel",0.10161779575328615,1.3393067933312954,0
+"energy bar, tooth brush",shower gel,0.4571805006587616,1.3392458429014928,0
+shower gel,"energy bar, tooth brush",0.11957270847691248,1.3392458429014928,0
+"cotton buds, toothpaste",shower gel,0.45714285714285713,1.3391355715270257,0
+shower gel,"cotton buds, toothpaste",0.11578221915920056,1.3391355715270257,0
+toothpaste,razor,0.27800546448087426,1.3389940246753045,0
+razor,toothpaste,0.4611898016997167,1.3389940246753045,0
+"nonfat milk, shampoo",toothpaste,0.4611872146118721,1.3389865134615864,0
+"body spray, razor",shower gel,0.45696721311475413,1.3386210471014903,0
+"deodorant, tooth brush",antioxydant juice,0.2815686274509804,1.3379624941088788,0
+antioxydant juice,"deodorant, tooth brush",0.20067076579094464,1.3379624941088788,0
+"energy bar, tooth brush",toilet paper,0.2793148880105402,1.3377216129451281,0
+toilet paper,"energy bar, tooth brush",0.11943661971830986,1.3377216129451281,0
+"protein bar, tooth brush",toilet paper,0.2793017456359102,1.3376586702258437,0
+toilet paper,"protein bar, tooth brush",0.12619718309859154,1.3376586702258437,0
+"razor, toothpaste",antioxydant juice,0.28132678132678135,1.3368132856673942,0
+antioxydant juice,"razor, toothpaste",0.12800447177193963,1.3368132856673942,0
+"cotton buds, shower gel",toothpaste,0.4602739726027397,1.3363350550190882,0
+toothpaste,"cotton buds, shower gel",0.11475409836065574,1.3363350550190882,0
+"body spray, shampoo",tooth brush,0.45043914680050184,1.336072291329751,0
+tooth brush,"body spray, shampoo",0.12526168876482902,1.336072291329751,0
+"low fat yogurt, shower gel",toothpaste,0.46009389671361506,1.3358122322276098,0
+nonfat milk,shampoo,0.4591194968553459,1.3357203431784037,0
+shampoo,nonfat milk,0.14989733059548255,1.3357203431784037,0
+"energy bar, razor",shampoo,0.4590909090909091,1.3356371725468235,0
+"body spray, razor",shampoo,0.45901639344262296,1.3354203835235243,0
+"cotton buds, toilet paper",shower gel,0.455531453362256,1.334415191258628,0
+"shampoo, shower gel",almonds,0.20150943396226415,1.3341368365367658,0
+almonds,"shampoo, shower gel",0.20794392523364483,1.3341368365367658,0
+toothpaste,almonds,0.20150273224043716,1.3340924663364144,0
+almonds,toothpaste,0.45950155763239875,1.3340924663364144,0
+"green tea, toothpaste",deodorant,0.4573643410852713,1.333809352852793,0
+"almonds, body spray",deodorant,0.4572192513368984,1.333386228341329,0
+"energy bar, shower gel",shampoo,0.4582798459563543,1.333277539519154,0
+shampoo,"energy bar, shower gel",0.12217659137577003,1.333277539519154,0
+"deodorant, shower gel",gluten free bar,0.20528301886792452,1.3331634403332517,0
+gluten free bar,"deodorant, shower gel",0.2077922077922078,1.3331634403332517,0
+"energy bar, toothpaste",razor,0.27676240208877284,1.3330069009386165,0
+razor,"energy bar, toothpaste",0.12011331444759207,1.3330069009386165,0
+"razor, toilet paper",tooth brush,0.44939271255060725,1.3329684052312325,0
+nonfat milk,razor,0.2767295597484277,1.33284871808577,0
+razor,nonfat milk,0.14957507082152977,1.33284871808577,0
+nonfat milk,cotton buds,0.2641509433962264,1.3326689435082022,0
+cotton buds,nonfat milk,0.14955489614243322,1.3326689435082022,0
+"energy bar, razor",deodorant,0.45681818181818185,1.3322165912989243,0
+almonds,cotton buds,0.26401869158878505,1.3320017194043097,0
+cotton buds,almonds,0.20118694362017803,1.3320017194043094,0
+razor,gluten free bar,0.2050991501416431,1.331969347100159,0
+gluten free bar,razor,0.2765469824293354,1.3319693471001588,0
+shower gel,deodorant,0.4565816678152998,1.3315268466888042,0
+deodorant,shower gel,0.45454545454545453,1.331526846688804,0
+"deodorant, shampoo",green tea,0.19547169811320755,1.3314943154329948,0
+green tea,"deodorant, shampoo",0.2075320512820513,1.3314943154329948,0
+"body spray, protein bar",deodorant,0.4565656565656565,1.3314801531611136,0
+toothpaste,tooth brush,0.44877049180327866,1.331122802100374,0
+tooth brush,toothpaste,0.4584787159804605,1.3311228021003738,0
+"almonds, deodorant",shampoo,0.45735027223230484,1.3305731226032935,0
+"shampoo, shower gel",toilet paper,0.2777358490566038,1.330159128355036,0
+toilet paper,"shampoo, shower gel",0.20732394366197185,1.330159128355036,0
+"oatmeal, shampoo",deodorant,0.45605700712589076,1.329996781330085,0
+"body spray, shower gel",razor,0.275990099009901,1.329287156761002,0
+razor,"body spray, shower gel",0.12634560906515582,1.329287156761002,0
+"deodorant, shampoo, tooth brush",razor,0.27580645161290324,1.328402631819428,0
+"gluten free bar, tooth brush",toothpaste,0.45753899480069327,1.3283944654373951,0
+shower gel,shampoo,0.4565816678152998,1.3283370150916713,0
+shampoo,shower gel,0.45345653661875424,1.3283370150916711,0
+"antioxydant juice, tooth brush",toilet paper,0.27734375,1.32828125,0
+toilet paper,"antioxydant juice, tooth brush",0.12,1.3282812499999999,0
+"energy bar, toothpaste",antioxydant juice,0.2793733681462141,1.3275310243772869,0
+antioxydant juice,"energy bar, toothpaste",0.11961989938513136,1.3275310243772869,0
+"protein bar, tooth brush",razor,0.27556109725685785,1.3272208995923789,0
+razor,"protein bar, tooth brush",0.12521246458923513,1.3272208995923789,0
+"energy bar, tooth brush",shampoo,0.4558629776021081,1.3262461234070912,0
+shampoo,"energy bar, tooth brush",0.11841204654346338,1.3262461234070912,0
+toothpaste,"energy bar, shampoo",0.12090163934426229,1.3261739820200953,0
+"energy bar, shampoo",toothpaste,0.4567741935483871,1.326173982020095,0
+"body spray, energy bar",deodorant,0.45473684210526316,1.3261467906472872,0
+"razor, toothpaste",shampoo,0.4557739557739558,1.32598713142861,0
+shampoo,"razor, toothpaste",0.1269678302532512,1.32598713142861,0
+"energy bar, shampoo",protein bar,0.30838709677419357,1.3253785185426792,0
+protein bar,"energy bar, shampoo",0.12082912032355915,1.3253785185426792,0
+body spray,"protein bar, toothpaste",0.12107870115575123,1.3246976042793324,0
+"protein bar, toothpaste",body spray,0.2831402831402831,1.3246976042793321,0
+tooth brush,shower gel,0.4521981856245639,1.3246508532027628,0
+shower gel,tooth brush,0.4465885596140593,1.3246508532027628,0
+"tooth brush, toothpaste",body spray,0.28310502283105027,1.324532635710929,0
+body spray,"tooth brush, toothpaste",0.20473307649972483,1.324532635710929,0
+"razor, toothpaste",shower gel,0.4520884520884521,1.32432940427427,0
+shower gel,"razor, toothpaste",0.1268090971743625,1.32432940427427,0
+"protein bar, razor",tooth brush,0.44646464646464645,1.3242833076050102,0
+"deodorant, tooth brush",low fat yogurt,0.15764705882352942,1.324266449662869,0
+low fat yogurt,"deodorant, tooth brush",0.19861660079051383,1.324266449662869,0
+"energy bar, shampoo",tooth brush,0.4464516129032258,1.3242446480426806,0
+tooth brush,"energy bar, shampoo",0.12072575017445918,1.3242446480426806,0
+"low fat yogurt, tooth brush",toothpaste,0.45605700712589076,1.3240917409758186,0
+"antioxydant juice, toothpaste",protein bar,0.30808080808080807,1.3240621584908743,0
+protein bar,"antioxydant juice, toothpaste",0.12335692618806875,1.3240621584908743,0
+"body spray, shower gel",cotton buds,0.2623762376237624,1.323715368569498,0
+cotton buds,"body spray, shower gel",0.1258160237388724,1.323715368569498,0
+"energy bar, toilet paper",shampoo,0.45491803278688525,1.323496987242064,0
+body spray,"deodorant, protein bar",0.12438084755090809,1.3233561765084727,0
+"deodorant, protein bar",body spray,0.28285356695869834,1.3233561765084725,0
+"razor, shampoo, shower gel",toothpaste,0.45549738219895286,1.3224669556261264,0
+deodorant,shampoo,0.45454545454545453,1.3224130421255678,0
+shampoo,deodorant,0.45345653661875424,1.3224130421255678,0
+"protein bar, shampoo, shower gel",toothpaste,0.455470737913486,1.3223895980199947,0
+"protein bar, shampoo, tooth brush",toothpaste,0.45544554455445546,1.322316452956771,0
+"deodorant, shower gel",oatmeal,0.1547169811320755,1.3218583483455013,0
+oatmeal,"deodorant, shower gel",0.20603015075376888,1.3218583483455013,0
+toilet paper,toothpaste,0.4552112676056338,1.3216362656815208,0
+toothpaste,toilet paper,0.27595628415300544,1.3216362656815208,0
+"deodorant, tooth brush",protein bar,0.3074509803921569,1.3213553004619443,0
+protein bar,"deodorant, tooth brush",0.1981799797775531,1.3213553004619443,0
+"energy bar, shower gel",tooth brush,0.4454428754813864,1.321252576576157,0
+tooth brush,"energy bar, shower gel",0.12107466852756456,1.321252576576157,0
+"body spray, shampoo",protein bar,0.30740276035131747,1.3211480615503286,0
+protein bar,"body spray, shampoo",0.12386248736097068,1.3211480615503284,0
+"deodorant, shower gel",body spray,0.28226415094339624,1.3205985399943927,0
+body spray,"deodorant, shower gel",0.20583379196477708,1.3205985399943925,0
+"body spray, energy bar",toothpaste,0.45473684210526316,1.3202588438308887,0
+cotton buds,antioxydant juice,0.2777448071216617,1.319792400973307,0
+antioxydant juice,cotton buds,0.2615986584684181,1.319792400973307,0
+"energy bar, toothpaste",body spray,0.2819843342036554,1.3192893918906297,0
+body spray,"energy bar, toothpaste",0.11887727022564668,1.3192893918906297,0
+"shower gel, toothpaste",gluten free bar,0.20306513409961685,1.3187598968532033,0
+gluten free bar,"shower gel, toothpaste",0.2024446142093201,1.3187598968532033,0
+antioxydant juice,oatmeal,0.1542761319172722,1.3180918567122926,0
+oatmeal,antioxydant juice,0.27738693467336684,1.3180918567122926,0
+"shampoo, shower gel",cotton buds,0.26113207547169814,1.31743844129668,0
+cotton buds,"shampoo, shower gel",0.2053412462908012,1.31743844129668,0
+"oatmeal, shampoo",toothpaste,0.4536817102137767,1.3171954298249027,0
+"body spray, energy bar",shampoo,0.4526315789473684,1.3168449872113548,0
+"cotton buds, tooth brush",antioxydant juice,0.27710843373493976,1.316768471313987,0
+antioxydant juice,"cotton buds, tooth brush",0.11570709893795417,1.316768471313987,0
+"tooth brush, toothpaste",green tea,0.19330289193302894,1.3167210611559927,0
+green tea,"tooth brush, toothpaste",0.20352564102564102,1.3167210611559927,0
+"shampoo, tooth brush",body spray,0.28134796238244514,1.3163120683616765,0
+body spray,"shampoo, tooth brush",0.19757842597688496,1.3163120683616765,0
+body spray,gluten free bar,0.20253164556962025,1.3152952780651963,0
+gluten free bar,body spray,0.28113063407181055,1.315295278065196,0
+"antioxydant juice, tooth brush",protein bar,0.3059895833333333,1.315074543941692,0
+protein bar,"antioxydant juice, tooth brush",0.11880687563195147,1.315074543941692,0
+cotton buds,tooth brush,0.4433234421364985,1.314966008933138,0
+tooth brush,cotton buds,0.26064200976971386,1.3149660089331379,0
+"deodorant, protein bar",antioxydant juice,0.2765957446808511,1.3143322669267272,0
+antioxydant juice,"deodorant, protein bar",0.12353269983230855,1.3143322669267272,0
+"green tea, shampoo",toothpaste,0.4524714828897339,1.3136817199609383,0
+"shampoo, shower gel",gluten free bar,0.20226415094339623,1.3135580956224686,0
+gluten free bar,"shampoo, shower gel",0.2047364400305577,1.3135580956224686,0
+"deodorant, tooth brush",oatmeal,0.15372549019607845,1.3133873288008673,0
+oatmeal,"deodorant, tooth brush",0.1969849246231156,1.3133873288008673,0
+"body spray, razor",tooth brush,0.4426229508196722,1.3128882431674924,0
+"razor, tooth brush",body spray,0.28051948051948056,1.312435940504185,0
+body spray,"razor, tooth brush",0.11887727022564668,1.312435940504185,0
+"body spray, shower gel, tooth brush",deodorant,0.44999999999999996,1.3123327615780445,0
+tooth brush,nonfat milk,0.14724354501046755,1.3120727213144494,0
+nonfat milk,tooth brush,0.44234800838574423,1.3120727213144492,0
+"antioxydant juice, cotton buds",tooth brush,0.44230769230769235,1.3119531375811908,0
+shower gel,antioxydant juice,0.2760165403170228,1.3115799939826778,0
+antioxydant juice,shower gel,0.4477361654555618,1.3115799939826778,0
+"antioxydant juice, body spray",deodorant,0.44959677419354843,1.3111568361644443,0
+"deodorant, shower gel",green tea,0.19245283018867926,1.3109306966618288,0
+green tea,"deodorant, shower gel",0.20432692307692307,1.3109306966618288,0
+"deodorant, shampoo, tooth brush",antioxydant juice,0.27580645161290324,1.3105816909789214,0
+toilet paper,cotton buds,0.25971830985915495,1.310305846951143,0
+cotton buds,toilet paper,0.27359050445103855,1.310305846951143,0
+"body spray, shampoo",deodorant,0.4491844416562108,1.3099543528368605,0
+deodorant,"body spray, shampoo",0.1228130360205832,1.3099543528368605,0
+"cotton buds, protein bar",shower gel,0.44695259593679454,1.3092846375116094,0
+"deodorant, energy bar",body spray,0.27979274611398963,1.3090358473940704,0
+body spray,"deodorant, energy bar",0.11887727022564668,1.3090358473940704,0
+toilet paper,"shower gel, tooth brush",0.19943661971830987,1.3081872717788212,0
+"shower gel, tooth brush",toilet paper,0.27314814814814814,1.308187271778821,0
+"antioxydant juice, toilet paper",tooth brush,0.4409937888198758,1.3080558962867286,0
+deodorant,toilet paper,0.2730703259005146,1.3078145580170562,0
+toilet paper,deodorant,0.44845070422535216,1.3078145580170562,0
+tooth brush,gluten free bar,0.2013258897418004,1.307464773640218,0
+gluten free bar,tooth brush,0.440794499618029,1.307464773640218,0
+"shower gel, toilet paper",body spray,0.2794307891332471,1.3073423986911026,0
+body spray,"shower gel, toilet paper",0.11887727022564668,1.3073423986911026,0
+"tooth brush, toothpaste",shampoo,0.4490106544901066,1.306310600212319,0
+shampoo,"tooth brush, toothpaste",0.20191649555099248,1.306310600212319,0
+"shower gel, toilet paper",energy bar,0.3117723156532988,1.3062476369485923,0
+energy bar,"shower gel, toilet paper",0.11877772301626417,1.306247636948592,0
+"deodorant, shampoo, shower gel",body spray,0.27906976744186046,1.3056533258245766,0
+toothpaste,shower gel,0.4456967213114754,1.3056057297962966,0
+shower gel,toothpaste,0.44968986905582364,1.3056057297962966,0
+deodorant,nonfat milk,0.14648370497427102,1.3053018616208365,0
+nonfat milk,deodorant,0.4475890985324948,1.3053018616208365,0
+gluten free bar,"tooth brush, toothpaste",0.2016806722689076,1.3047849276696983,0
+"tooth brush, toothpaste",gluten free bar,0.20091324200913244,1.3047849276696981,0
+"cotton buds, shampoo",protein bar,0.3033419023136247,1.3036954052417207,0
+protein bar,"cotton buds, shampoo",0.11931243680485339,1.3036954052417207,0
+"cotton buds, shampoo",shower gel,0.44473007712082263,1.3027740818759868,0
+shower gel,"cotton buds, shampoo",0.11922811853893867,1.3027740818759868,0
+"body spray, tooth brush",protein bar,0.30310880829015546,1.3026936194512697,0
+protein bar,"body spray, tooth brush",0.11830131445904955,1.3026936194512697,0
+shower gel,body spray,0.27842866988283943,1.3026538925008355,0
+body spray,shower gel,0.4446890478811227,1.3026538925008353,0
+"antioxydant juice, energy bar",toothpaste,0.4486373165618449,1.3025498046763127,0
+"energy bar, protein bar",shampoo,0.4475655430711611,1.3021063249992952,0
+antioxydant juice,"tooth brush, toothpaste",0.20122973728339855,1.3018675773562947,0
+"tooth brush, toothpaste",antioxydant juice,0.273972602739726,1.3018675773562944,0
+"deodorant, shampoo",antioxydant juice,0.2739622641509434,1.3018184502779035,0
+antioxydant juice,"deodorant, shampoo",0.20290665176076017,1.3018184502779035,0
+"razor, toothpaste",cotton buds,0.257985257985258,1.3015624202567824,0
+cotton buds,"razor, toothpaste",0.12462908011869436,1.3015624202567824,0
+"razor, toilet paper",shampoo,0.4473684210526316,1.3015328361972693,0
+shampoo,toilet paper,0.27173169062286107,1.3014034377379955,0
+toilet paper,shampoo,0.4473239436619718,1.3014034377379953,0
+"deodorant, tooth brush, toothpaste",protein bar,0.3027375201288245,1.3010979062766113,0
+"deodorant, shower gel, tooth brush",body spray,0.27804878048780485,1.3008765453642428,0
+"antioxydant juice, shampoo",protein bar,0.30268199233716475,1.3008592602923346,0
+protein bar,"antioxydant juice, shampoo",0.1198179979777553,1.3008592602923343,0
+"shampoo, toothpaste",gluten free bar,0.20030816640986135,1.3008554030941417,0
+gluten free bar,"shampoo, toothpaste",0.19862490450725748,1.3008554030941417,0
+antioxydant juice,low fat yogurt,0.15483510340972612,1.3006454684645075,0
+low fat yogurt,antioxydant juice,0.2737154150197628,1.3006454684645075,0
+deodorant,razor,0.26998284734133793,1.3003536460332656,0
+razor,deodorant,0.4458923512747876,1.3003536460332656,0
+"body spray, toothpaste",antioxydant juice,0.2736318407960199,1.3002483390760005,0
+antioxydant juice,"body spray, toothpaste",0.12297372833985465,1.3002483390760005,0
+green tea,tooth brush,0.43830128205128205,1.3000695040886074,0
+tooth brush,green tea,0.1908583391486392,1.3000695040886072,0
+"oatmeal, shower gel",toothpaste,0.44772727272727275,1.299907631644312,0
+deodorant,toothpaste,0.4476843910806175,1.2997831313443748,0
+toothpaste,deodorant,0.4456967213114754,1.2997831313443748,0
+green tea,almonds,0.1963141025641026,1.2997400201693428,0
+almonds,green tea,0.19080996884735202,1.2997400201693425,0
+"shower gel, toothpaste",green tea,0.1908045977011494,1.2997034335396405,0
+green tea,"shower gel, toothpaste",0.19951923076923078,1.2997034335396405,0
+"shampoo, shower gel",low fat yogurt,0.1547169811320755,1.2996532179879188,0
+low fat yogurt,"shampoo, shower gel",0.2025691699604743,1.2996532179879186,0
+"antioxydant juice, toothpaste",body spray,0.2777777777777778,1.2996086345013147,0
+body spray,"antioxydant juice, toothpaste",0.12107870115575123,1.2996086345013147,0
+"antioxydant juice, protein bar",deodorant,0.44556451612903225,1.2993975820284402,0
+"gluten free bar, shampoo",toothpaste,0.44750430292598964,1.2992602729418845,0
+"shower gel, toothpaste",cotton buds,0.2574712643678161,1.2989692690746615,0
+cotton buds,"shower gel, toothpaste",0.19940652818991098,1.2989692690746615,0
+toilet paper,gluten free bar,0.2,1.2988540870893814,0
+gluten free bar,toilet paper,0.27119938884644773,1.2988540870893814,0
+cotton buds,gluten free bar,0.19999999999999998,1.2988540870893812,0
+gluten free bar,cotton buds,0.25744843391902217,1.2988540870893812,0
+"cotton buds, deodorant",protein bar,0.30201342281879195,1.297985898575607,0
+protein bar,"cotton buds, deodorant",0.11375126390293226,1.297985898575607,0
+"energy bar, shampoo",body spray,0.27741935483870966,1.2979317201342162,0
+body spray,"energy bar, shampoo",0.11832691249312052,1.2979317201342162,0
+"low fat yogurt, shampoo",toothpaste,0.44695259593679454,1.2976584761129406,0
+tooth brush,deodorant,0.444870900209351,1.2973747933721074,0
+deodorant,tooth brush,0.43739279588336194,1.2973747933721074,0
+"deodorant, protein bar",toothpaste,0.44680851063829785,1.2972401464945935,0
+toothpaste,"deodorant, protein bar",0.12192622950819672,1.2972401464945935,0
+body spray,antioxydant juice,0.2729774353329664,1.297138724296002,0
+antioxydant juice,body spray,0.2772498602571269,1.297138724296002,0
+"deodorant, energy bar",toilet paper,0.27072538860103623,1.2965839597168503,0
+toilet paper,"deodorant, energy bar",0.11774647887323943,1.2965839597168503,0
+"protein bar, shampoo",toothpaste,0.4464720194647202,1.2962631958570991,0
+toothpaste,"protein bar, shampoo",0.1253415300546448,1.2962631958570991,0
+"deodorant, toilet paper",protein bar,0.30150753768844224,1.2958117178409745,0
+protein bar,"deodorant, toilet paper",0.12133468149646108,1.2958117178409745,0
+"body spray, tooth brush",deodorant,0.44430051813471505,1.2957113909650817,0
+deodorant,"body spray, tooth brush",0.11766723842195541,1.2957113909650815,0
+shower gel,oatmeal,0.1516195727084769,1.2953949624067962,0
+oatmeal,shower gel,0.4422110552763819,1.2953949624067962,0
+shampoo,tooth brush,0.43668720054757015,1.2952818882954968,0
+tooth brush,shampoo,0.44521981856245635,1.2952818882954966,0
+"deodorant, green tea",toothpaste,0.446124763705104,1.2952549918910823,0
+tooth brush,razor,0.26866713189113745,1.2940165938847363,0
+razor,tooth brush,0.43626062322946174,1.2940165938847363,0
+"body spray, toilet paper",shower gel,0.44171779141104295,1.2939500154325556,0
+"deodorant, protein bar, shampoo",toothpaste,0.4455696202531645,1.2936432178183577,0
+body spray,razor,0.26857457347275726,1.2935707926866344,0
+razor,body spray,0.27648725212464587,1.2935707926866342,0
+toilet paper,antioxydant juice,0.27211267605633804,1.293029546760721,0
+antioxydant juice,toilet paper,0.2699832308552264,1.293029546760721,0
+razor,shower gel,0.4413597733711049,1.2929012520426475,0
+shower gel,razor,0.26843556168159893,1.2929012520426475,0
+"cotton buds, toothpaste",body spray,0.2761904761904762,1.2921822994470216,0
+body spray,"cotton buds, toothpaste",0.11172261970280682,1.2921822994470213,0
+almonds,shampoo,0.44392523364485986,1.2915155411413257,0
+shampoo,almonds,0.19507186858316222,1.2915155411413255,0
+shampoo,gluten free bar,0.19883641341546887,1.291297441134378,0
+gluten free bar,shampoo,0.4438502673796792,1.291297441134378,0
+"body spray, toothpaste",deodorant,0.4427860696517413,1.2912948123874624,0
+deodorant,"body spray, toothpaste",0.1221269296740995,1.2912948123874624,0
+"body spray, deodorant",cotton buds,0.2559366754617414,1.291227108664845,0
+cotton buds,"body spray, deodorant",0.11513353115727003,1.291227108664845,0
+"body spray, protein bar",toothpaste,0.44444444444444436,1.290376442015786,0
+"shampoo, shower gel",green tea,0.18943396226415096,1.290367077890663,0
+green tea,"shampoo, shower gel",0.20112179487179488,1.2903670778906629,0
+"shower gel, tooth brush",low fat yogurt,0.1535493827160494,1.2898451605426244,0
+low fat yogurt,"shower gel, tooth brush",0.1966403162055336,1.2898451605426244,0
+nonfat milk,body spray,0.2756813417190776,1.2898002674484748,0
+body spray,nonfat milk,0.14474408365437533,1.2898002674484745,0
+"shower gel, toothpaste",oatmeal,0.15095785440613027,1.2897414274437322,0
+oatmeal,"shower gel, toothpaste",0.19798994974874373,1.289741427443732,0
+toothpaste,shampoo,0.4433060109289617,1.2897140311112607,0
+shampoo,toothpaste,0.4442162902121834,1.2897140311112605,0
+deodorant,cotton buds,0.2555746140651801,1.2894004713163776,0
+cotton buds,deodorant,0.4421364985163204,1.2894004713163774,0
+"almonds, shampoo",deodorant,0.44210526315789467,1.2893093797959736,0
+toilet paper,body spray,0.27549295774647886,1.2889188958738673,0
+body spray,toilet paper,0.2691249312052834,1.2889188958738673,0
+"cotton buds, razor",tooth brush,0.43448275862068964,1.2887431720287796,0
+"energy bar, toilet paper",tooth brush,0.43442622950819676,1.28857549792365,0
+protein bar,"shampoo, toilet paper",0.12032355915065723,1.2882500961457648,0
+"shampoo, toilet paper",protein bar,0.29974811083123426,1.2882500961457646,0
+"antioxydant juice, body spray",toothpaste,0.4435483870967742,1.2877748766084962,0
+"body spray, cotton buds",toothpaste,0.4432314410480349,1.2868546722504592,0
+"energy bar, shower gel",razor,0.26700898587933247,1.286030248702666,0
+razor,"energy bar, shower gel",0.11784702549575071,1.286030248702666,0
+"energy bar, tooth brush",protein bar,0.2990777338603426,1.2853689664038284,0
+protein bar,"energy bar, tooth brush",0.11476238624873611,1.2853689664038284,0
+toothpaste,antioxydant juice,0.2704918032786885,1.2853274564964399,0
+antioxydant juice,toothpaste,0.44270542202347674,1.2853274564964396,0
+body spray,toothpaste,0.4424876169510182,1.2846950927939227,0
+toothpaste,body spray,0.2745901639344262,1.2846950927939225,0
+razor,antioxydant juice,0.27025495750708217,1.2842020088136978,0
+antioxydant juice,razor,0.26662940190050305,1.2842020088136978,0
+razor,shampoo,0.4413597733711049,1.2840518252661748,0
+shampoo,razor,0.2665982203969884,1.2840518252661748,0
+"shower gel, tooth brush",protein bar,0.2986111111111111,1.2833635265700483,0
+protein bar,"shower gel, tooth brush",0.1956521739130435,1.2833635265700483,0
+"deodorant, razor",protein bar,0.29860228716645487,1.2833256032366194,0
+protein bar,"deodorant, razor",0.11880687563195147,1.2833256032366194,0
+"body spray, shower gel",protein bar,0.29826732673267325,1.2818860184805134,0
+protein bar,"body spray, shower gel",0.121840242669363,1.2818860184805134,0
+"body spray, deodorant",protein bar,0.29815303430079154,1.281394815263412,0
+protein bar,"body spray, deodorant",0.11425682507583418,1.281394815263412,0
+"shampoo, toothpaste",low fat yogurt,0.15254237288135594,1.281386078917398,0
+low fat yogurt,"shampoo, toothpaste",0.19565217391304346,1.2813860789173979,0
+"deodorant, shampoo",protein bar,0.29811320754716986,1.2812236488162239,0
+protein bar,"deodorant, shampoo",0.19969666329625885,1.2812236488162239,0
+"deodorant, shower gel",protein bar,0.29811320754716986,1.2812236488162239,0
+protein bar,"deodorant, shower gel",0.19969666329625885,1.2812236488162239,0
+toilet paper,"body spray, shower gel",0.12169014084507043,1.2803067912425048,0
+"body spray, shower gel",toilet paper,0.26732673267326734,1.2803067912425046,0
+"deodorant, energy bar",antioxydant juice,0.2694300518134715,1.2802822081980556,0
+antioxydant juice,"deodorant, energy bar",0.11626607043040804,1.2802822081980554,0
+body spray,"toilet paper, tooth brush",0.11337369290038525,1.279933284656275,0
+"toilet paper, tooth brush",body spray,0.2735723771580345,1.2799332846562748,0
+"deodorant, shower gel",almonds,0.19320754716981134,1.2791723975783225,0
+almonds,"deodorant, shower gel",0.19937694704049844,1.2791723975783225,0
+"toilet paper, tooth brush",protein bar,0.29747675962815406,1.2784883385232244,0
+protein bar,"toilet paper, tooth brush",0.11324570273003033,1.2784883385232242,0
+"body spray, tooth brush",toilet paper,0.266839378238342,1.2779727067065607,0
+toilet paper,"body spray, tooth brush",0.11605633802816902,1.2779727067065607,0
+razor,oatmeal,0.14957507082152977,1.2779273136219342,0
+oatmeal,razor,0.26532663316582916,1.2779273136219342,0
+razor,green tea,0.18753541076487254,1.2774347170770686,0
+green tea,razor,0.265224358974359,1.2774347170770683,0
+"shower gel, tooth brush",almonds,0.19290123456790123,1.2771443886773586,0
+almonds,"shower gel, tooth brush",0.19470404984423675,1.2771443886773586,0
+deodorant,low fat yogurt,0.15197255574614066,1.2765995023695076,0
+low fat yogurt,deodorant,0.4377470355731225,1.2765995023695076,0
+"deodorant, toothpaste",body spray,0.27279693486590034,1.2763053072619805,0
+body spray,"deodorant, toothpaste",0.19592735277930654,1.2763053072619805,0
+"body spray, toilet paper",deodorant,0.43762781186094074,1.276251810850723,0
+body spray,shampoo,0.4386351128233351,1.2761249466499562,0
+shampoo,body spray,0.2727583846680356,1.2761249466499562,0
+toilet paper,shower gel,0.4354929577464789,1.275715242523369,0
+shower gel,toilet paper,0.26636802205375604,1.275715242523369,0
+"energy bar, tooth brush",razor,0.2648221343873518,1.2754974302701858,0
+razor,"energy bar, tooth brush",0.11388101983002834,1.2754974302701858,0
+protein bar,"shampoo, shower gel",0.19868554095045501,1.2747364404677872,0
+"shampoo, shower gel",protein bar,0.29660377358490564,1.274736440467787,0
+cotton buds,"body spray, toothpaste",0.12047477744807122,1.2738259739876288,0
+"body spray, toothpaste",cotton buds,0.2524875621890547,1.2738259739876285,0
+shampoo,low fat yogurt,0.15160848733744012,1.2735412557861447,0
+low fat yogurt,shampoo,0.4377470355731225,1.2735412557861445,0
+tooth brush,antioxydant juice,0.26796929518492674,1.2733409605182013,0
+antioxydant juice,tooth brush,0.4292901062045836,1.2733409605182013,0
+shampoo,antioxydant juice,0.2679671457905544,1.2733307469902198,0
+antioxydant juice,shampoo,0.4376746785913918,1.2733307469902195,0
+"body spray, razor",deodorant,0.4364754098360656,1.2728910665579396,0
+deodorant,gluten free bar,0.1958833619210978,1.2721195261201317,0
+gluten free bar,deodorant,0.4362108479755539,1.2721195261201317,0
+body spray,cotton buds,0.25206384149697303,1.2716882590894765,0
+cotton buds,body spray,0.27181008902077153,1.2716882590894765,0
+"antioxydant juice, energy bar",deodorant,0.4360587002096436,1.2716758183472316,0
+"cotton buds, tooth brush",protein bar,0.2958500669344043,1.2714971784678317,0
+protein bar,"cotton buds, tooth brush",0.11172901921132457,1.2714971784678315,0
+green tea,body spray,0.2716346153846154,1.2708672896998434,0
+body spray,green tea,0.18657127132636214,1.2708672896998434,0
+toilet paper,oatmeal,0.1487323943661972,1.2707277231226557,0
+oatmeal,toilet paper,0.26532663316582916,1.2707277231226557,0
+green tea,toilet paper,0.265224358974359,1.270237901769592,0
+toilet paper,green tea,0.18647887323943663,1.270237901769592,0
+tooth brush,oatmeal,0.14863921842288905,1.269931654083397,0
+oatmeal,tooth brush,0.42814070351758793,1.2699316540833967,0
+"protein bar, shower gel",cotton buds,0.25158831003811943,1.2692891534920197,0
+cotton buds,"protein bar, shower gel",0.1175074183976261,1.2692891534920197,0
+cotton buds,shower gel,0.4332344213649852,1.2690991785057681,0
+shower gel,cotton buds,0.25155065472088217,1.2690991785057681,0
+"razor, shower gel",protein bar,0.29525032092426184,1.268919604740723,0
+protein bar,"razor, shower gel",0.11627906976744186,1.268919604740723,0
+"body spray, shampoo",toilet paper,0.26474278544542035,1.2679315037022638,0
+toilet paper,"body spray, shampoo",0.11887323943661972,1.2679315037022638,0
+"body spray, energy bar",tooth brush,0.4273684210526316,1.2676409446505308,0
+deodorant,antioxydant juice,0.2665523156089194,1.2666077333658041,0
+antioxydant juice,deodorant,0.4343208496366685,1.2666077333658041,0
+toothpaste,cotton buds,0.2510245901639344,1.2664451281801818,0
+cotton buds,toothpaste,0.4362017804154303,1.2664451281801818,0
+"deodorant, razor",body spray,0.2706480304955527,1.2662514624340635,0
+body spray,"deodorant, razor",0.11722619702806823,1.2662514624340635,0
+"almonds, shampoo",energy bar,0.3017543859649123,1.2642750296144503,0
+green tea,antioxydant juice,0.266025641025641,1.264105072307979,0
+antioxydant juice,green tea,0.18557853549468978,1.264105072307979,0
+"deodorant, shampoo",body spray,0.27018867924528306,1.2641023457700338,0
+body spray,"deodorant, shampoo",0.19702806824435884,1.2641023457700336,0
+"cotton buds, tooth brush",energy bar,0.30120481927710846,1.261972483329078,0
+energy bar,"cotton buds, tooth brush",0.11089206505667817,1.261972483329078,0
+"shower gel, toothpaste",low fat yogurt,0.15019157088122606,1.2616388775309315,0
+low fat yogurt,"shower gel, toothpaste",0.19367588932806323,1.2616388775309313,0
+"cotton buds, energy bar",toothpaste,0.4343220338983051,1.2609875717791978,0
+"energy bar, protein bar",tooth brush,0.42509363295880154,1.2608935707546307,0
+"oatmeal, tooth brush",toothpaste,0.4342723004694836,1.2608431783781011,0
+tooth brush,body spray,0.2693649685973482,1.2602485404766413,0
+body spray,tooth brush,0.4248761695101816,1.2602485404766413,0
+oatmeal,body spray,0.2693467336683417,1.2601632267003704,0
+body spray,oatmeal,0.14749587231700603,1.2601632267003702,0
+"deodorant, shampoo",almonds,0.19018867924528302,1.2591853288661612,0
+almonds,"deodorant, shampoo",0.19626168224299065,1.2591853288661612,0
+"deodorant, tooth brush",body spray,0.2690196078431373,1.2586327387311558,0
+body spray,"deodorant, tooth brush",0.1887727022564667,1.2586327387311556,0
+tooth brush,toilet paper,0.2627355198883461,1.258318115251172,0
+toilet paper,tooth brush,0.42422535211267604,1.258318115251172,0
+"deodorant, toilet paper",body spray,0.26884422110552764,1.2578121759042875,0
+body spray,"deodorant, toilet paper",0.11777655476059438,1.2578121759042875,0
+"deodorant, shower gel, toothpaste",protein bar,0.29252782193958665,1.2572189152216513,0
+"shampoo, toothpaste",oatmeal,0.14714946070878274,1.257203583402374,0
+oatmeal,"shampoo, toothpaste",0.19195979899497487,1.257203583402374,0
+razor,low fat yogurt,0.14957507082152977,1.2564601551915262,0
+low fat yogurt,razor,0.2608695652173913,1.256460155191526,0
+razor,"energy bar, shampoo",0.11444759206798867,1.2553793292515765,0
+"energy bar, shampoo",razor,0.26064516129032256,1.2553793292515762,0
+"body spray, toilet paper",shampoo,0.4314928425357873,1.25534587761695,0
+almonds,tooth brush,0.42289719626168226,1.2543785992395537,0
+tooth brush,almonds,0.18946266573621773,1.2543785992395535,0
+toilet paper,low fat yogurt,0.14929577464788732,1.2541140121360574,0
+low fat yogurt,toilet paper,0.2618577075098814,1.2541140121360574,0
+"deodorant, energy bar",razor,0.26036269430051817,1.254018846599833,0
+razor,"deodorant, energy bar",0.11388101983002834,1.2540188465998328,0
+toothpaste,nonfat milk,0.1407103825136612,1.2538563540342074,0
+nonfat milk,toothpaste,0.4318658280922432,1.2538563540342074,0
+shower gel,gluten free bar,0.19297036526533426,1.2532017380600509,0
+gluten free bar,shower gel,0.4278074866310161,1.2532017380600509,0
+"shower gel, tooth brush, toothpaste",protein bar,0.2913385826771654,1.252107831819304,0
+deodorant,almonds,0.18902229845626076,1.2514630523182808,0
+almonds,deodorant,0.42912772585669784,1.2514630523182808,0
+"energy bar, tooth brush",body spray,0.2674571805006588,1.2513227800969182,0
+body spray,"energy bar, tooth brush",0.11172261970280682,1.2513227800969182,0
+"oatmeal, toothpaste",deodorant,0.428921568627451,1.2508618370161102,0
+shower gel,almonds,0.18883528600964855,1.250224895925251,0
+almonds,shower gel,0.426791277258567,1.250224895925251,0
+"body spray, toilet paper",tooth brush,0.4212678936605317,1.2495458353133915,0
+"energy bar, toilet paper",deodorant,0.42827868852459017,1.248987008969997,0
+"shampoo, toothpaste",green tea,0.18335901386748846,1.2489863596855124,0
+green tea,"shampoo, toothpaste",0.19070512820512822,1.2489863596855124,0
+toothpaste,gluten free bar,0.1922814207650273,1.2487275461600438,0
+gluten free bar,toothpaste,0.43009931245225363,1.2487275461600438,0
+body spray,low fat yogurt,0.14859658778205834,1.2482407042838715,0
+low fat yogurt,body spray,0.26679841897233203,1.2482407042838715,0
+green tea,shower gel,0.4254807692307693,1.2463859473572605,0
+shower gel,green tea,0.18297725706409373,1.2463859473572603,0
+"energy bar, toothpaste",protein bar,0.2898172323759791,1.2455694097210306,0
+protein bar,"energy bar, toothpaste",0.11223458038422648,1.2455694097210304,0
+"cotton buds, shower gel",energy bar,0.29726027397260274,1.2454458299857545,0
+energy bar,"cotton buds, shower gel",0.10694923607688517,1.2454458299857545,0
+razor,almonds,0.18810198300283287,1.2453699046005313,0
+almonds,razor,0.2585669781931464,1.2453699046005313,0
+"cotton buds, protein bar",toothpaste,0.4288939051918736,1.245227830613428,0
+green tea,low fat yogurt,0.14823717948717952,1.245221603577582,0
+low fat yogurt,green tea,0.18280632411067194,1.2452216035775818,0
+toilet paper,nonfat milk,0.13971830985915493,1.2450160923612956,0
+nonfat milk,toilet paper,0.259958071278826,1.2450160923612956,0
+"energy bar, shampoo",antioxydant juice,0.26193548387096777,1.2446693954092214,0
+antioxydant juice,"energy bar, shampoo",0.11347121296813863,1.2446693954092214,0
+almonds,antioxydant juice,0.26168224299065423,1.2434660411758254,0
+antioxydant juice,almonds,0.1878144214645053,1.2434660411758252,0
+razor,cotton buds,0.2464589235127479,1.2434108657459169,0
+cotton buds,razor,0.258160237388724,1.2434108657459166,0
+"shampoo, toilet paper",body spray,0.26574307304785894,1.2433031722508798,0
+body spray,"shampoo, toilet paper",0.11612548156301596,1.2433031722508798,0
+"tooth brush, toothpaste",protein bar,0.28919330289193307,1.2428879008515283,0
+protein bar,"tooth brush, toothpaste",0.19211324570273003,1.2428879008515281,0
+"cotton buds, deodorant",energy bar,0.2966442953020134,1.242865034185518,0
+energy bar,"cotton buds, deodorant",0.10892065056678167,1.242865034185518,0
+"shampoo, shower gel, toothpaste",protein bar,0.2891760904684976,1.242813925719261,0
+oatmeal,gluten free bar,0.19095477386934676,1.240111942447148,0
+gluten free bar,oatmeal,0.14514896867838045,1.240111942447148,0
+toilet paper,almonds,0.18704225352112677,1.2383537361239085,0
+almonds,toilet paper,0.2585669781931464,1.2383537361239085,0
+"razor, tooth brush",cotton buds,0.24545454545454545,1.2383436741300242,0
+cotton buds,"razor, tooth brush",0.11216617210682492,1.2383436741300242,0
+"antioxydant juice, energy bar",shampoo,0.4255765199161426,1.2381334687909404,0
+oatmeal,"deodorant, shampoo",0.19296482412060303,1.2380331847918842,0
+"deodorant, shampoo",oatmeal,0.1449056603773585,1.238033184791884,0
+almonds,oatmeal,0.14485981308411214,1.237641478420138,0
+oatmeal,almonds,0.18693467336683417,1.237641478420138,0
+"deodorant, oatmeal",toothpaste,0.4257907542579076,1.2362183066757078,0
+deodorant,green tea,0.18147512864493998,1.2361539011303164,0
+green tea,deodorant,0.4238782051282051,1.2361539011303162,0
+"body spray, cotton buds",deodorant,0.42358078602620086,1.2352865392825845,0
+"antioxydant juice, shower gel",protein bar,0.28714107365792757,1.2340678802659466,0
+protein bar,"antioxydant juice, shower gel",0.11627906976744186,1.2340678802659466,0
+tooth brush,low fat yogurt,0.1468946266573622,1.2339438944804704,0
+low fat yogurt,tooth brush,0.4160079051383399,1.2339438944804701,0
+"protein bar, toothpaste",cotton buds,0.24453024453024455,1.2336804799712813,0
+cotton buds,"protein bar, toothpaste",0.11275964391691395,1.2336804799712813,0
+"razor, tooth brush",protein bar,0.28701298701298705,1.2335173926174938,0
+protein bar,"razor, tooth brush",0.11172901921132457,1.2335173926174938,0
+shower gel,low fat yogurt,0.14679531357684356,1.2331096449770227,0
+low fat yogurt,shower gel,0.42094861660079047,1.2331096449770227,0
+"deodorant, toothpaste",green tea,0.18084291187739462,1.231847430985362,0
+green tea,"deodorant, toothpaste",0.18910256410256412,1.231847430985362,0
+shampoo,oatmeal,0.14407939767282685,1.2309738287605037,0
+oatmeal,shampoo,0.42311557788944726,1.2309738287605034,0
+"razor, toothpaste",protein bar,0.28624078624078625,1.2301986470338342,0
+protein bar,"razor, toothpaste",0.11779575328614762,1.2301986470338342,0
+"shower gel, toilet paper",protein bar,0.2858990944372574,1.2287301323615396,0
+protein bar,"shower gel, toilet paper",0.11172901921132457,1.2287301323615396,0
+green tea,gluten free bar,0.18910256410256412,1.2280831913184858,0
+gluten free bar,green tea,0.18029029793735676,1.2280831913184855,0
+"tooth brush, toothpaste",low fat yogurt,0.14611872146118723,1.2274261374916529,0
+low fat yogurt,"tooth brush, toothpaste",0.18972332015810275,1.2274261374916526,0
+antioxydant juice,gluten free bar,0.18893236444941308,1.2269778687429036,0
+gluten free bar,antioxydant juice,0.2582123758594347,1.2269778687429034,0
+green tea,shampoo,0.421474358974359,1.2261990163042524,0
+shampoo,green tea,0.18001368925393565,1.2261990163042524,0
+green tea,cotton buds,0.24278846153846156,1.2248930038803927,0
+cotton buds,green tea,0.1798219584569733,1.2248930038803927,0
+"toilet paper, toothpaste",energy bar,0.2920792079207921,1.2237384655173258,0
+energy bar,"toilet paper, toothpaste",0.11631345490389355,1.2237384655173256,0
+"toilet paper, toothpaste",protein bar,0.2846534653465347,1.2233766981349299,0
+protein bar,"toilet paper, toothpaste",0.11627906976744186,1.2233766981349299,0
+"cotton buds, shampoo",energy bar,0.29177377892030854,1.222458794776512,0
+energy bar,"cotton buds, shampoo",0.11187777230162643,1.222458794776512,0
+"antioxydant juice, deodorant",protein bar,0.28442728442728443,1.2224046233146335,0
+protein bar,"antioxydant juice, deodorant",0.11172901921132457,1.2224046233146333,0
+green tea,nonfat milk,0.13701923076923078,1.220964864537978,0
+nonfat milk,green tea,0.17924528301886794,1.2209648645379778,0
+"energy bar, shower gel",protein bar,0.28369704749679076,1.2192662289030427,0
+protein bar,"energy bar, shower gel",0.11172901921132457,1.2192662289030425,0
+razor,"cotton buds, tooth brush",0.10708215297450425,1.218614969794191,0
+"cotton buds, tooth brush",razor,0.25301204819277107,1.2186149697941908,0
+"cotton buds, deodorant",body spray,0.2604026845637584,1.2183176783029777,0
+body spray,"cotton buds, deodorant",0.10676940011007155,1.2183176783029777,0
+"protein bar, shampoo",energy bar,0.2907542579075426,1.2181872579950812,0
+energy bar,"protein bar, shampoo",0.11779201577131593,1.2181872579950812,0
+deodorant,body spray,0.2600343053173242,1.2165941824450044,0
+body spray,deodorant,0.4171711612548156,1.2165941824450044,0
+energy bar,"antioxydant juice, tooth brush",0.10990635781172993,1.2165546194759325,0
+"antioxydant juice, tooth brush",energy bar,0.2903645833333333,1.2165546194759322,0
+cotton buds,low fat yogurt,0.14480712166172105,1.2164084399666903,0
+low fat yogurt,cotton buds,0.2411067193675889,1.2164084399666903,0
+"shampoo, toothpaste",protein bar,0.2827426810477658,1.215164576130969,0
+protein bar,"shampoo, toothpaste",0.18554095045500504,1.215164576130969,0
+nonfat milk,almonds,0.18343815513626835,1.2144920224403561,0
+almonds,nonfat milk,0.13629283489096572,1.214492022440356,0
+"energy bar, protein bar",shower gel,0.4138576779026218,1.2123377394383832,0
+"shower gel, toothpaste",protein bar,0.2819923371647509,1.211939766550833,0
+protein bar,"shower gel, toothpaste",0.18604651162790697,1.211939766550833,0
+protein bar,shampoo,0.41557128412537914,1.209025149332597,0
+shampoo,protein bar,0.2813141683778234,1.209025149332597,0
+"energy bar, protein bar",toothpaste,0.4157303370786517,1.2070094246945415,0
+nonfat milk,antioxydant juice,0.2536687631027254,1.205387453961022,0
+antioxydant juice,nonfat milk,0.13527110117384014,1.205387453961022,0
+protein bar,razor,0.250252780586451,1.205325148875592,0
+razor,protein bar,0.2804532577903683,1.2053251488755918,0
+deodorant,oatmeal,0.14099485420240138,1.2046203573614214,0
+oatmeal,deodorant,0.4130653266331658,1.2046203573614211,0
+"tooth brush, toothpaste",oatmeal,0.14079147640791478,1.20288275471727,0
+oatmeal,"tooth brush, toothpaste",0.18592964824120606,1.20288275471727,0
+protein bar,tooth brush,0.40546006066734075,1.202657353710071,0
+tooth brush,protein bar,0.2798325191905094,1.2026573537100709,0
+green tea,toothpaste,0.4134615384615385,1.2004223150483397,0
+toothpaste,green tea,0.1762295081967213,1.2004223150483397,0
+"deodorant, shampoo, toothpaste",protein bar,0.2789223454833597,1.1987456314226699,0
+green tea,oatmeal,0.14022435897435898,1.1980374629558048,0
+oatmeal,green tea,0.17587939698492464,1.1980374629558048,0
+"protein bar, toothpaste",energy bar,0.2857142857142857,1.1970710413292966,0
+energy bar,"protein bar, toothpaste",0.10941350418925579,1.1970710413292966,0
+"body spray, deodorant",energy bar,0.2849604221635884,1.1939125425395096,0
+energy bar,"body spray, deodorant",0.10645638245441105,1.1939125425395096,0
+antioxydant juice,protein bar,0.2772498602571269,1.1915576653416764,0
+protein bar,antioxydant juice,0.25075834175935285,1.1915576653416762,0
+toothpaste,low fat yogurt,0.1417349726775956,1.1906017813559686,0
+low fat yogurt,toothpaste,0.4100790513833992,1.1906017813559686,0
+toothpaste,oatmeal,0.13934426229508196,1.190518164593459,0
+oatmeal,toothpaste,0.4100502512562814,1.190518164593459,0
+"deodorant, shampoo, tooth brush",energy bar,0.28387096774193543,1.1893480023529783,0
+"protein bar, tooth brush",energy bar,0.2830423940149626,1.1858764867033993,0
+energy bar,"protein bar, tooth brush",0.11187777230162643,1.1858764867033993,0
+"body spray, tooth brush",antioxydant juice,0.24870466321243526,1.1817989614135898,0
+antioxydant juice,"body spray, tooth brush",0.1073225265511459,1.1817989614135898,0
+"toilet paper, tooth brush",energy bar,0.2815405046480744,1.1795839477640615,0
+energy bar,"toilet paper, tooth brush",0.10448496796451455,1.1795839477640613,0
+almonds,gluten free bar,0.18146417445482865,1.1784774232547734,0
+gluten free bar,almonds,0.1779984721161192,1.1784774232547734,0
+deodorant,protein bar,0.27409948542024015,1.1780180614547329,0
+protein bar,deodorant,0.403943377148635,1.1780180614547329,0
+"protein bar, shower gel",energy bar,0.28081321473951715,1.176536785855414,0
+energy bar,"protein bar, shower gel",0.10892065056678167,1.176536785855414,0
+protein bar,"body spray, toothpaste",0.11122345803842265,1.1760082298316306,0
+"body spray, toothpaste",protein bar,0.2736318407960199,1.1760082298316303,0
+protein bar,"deodorant, toothpaste",0.18048533872598585,1.1757133061376288,0
+"deodorant, toothpaste",protein bar,0.27356321839080455,1.1757133061376286,0
+cotton buds,energy bar,0.2801186943620178,1.1736269200451028,0
+energy bar,cotton buds,0.2326269098077871,1.1736269200451028,0
+energy bar,"shower gel, toothpaste",0.1798915722030557,1.171845406358756,0
+"shower gel, toothpaste",energy bar,0.2796934865900383,1.1718454063587558,0
+"shampoo, toilet paper",energy bar,0.2795969773299748,1.1714410568172084,0
+energy bar,"shampoo, toilet paper",0.10941350418925579,1.1714410568172084,0
+protein bar,body spray,0.250252780586451,1.170830428049213,0
+body spray,protein bar,0.27242707760044027,1.1708304280492128,0
+"antioxydant juice, tooth brush",body spray,0.25,1.1696477710511832,0
+body spray,"antioxydant juice, tooth brush",0.10566868464501926,1.1696477710511832,0
+"cotton buds, toothpaste",energy bar,0.2789115646258503,1.1685693498690752,0
+energy bar,"cotton buds, toothpaste",0.10103499260719567,1.1685693498690752,0
+toilet paper,protein bar,0.27154929577464787,1.1670579187969068,0
+protein bar,toilet paper,0.243680485338726,1.1670579187969068,0
+"deodorant, shower gel",energy bar,0.27849056603773586,1.1668054716051222,0
+energy bar,"deodorant, shower gel",0.1818629866929522,1.1668054716051222,0
+"body spray, shower gel",energy bar,0.2784653465346535,1.1666998082262638,0
+energy bar,"body spray, shower gel",0.11089206505667817,1.1666998082262638,0
+"cotton buds, shower gel",protein bar,0.27123287671232876,1.1656980206933807,0
+protein bar,"cotton buds, shower gel",0.10010111223458037,1.1656980206933805,0
+protein bar,shower gel,0.397876643073812,1.1655235502310393,0
+shower gel,protein bar,0.2711922811853894,1.165523550231039,0
+"shampoo, shower gel, toothpaste",energy bar,0.27786752827140554,1.1641950999680724,0
+nonfat milk,gluten free bar,0.17924528301886794,1.1640673422027474,0
+gluten free bar,nonfat milk,0.1306340718105424,1.1640673422027474,0
+protein bar,"deodorant, energy bar",0.10566228513650151,1.163516950706476,0
+"deodorant, energy bar",protein bar,0.27072538860103623,1.1635169507064758,0
+low fat yogurt,gluten free bar,0.17885375494071146,1.1615246529801284,0
+gluten free bar,low fat yogurt,0.1382734912146677,1.1615246529801284,0
+green tea,protein bar,0.27003205128205127,1.1605371425423245,0
+protein bar,green tea,0.1703741152679474,1.1605371425423245,0
+"deodorant, shower gel, toothpaste",energy bar,0.2766295707472178,1.1590083691089692,0
+almonds,low fat yogurt,0.1378504672897196,1.1579711684089984,0
+low fat yogurt,almonds,0.17490118577075098,1.1579711684089984,0
+"deodorant, tooth brush",energy bar,0.276078431372549,1.156699233660936,0
+energy bar,"deodorant, tooth brush",0.17348447511089207,1.156699233660936,0
+"deodorant, toothpaste",energy bar,0.27586206896551724,1.1557927295593209,0
+energy bar,"deodorant, toothpaste",0.17742730409068508,1.1557927295593209,0
+energy bar,"deodorant, shampoo",0.1798915722030557,1.1541571738099448,0
+"deodorant, shampoo",energy bar,0.27547169811320754,1.1541571738099445,0
+toilet paper,energy bar,0.27492957746478874,1.1518858245579937,0
+energy bar,toilet paper,0.2405125677673731,1.1518858245579937,0
+"antioxydant juice, shower gel",energy bar,0.2746566791510611,1.1507424492179255,0
+energy bar,"antioxydant juice, shower gel",0.10842779694430754,1.1507424492179255,0
+protein bar,gluten free bar,0.1769464105156724,1.1491378424703829,0
+gluten free bar,protein bar,0.26737967914438504,1.1491378424703829,0
+"antioxydant juice, body spray",tooth brush,0.38709677419354843,1.1481890011930758,0
+oatmeal,"deodorant, toothpaste",0.17587939698492464,1.1457093898611834,0
+"deodorant, toothpaste",oatmeal,0.13409961685823754,1.1457093898611832,0
+"shampoo, toothpaste",energy bar,0.27272727272727276,1.1426587212688744,0
+energy bar,"shampoo, toothpaste",0.17447018235584033,1.1426587212688741,0
+energy bar,almonds,0.17249876786594381,1.1420654405205517,0
+almonds,energy bar,0.27258566978193144,1.1420654405205517,0
+"energy bar, protein bar",deodorant,0.3913857677902622,1.1413963677478625,0
+toothpaste,protein bar,0.26536885245901637,1.1404957607452468,0
+protein bar,toothpaste,0.39282103134479274,1.1404957607452468,0
+"shampoo, tooth brush",energy bar,0.2711598746081505,1.1360917171236509,0
+energy bar,"shampoo, tooth brush",0.17052735337604732,1.1360917171236509,0
+"antioxydant juice, toothpaste",energy bar,0.2702020202020202,1.132078547923792,0
+energy bar,"antioxydant juice, toothpaste",0.1054706752094628,1.132078547923792,0
+protein bar,energy bar,0.2699696663296259,1.1311050436018482,0
+energy bar,protein bar,0.2631838344011828,1.131105043601848,0
+"deodorant, shampoo, shower gel",energy bar,0.2697674418604651,1.130257773906266,0
+energy bar,"body spray, shampoo",0.10596352883193692,1.1302333232124164,0
+"body spray, shampoo",energy bar,0.2697616060225847,1.1302333232124162,0
+cotton buds,protein bar,0.2629080118694362,1.1299196202740531,0
+protein bar,cotton buds,0.22396359959555107,1.1299196202740531,0
+energy bar,"shampoo, shower gel",0.1759487432232627,1.1288605782195897,0
+"shampoo, shower gel",energy bar,0.26943396226415095,1.1288605782195895,0
+"tooth brush, toothpaste",energy bar,0.26940639269406397,1.1287450686506841,0
+energy bar,"tooth brush, toothpaste",0.17447018235584033,1.128745068650684,0
+nonfat milk,energy bar,0.2693920335429769,1.1286849074168788,0
+energy bar,nonfat milk,0.12666338097585017,1.1286849074168788,0
+energy bar,"body spray, toothpaste",0.10645638245441105,1.1256041134887418,0
+"body spray, toothpaste",energy bar,0.26865671641791045,1.1256041134887416,0
+shower gel,energy bar,0.26843556168159893,1.124677530732022,0
+energy bar,shower gel,0.38393297190734355,1.1246775307320218,0
+"shower gel, tooth brush",energy bar,0.26774691358024694,1.12179226828274,0
+energy bar,"shower gel, tooth brush",0.17102020699852147,1.12179226828274,0
+energy bar,"antioxydant juice, deodorant",0.10251355347461805,1.1215800747589808,0
+"antioxydant juice, deodorant",energy bar,0.2676962676962677,1.1215800747589806,0
+"razor, shower gel",energy bar,0.26700898587933247,1.118700536697982,0
+energy bar,"razor, shower gel",0.10251355347461805,1.118700536697982,0
+antioxydant juice,energy bar,0.26662940190050305,1.1171101752371495,0
+energy bar,antioxydant juice,0.2350911779201577,1.1171101752371495,0
+energy bar,shampoo,0.38196155741744703,1.111244079262737,0
+shampoo,energy bar,0.2652292950034223,1.111244079262737,0
+"cotton buds, toothpaste",protein bar,0.2585034013605442,1.1109895930060598,0
+cotton buds,oatmeal,0.12997032640949555,1.1104298942785142,0
+oatmeal,cotton buds,0.22010050251256283,1.1104298942785142,0
+energy bar,deodorant,0.38048299655002465,1.1096006702132968,0
+deodorant,energy bar,0.2648370497427101,1.1096006702132966,0
+tooth brush,energy bar,0.2648290300069783,1.109567069536384,0
+energy bar,tooth brush,0.374075899457861,1.109567069536384,0
+"body spray, tooth brush",energy bar,0.26295336787564766,1.1017085166638152,0
+energy bar,"body spray, tooth brush",0.10004928536224743,1.1017085166638152,0
+"deodorant, toilet paper",energy bar,0.26256281407035176,1.1000721943874128,0
+energy bar,"deodorant, toilet paper",0.10300640709709216,1.1000721943874125,0
+toothpaste,energy bar,0.2616120218579235,1.0960886140040451,0
+energy bar,toothpaste,0.3775258748151799,1.0960886140040451,0
+"deodorant, protein bar",energy bar,0.2615769712140175,1.095941760616246,0
+energy bar,"deodorant, protein bar",0.10300640709709216,1.0959417606162458,0
+protein bar,low fat yogurt,0.13043478260869565,1.0956779515380648,0
+low fat yogurt,protein bar,0.25494071146245056,1.0956779515380648,0
+body spray,energy bar,0.26141992294991745,1.0952837678645877,0
+energy bar,body spray,0.23410547067520948,1.0952837678645877,0
+"razor, tooth brush",energy bar,0.26103896103896107,1.093687633214494,0
+energy drink,energy bar,0.2605156037991859,1.0914948979284769,0
+"razor, toothpaste",energy bar,0.2604422604422605,1.0911876076982043,0
+energy bar,"razor, toothpaste",0.10448496796451455,1.0911876076982043,0
+airpods,energy bar,0.2596425211665099,1.0878369011515527,0
+energy bar,airpods,0.13602759980285856,1.0878369011515527,0
+"razor, shampoo",energy bar,0.2593068035943517,1.086430328908617,0
+"antioxydant juice, shampoo",energy bar,0.2592592592592593,1.0862311300951026,0
+energy bar,"antioxydant juice, shampoo",0.10004928536224743,1.0862311300951026,0
+green tea,energy bar,0.25801282051282054,1.0810088650465686,0
+energy bar,green tea,0.15869886643666833,1.0810088650465686,0
+almonds,protein bar,0.250778816199377,1.0777910599145115,0
+protein bar,almonds,0.16279069767441862,1.0777910599145113,0
+"deodorant, razor",energy bar,0.2554002541296061,1.070062868583431,0
+nonfat milk,protein bar,0.24842767295597484,1.0676863740135198,0
+protein bar,nonfat milk,0.1198179979777553,1.0676863740135198,0
+protein bar,oatmeal,0.12285136501516684,1.0496074914511893,0
+oatmeal,protein bar,0.2442211055276382,1.0496074914511893,0
+energy bar,low fat yogurt,0.12469196648595368,1.0474371611631346,0
+low fat yogurt,energy bar,0.25,1.0474371611631346,0
+razor,energy bar,0.24929178470254956,1.0444699170805194,0
+energy bar,razor,0.21685559388861508,1.0444699170805194,0
+energy bar,oatmeal,0.12222769837358305,1.044279059169678,0
+oatmeal,energy bar,0.2492462311557789,1.044279059169678,0
+asparagus,tooth brush,0.34990791896869244,1.0378810953080442,0
+energy bar,gluten free bar,0.15919172005914242,1.0338340811480289,0
+gluten free bar,energy bar,0.24675324675324675,1.0338340811480289,0
+energy drink,protein bar,0.23880597014925373,1.0263344551257867,0
+asparagus,toothpaste,0.3462246777163904,1.0052103774819108,0
+airpods,energy drink,0.1871391598646227,2.5147038170974683,1
+energy drink,airpods,0.28606208155812535,2.5147038170974683,1
+cooking oil,napkins,0.25844845908607866,2.437951326512474,1
+napkins,cooking oil,0.2597735526596881,2.4379513265124735,1
+airpods,bluetooth headphones,0.18256022297431812,2.4099040973554535,1
+bluetooth headphones,airpods,0.2741405082212257,2.409904097355453,1
+babies food,napkins,0.23960695389266815,2.260218896835004,1
+napkins,babies food,0.27088229010895104,2.260218896835004,1
+babies food,cooking oil,0.23771730914588057,2.230955473463444,1
+cooking oil,babies food,0.267375132837407,2.2309554734634434,1
+dog food,napkins,0.23205013428827215,2.188935212483005,1
+napkins,dog food,0.27686391796624654,2.188935212483005,1
+dog food,cooking oil,0.22936436884512088,2.1525638832572067,1
+cooking oil,dog food,0.2722635494155154,2.1525638832572063,1
+dog food,babies food,0.246911369740376,2.060207566563878,1
+babies food,dog food,0.2605820105820106,2.060207566563878,1
+salad,"asparagus, avocado",0.20264317180616742,4.150358678147917,2
+"asparagus, avocado",salad,0.4169184290030212,4.150358678147916,2
+"asparagus, spinach",salad,0.401423487544484,3.996108925016069,2
+salad,"asparagus, spinach",0.20704845814977973,3.996108925016069,2
+"asparagus, salad",avocado,0.4067796610169492,3.9593122999987833,2
+avocado,"asparagus, salad",0.1981335247666906,3.9593122999987833,2
+"asparagus, spinach",avocado,0.39644128113879,3.8586856499068802,2
+avocado,"asparagus, spinach",0.19992821249102655,3.8586856499068802,2
+"asparagus, carrots",spinach,0.4268199233716475,3.6305131311383203,2
+spinach,"asparagus, carrots",0.1747176913425345,3.6305131311383203,2
+asparagus,"avocado, salad",0.10866141732283466,3.580281474536218,2
+"avocado, salad",asparagus,0.6707168894289186,3.5802814745362177,2
+"asparagus, avocado",spinach,0.4206948640483384,3.5784136224588434,2
+spinach,"asparagus, avocado",0.1747176913425345,3.578413622458843,2
+"asparagus, spinach",carrots,0.39644128113879,3.5644224869497907,2
+carrots,"asparagus, spinach",0.1846816976127321,3.5644224869497907,2
+"asparagus, salad",spinach,0.41562269712601324,3.5352699742679112,2
+spinach,"asparagus, salad",0.17691342534504392,3.5352699742679112,2
+"avocado, spinach",asparagus,0.6545240893066979,3.493844434986167,2
+asparagus,"avocado, spinach",0.10964566929133858,3.493844434986167,2
+"salad, spinach",asparagus,0.651270207852194,3.476475241403139,2
+asparagus,"salad, spinach",0.1110236220472441,3.476475241403139,2
+spinach,"asparagus, tomatoes",0.17095357590966123,3.4595135208524503,2
+"asparagus, tomatoes",spinach,0.4067164179104477,3.45951352085245,2
+"carrots, spinach",asparagus,0.6439306358381502,3.4372966637840787,2
+asparagus,"carrots, spinach",0.10964566929133858,3.4372966637840787,2
+"asparagus, spinach",tomatoes,0.3879003558718861,3.241508151056374,2
+tomatoes,"asparagus, spinach",0.16795069337442217,3.241508151056374,2
+"spinach, tomatoes",asparagus,0.6055555555555555,3.2324507874015747,2
+asparagus,"spinach, tomatoes",0.10728346456692912,3.2324507874015747,2
+avocado,salad,0.29540559942569994,2.9407171951639888,2
+salad,avocado,0.302129221732746,2.9407171951639888,2
+bluetooth headphones,energy drink,0.2748062015503876,2.9326720847862497,2
+energy drink,bluetooth headphones,0.2790240062967336,2.9326720847862497,2
+salad,carrots,0.31057268722466963,2.7923738592411693,2
+carrots,salad,0.28050397877984085,2.792373859241169,2
+bluetooth headphones,airpods,0.4418604651162791,2.7318582381573506,2
+airpods,bluetooth headphones,0.2599179206566347,2.73185823815735,2
+spinach,salad,0.2716436637390213,2.70417078913768,2
+salad,spinach,0.31791483113069013,2.70417078913768,2
+airpods,energy drink,0.25193798449612403,2.688627440213064,2
+energy drink,airpods,0.4348681621408894,2.6886274402130637,2
+asparagus,salad,0.26712598425196854,2.659197986402581,2
+salad,asparagus,0.4981644640234949,2.659197986402581,2
+avocado,carrots,0.29540559942569994,2.656005848682595,2
+carrots,avocado,0.2728779840848807,2.656005848682595,2
+spinach,avocado,0.2669385194479298,2.598195201676063,2
+avocado,spinach,0.30545585068198133,2.5981952016760625,2
+asparagus,avocado,0.2606299212598425,2.5367916636048635,2
+avocado,asparagus,0.47523330940416364,2.5367916636048635,2
+salad,tomatoes,0.2999265785609398,2.506351011043761,2
+tomatoes,salad,0.2517719568567026,2.506351011043761,2
+avocado,tomatoes,0.2932519741564968,2.450574355378035,2
+tomatoes,avocado,0.2517719568567026,2.4505743553780346,2
+carrots,spinach,0.2868037135278515,2.4395408719368725,2
+spinach,carrots,0.27132998745294856,2.439540871936872,2
+spinach,tomatoes,0.2823086574654956,2.3591259983025714,2
+tomatoes,spinach,0.2773497688751926,2.3591259983025714,2
+asparagus,spinach,0.2765748031496063,2.352534170956046,2
+spinach,asparagus,0.44071518193224596,2.352534170956046,2
+tomatoes,carrots,0.2604006163328197,2.3412743743690556,2
+carrots,tomatoes,0.2801724137931034,2.3412743743690556,2
+asparagus,carrots,0.25688976377952755,2.3097081314354937,2
+carrots,asparagus,0.4326923076923077,2.3097081314354937,2
+asparagus,tomatoes,0.26377952755905515,2.2042864249056695,2
+tomatoes,asparagus,0.41294298921417566,2.2042864249056695,2
+airpods,energy bar,0.162562699498404,2.1931406578598116,2
+energy bar,airpods,0.354726368159204,2.1931406578598116,2
+pancakes,airpods,0.351131746952989,2.170916457392659,2
+airpods,pancakes,0.13793889648882807,2.170916457392659,2
+airpods,protein bar,0.16461468308253532,2.145053513286454,2
+protein bar,airpods,0.3469485824123018,2.145053513286454,2
+airpods,iphone 10,0.15549475604195165,2.14146841015216,2
+iphone 10,airpods,0.3463687150837989,2.14146841015216,2
+zucchini,asparagus,0.3989769820971867,2.1297359888837426,2
+asparagus,zucchini,0.15354330708661418,2.129735988883742,2
+asparagus,cauliflower,0.1590551181102362,2.119458298670897,2
+cauliflower,asparagus,0.3970515970515971,2.119458298670897,2
+asparagus,mashed potato,0.15964566929133858,2.108675895846677,2
+mashed potato,asparagus,0.39503166098392595,2.108675895846677,2
+asparagus,green grapes,0.1594488188976378,2.0867633311038825,2
+green grapes,asparagus,0.390926640926641,2.0867633311038825,2
+airpods,laptop,0.15982672138622891,2.0462800773514496,2
+laptop,airpods,0.3309726156751653,2.046280077351449,2
+asparagus,strawberries,0.15866141732283465,2.0246690134321446,2
+strawberries,asparagus,0.3792941176470588,2.024669013432144,2
+asparagus,green beans,0.1645669291338583,1.9984601062798186,2
+green beans,asparagus,0.37438423645320196,1.9984601062798184,2
+mineral water,asparagus,0.3732907930720146,1.992623314120831,2
+asparagus,mineral water,0.1612204724409449,1.9926233141208307,2
+asparagus,frozen vegetables,0.12007874015748032,1.890926362863179,2
+frozen vegetables,asparagus,0.3542392566782811,1.890926362863179,2
+asparagus,eggplant,0.11929133858267718,1.8275837448285066,2
+eggplant,asparagus,0.3423728813559322,1.8275837448285066,2
+asparagus,antioxydant juice,0.11476377952755906,1.8231103746038777,2
+antioxydant juice,asparagus,0.3415348564733451,1.8231103746038777,2
+asparagus,green tea,0.12322834645669291,1.787898914321103,2
+green tea,asparagus,0.3349384697699304,1.787898914321103,2
+asparagus,blueberries,0.1220472440944882,1.7802878526682284,2
+blueberries,asparagus,0.33351264120494895,1.7802878526682284,2
+asparagus,corn,0.11751968503937009,1.7538697298913586,2
+corn,asparagus,0.32856356631810674,1.7538697298913584,2
+brownies,airpods,0.27406679764243613,1.694452656559494,2
+airpods,brownies,0.12722298221614226,1.6944526565594937,2
+"cereals, tea",eggs,0.43632567849686843,2.0735721741723827,3
+"butter, honey",eggs,0.4345493562231759,2.0651304696827903,3
+"cereals, oatmeal",eggs,0.4324596774193548,2.055199585405045,3
+eggs,"cereals, oatmeal",0.10079887218045112,2.055199585405045,3
+"butter, cereals",eggs,0.428482972136223,2.0363008915477554,3
+eggs,"butter, cereals",0.162593984962406,2.036300891547755,3
+"butter, oatmeal",cereals,0.4420368364030336,1.9806462235462465,3
+"eggs, tea",cereals,0.441860465116279,1.9798559520252235,3
+"butter, eggs",cereals,0.44104525175270876,1.9762032037993547,3
+cereals,"butter, eggs",0.153300841825432,1.9762032037993547,3
+"cereals, fresh bread",eggs,0.41528034504004924,1.9735573916306475,3
+eggs,"cereals, fresh bread",0.15836466165413532,1.9735573916306475,3
+"eggs, oatmeal",cereals,0.4404517453798768,1.97354386399056,3
+cereals,"eggs, fresh bread",0.14931324767390342,1.9635954144683812,3
+"eggs, fresh bread",cereals,0.4382314694408322,1.963595414468381,3
+"cereals, eggs",butter,0.41888619854721554,1.9517144095406547,3
+butter,"cereals, eggs",0.15941027413038472,1.9517144095406547,3
+"eggs, honey",butter,0.41752577319587625,1.9453757863763634,3
+"cereals, oatmeal",butter,0.41129032258064513,1.9163229819203245,3
+"butter, fresh bread",eggs,0.3958736299161831,1.8813298963074998,3
+eggs,"butter, fresh bread",0.14426691729323307,1.8813298963074996,3
+"butter, fresh bread",cereals,0.41843971631205673,1.874913979204178,3
+cereals,"butter, fresh bread",0.14377492246344706,1.874913979204178,3
+butter,"cereals, fresh bread",0.1495047224141903,1.8631438789583568,3
+"cereals, fresh bread",butter,0.39987677141096734,1.8631438789583565,3
+"eggs, fresh bread",butter,0.3992197659297789,1.8600826965435864,3
+butter,"eggs, fresh bread",0.14144206404054366,1.8600826965435864,3
+"cereals, eggs",fresh bread,0.4079903147699758,1.7962586213621095,3
+fresh bread,"cereals, eggs",0.14671310404875923,1.7962586213621092,3
+oatmeal,"cereals, eggs",0.14621676891615543,1.7901818208826634,3
+"cereals, eggs",oatmeal,0.25968523002421307,1.790181820882663,3
+fresh bread,"butter, cereals",0.1412712233347845,1.769258057690001,3
+"butter, cereals",fresh bread,0.4018575851393189,1.7692580576900008,3
+"butter, cereals",oatmeal,0.25263157894736843,1.7415563448498548,3
+oatmeal,"butter, cereals",0.13905930470347647,1.7415563448498546,3
+cereals,eggs,0.3659725299069561,1.739229414919665,3
+eggs,cereals,0.3881578947368421,1.739229414919665,3
+eggs,milk,0.20700187969924813,1.7387126323907778,3
+milk,eggs,0.3658637873754153,1.7387126323907778,3
+"cereals, eggs",tea,0.25302663438256656,1.7283744366841578,3
+tea,"cereals, eggs",0.14116852414724754,1.7283744366841578,3
+"butter, eggs",fresh bread,0.39133205863607395,1.7229173308605206,3
+fresh bread,"butter, eggs",0.13365259033521984,1.7229173308605203,3
+eggs,butter,0.368656015037594,1.7176771619788935,3
+butter,eggs,0.3614374568071873,1.7176771619788933,3
+butter,milk,0.20363971435153191,1.710472118967643,3
+milk,butter,0.36710963455149503,1.710472118967643,3
+"butter, eggs",honey,0.25812619502868067,1.6885059575194357,3
+honey,"butter, eggs",0.13098318240620954,1.6885059575194354,3
+cereals,milk,0.2002658396101019,1.6821332524725585,3
+milk,cereals,0.3754152823920266,1.6821332524725585,3
+butter,cereals,0.37203409352683714,1.6669830694891024,3
+cereals,butter,0.3577758085954807,1.6669830694891024,3
+milk,fresh bread,0.3700166112956811,1.6290718284863834,3
+fresh bread,milk,0.19394862864606008,1.6290718284863834,3
+butter,cooking oil,0.15618521078092606,1.6150317347929501,3
+cooking oil,butter,0.3466257668711656,1.61503173479295,3
+eggs,fresh bread,0.36137218045112784,1.591012999957447,3
+fresh bread,eggs,0.33478450152372663,1.591012999957447,3
+bacon,butter,0.34099616858237547,1.58880177510876,3
+butter,bacon,0.22552407279428702,1.5888017751087598,3
+eggs,cooking oil,0.15343045112781953,1.586546167950551,3
+cooking oil,eggs,0.33384458077709606,1.5865461679505508,3
+cereals,fresh bread,0.3595480726628268,1.5829820021067336,3
+fresh bread,cereals,0.35328689595124074,1.5829820021067336,3
+oatmeal,eggs,0.3319700068166326,1.5776375370942695,3
+eggs,oatmeal,0.2288533834586466,1.5776375370942692,3
+butter,fresh bread,0.3572909467864548,1.573044555877848,3
+fresh bread,butter,0.33761427949499345,1.5730445558778479,3
+milk,oatmeal,0.2271594684385382,1.5659602619760988,3
+oatmeal,milk,0.18643490115882755,1.5659602619760988,3
+bacon,eggs,0.32810867293625917,1.559287128479506,3
+eggs,bacon,0.2213345864661654,1.5592871284795058,3
+oil,eggs,0.3251708428246014,1.5453255326528166,3
+eggs,oil,0.13416353383458646,1.5453255326528166,3
+cereals,bacon,0.2162162162162162,1.5232285577113163,3
+bacon,cereals,0.3399512365029606,1.523228557711316,3
+chocolate bread,eggs,0.3202221193891717,1.5218074686948748,3
+eggs,chocolate bread,0.162593984962406,1.5218074686948746,3
+tea,eggs,0.31948665991219183,1.518312308125938,3
+eggs,tea,0.22227443609022557,1.518312308125938,3
+cooking oil,fresh bread,0.3445807770961145,1.5170855022956056,3
+fresh bread,cooking oil,0.14671310404875923,1.5170855022956053,3
+bacon,milk,0.18042493904562867,1.5154795752229593,3
+milk,bacon,0.21511627906976744,1.5154795752229593,3
+cereals,oatmeal,0.21976074435090828,1.514955969748286,3
+oatmeal,cereals,0.338104976141786,1.514955969748286,3
+cereals,cooking oil,0.14621178555604786,1.5119016230350837,3
+cooking oil,cereals,0.3374233128834356,1.5119016230350837,3
+bacon,fresh bread,0.34273772204806685,1.5089710853600784,3
+fresh bread,bacon,0.21419242490204612,1.5089710853600782,3
+cereals,sandwich,0.15906070004430659,1.5054570515190198,3
+sandwich,cereals,0.3359850257370145,1.5054570515190198,3
+eggs,honey,0.22791353383458646,1.4908729415712632,3
+honey,eggs,0.3137128072445019,1.490872941571263,3
+eggs,sandwich,0.1574248120300752,1.489973911146608,3
+sandwich,eggs,0.313523631258774,1.489973911146608,3
+butter,green tea,0.12001842893342549,1.4783756051202583,3
+green tea,butter,0.31729598051157126,1.4783756051202581,3
+cereals,green tea,0.11962782454585734,1.4735641773839894,3
+green tea,cereals,0.32886723507917176,1.4735641773839894,3
+butter,tea,0.21469707440681873,1.4665528628680566,3
+tea,butter,0.31475852752448497,1.4665528628680564,3
+butter,oatmeal,0.21262381939645242,1.4657564318720677,3
+oatmeal,butter,0.314587593728698,1.4657564318720677,3
+butter,whole weat flour,0.1280810873070721,1.4644251395550256,3
+whole weat flour,butter,0.31430186546071226,1.4644251395550256,3
+tea,fresh bread,0.3323201621073961,1.4631057028263375,3
+fresh bread,tea,0.21419242490204612,1.4631057028263372,3
+eggs,green tea,0.11818609022556391,1.4558050310001558,3
+green tea,eggs,0.30633373934226554,1.4558050310001558,3
+oatmeal,fresh bread,0.33060668029993184,1.455561757889948,3
+fresh bread,oatmeal,0.21114497170222027,1.4555617578899478,3
+tea,cereals,0.3235393448159406,1.4496913576090418,3
+cereals,tea,0.21222862206468765,1.4496913576090416,3
+tea,milk,0.17223910840932116,1.446722677195569,3
+milk,tea,0.21179401993355482,1.446722677195569,3
+cooking oil,oatmeal,0.20961145194274028,1.4449901932494427,3
+oatmeal,cooking oil,0.13974096796182686,1.4449901932494427,3
+cereals,oil,0.12538768276473194,1.4442433209564172,3
+oil,cereals,0.3223234624145786,1.444243320956417,3
+cereals,black tea,0.15883916703588835,1.4419573574810942,3
+black tea,cereals,0.32181328545780974,1.4419573574810942,3
+whole weat flour,eggs,0.3029960429621255,1.4399431308627704,3
+eggs,whole weat flour,0.12593984962406013,1.4399431308627701,3
+sandwich,fresh bread,0.32475432849789426,1.429795613451983,3
+fresh bread,sandwich,0.15106660861993904,1.4297956134519827,3
+black tea,eggs,0.3002692998204668,1.4269846941186,3
+eggs,black tea,0.15718984962406013,1.4269846941185997,3
+bacon,sandwich,0.15047021943573669,1.424150986573332,3
+sandwich,bacon,0.20215255030416474,1.424150986573332,3
+honey,cooking oil,0.13745148771021992,1.4213158437765379,3
+cooking oil,honey,0.217280163599182,1.4213158437765379,3
+oil,butter,0.3029612756264237,1.4115859849850372,3
+butter,oil,0.12255240727942872,1.4115859849850372,3
+fresh bread,salt,0.1543317370483239,1.4054541708867174,3
+salt,fresh bread,0.31922557406573615,1.4054541708867172,3
+honey,butter,0.3014230271668823,1.404418831485225,3
+butter,honey,0.21469707440681873,1.4044188314852248,3
+cereals,honey,0.21466548515728842,1.4042121936582521,3
+honey,cereals,0.3133893919793014,1.404212193658252,3
+butter,sandwich,0.1483529140750979,1.4041113898375903,3
+sandwich,butter,0.3013570425830604,1.4041113898375903,3
+butter,chocolate bread,0.14973508408200878,1.4014538688767744,3
+chocolate bread,butter,0.3007866728366497,1.4014538688767744,3
+oatmeal,sandwich,0.14792092706203136,1.400022775272179,3
+sandwich,oatmeal,0.20308844174075807,1.4000227752721788,3
+mineral water,eggs,0.2942798070296347,1.398520530305778,3
+eggs,mineral water,0.10032894736842105,1.398520530305778,3
+tea,sandwich,0.1475852752448497,1.3968459415546703,3
+sandwich,tea,0.2044922788956481,1.3968459415546703,3
+butter,black tea,0.15365123243492282,1.3948607842139806,3
+black tea,butter,0.2993716337522441,1.3948607842139806,3
+honey,milk,0.16591203104786545,1.3935783803879265,3
+milk,honey,0.21303986710963455,1.3935783803879263,3
+cereals,whole weat flour,0.12184315463003988,1.3931032479068326,3
+whole weat flour,cereals,0.3109101187111363,1.3931032479068326,3
+salt,cereals,0.3106708689779379,1.3920312352564845,3
+cereals,salt,0.15285777580859547,1.3920312352564845,3
+tea,salt,0.15265113137453562,1.3901493845931372,3
+salt,tea,0.2035119315623593,1.3901493845931372,3
+chocolate bread,fresh bread,0.31559463211476174,1.3894682257625535,3
+fresh bread,chocolate bread,0.1484545058772312,1.3894682257625535,3
+oil,fresh bread,0.31548974943052394,1.3890064588554152,3
+fresh bread,oil,0.12059207662168045,1.389006458855415,3
+green tea,fresh bread,0.31485992691839226,1.3862335398022207,3
+fresh bread,green tea,0.11253809316499783,1.3862335398022205,3
+black tea,oatmeal,0.20107719928186715,1.3861579525136487,3
+oatmeal,black tea,0.152692569870484,1.3861579525136487,3
+bacon,oatmeal,0.20097526994078718,1.3854552862380236,3
+oatmeal,bacon,0.19665985003408315,1.3854552862380236,3
+tea,bacon,0.19621749408983452,1.3823389186558666,3
+bacon,tea,0.2023685127133403,1.3823389186558666,3
+honey,oatmeal,0.2001940491591203,1.380069815368905,3
+oatmeal,honey,0.21097477845944104,1.380069815368905,3
+salt,eggs,0.289959477712742,1.377988814900827,3
+eggs,salt,0.1513157894736842,1.377988814900827,3
+mineral water,butter,0.2949689869055823,1.374347553363812,3
+cereals,chocolate bread,0.14621178555604786,1.3684773598596132,3
+chocolate bread,cereals,0.3054141601110597,1.3684773598596132,3
+whole weat flour,fresh bread,0.3103448275862069,1.3663549157071442,3
+fresh bread,whole weat flour,0.11950370047888549,1.3663549157071442,3
+mineral water,cereals,0.30461750516884906,1.3649077668465088,3
+honey,fresh bread,0.3085381630012936,1.3584007150335577,3
+fresh bread,honey,0.20766216804527643,1.3584007150335577,3
+salt,butter,0.2913102206213417,1.3573002815681312,3
+butter,salt,0.1490439990785533,1.3573002815681312,3
+bacon,chocolate bread,0.1448972483455242,1.3561738755375161,3
+chocolate bread,bacon,0.1925034706154558,1.3561738755375161,3
+tea,oatmeal,0.19655521783181357,1.3549849474663467,3
+oatmeal,tea,0.19836400817995908,1.3549849474663467,3
+tea,honey,0.20567375886524822,1.345393740882442,3
+honey,tea,0.19695989650711512,1.345393740882442,3
+tea,black tea,0.14792299898682879,1.342859325631777,3
+black tea,tea,0.19658886894075406,1.342859325631777,3
+bacon,black tea,0.1469871125043539,1.3343632574116078,3
+black tea,bacon,0.18940754039497307,1.3343632574116076,3
+fresh bread,black tea,0.1460600783630823,1.325947551603098,3
+black tea,fresh bread,0.3011669658886894,1.3259475516030979,3
+chocolate bread,oatmeal,0.1911152244331328,1.317483479681167,3
+oatmeal,chocolate bread,0.1407634628493524,1.317483479681167,3
+mineral water,fresh bread,0.29910406616126806,1.3168652246795403,3
+salt,honey,0.20036019810895994,1.3106356296739403,3
+honey,salt,0.14391979301423027,1.3106356296739403,3
+chocolate bread,tea,0.19157797316057382,1.3086308967057636,3
+tea,chocolate bread,0.1398176291793313,1.3086308967057634,3
+bacon,honey,0.19993033786137232,1.3078237430737762,3
+honey,bacon,0.185640362225097,1.3078237430737762,3
+salt,oatmeal,0.18865375956776229,1.3005149764886026,3
+oatmeal,salt,0.14280845262440353,1.3005149764886024,3
+honey,sandwich,0.13551099611901682,1.282566872954251,3
+sandwich,honey,0.19606925596630792,1.282566872954251,3
+honey,chocolate bread,0.1316300129366106,1.231998445930535,3
+chocolate bread,honey,0.18833873206848684,1.231998445930535,3
+honey,black tea,0.1332470892626132,1.2096299943562003,3
+black tea,honey,0.18491921005385997,1.2096299943562003,3
