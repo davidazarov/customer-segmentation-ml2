@@ -1,0 +1,12 @@
+# Environments
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Datasets
+*.csv
+data/
+
+# OS generated files
+.DS_Store
